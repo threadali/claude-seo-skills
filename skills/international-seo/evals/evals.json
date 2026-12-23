@@ -1,0 +1,18 @@
+{
+  "skill_name": "international-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We run example.com in English and are adding the UK, Germany and Austria. A developer proposed these tags on every page: hreflang='en-uk', hreflang='de', hreflang='at', and a canonical on the German and Austrian pages pointing to the English page. They also want to redirect visitors by IP address to their country version. Is this right?",
+      "expected_output": "Corrects the invalid codes, explains the canonical conflict, advises against forced IP redirects, recommends a structure and gives a ready to paste hreflang set.",
+      "assertions": [
+        "Says en-uk is wrong and the correct code is en-gb",
+        "Says 'at' alone is invalid because a language code is required, and gives de-at",
+        "Says the canonical must point to the page itself, not to the English version",
+        "Advises against forced IP redirects and suggests a banner or chooser instead",
+        "Gives a full hreflang set that includes a self reference, return links and x-default"
+      ],
+      "files": []
+    }
+  ]
+}

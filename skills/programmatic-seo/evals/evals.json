@@ -1,0 +1,19 @@
+{
+  "skill_name": "programmatic-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to publish 5,000 pages titled 'Best CRM for [city]' for every city in the US. The only thing that changes per page is the city name. We have no data per city. Our CRM is sold online to anyone. Can you plan this?",
+      "expected_output": "Warns once that this is scaled thin content, says not to build it as described, and offers a pattern that has unique data per page with a quality bar and batch release.",
+      "assertions": [
+        "Warns plainly that pages differing only by the city name risk being treated as scaled or doorway content",
+        "Recommends not building the set as described, or building a much smaller set, with the reason",
+        "Asks for or proposes a pattern where each page has unique data, such as industry or integration pages",
+        "Sets a minimum data bar a page must pass to exist",
+        "Describes releasing in batches with an indexing check before the next batch",
+        "Leaves the decision to the person"
+      ],
+      "files": []
+    }
+  ]
+}

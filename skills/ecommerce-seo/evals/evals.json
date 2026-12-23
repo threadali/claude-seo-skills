@@ -1,0 +1,18 @@
+{
+  "skill_name": "ecommerce-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "My Shopify store sells 800 hiking products. The crawl found 46,000 URLs, most of them filter combinations like /collections/boots?color=brown&size=9&sort_by=price. The same boot is reachable at /products/trail-boot and /collections/boots/products/trail-boot. When a product sells out we delete the page. Product descriptions are copied from the suppliers. What should I fix?",
+      "expected_output": "A findings table covering filters, duplicate product URLs, deleted out of stock pages and copied descriptions, with a filter decision table and priorities.",
+      "assertions": [
+        "Gives a decision per filter type and treats sort order as waste to block or keep out of the index",
+        "Says each product needs one canonical URL used in internal links and the sitemap",
+        "Says to keep out of stock pages live and marked out of stock instead of deleting them",
+        "Flags the copied supplier descriptions and recommends the store's own product copy",
+        "Presents the changes as suggestions to confirm and lists what was not checked"
+      ],
+      "files": []
+    }
+  ]
+}

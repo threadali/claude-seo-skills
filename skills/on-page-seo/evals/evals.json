@@ -1,0 +1,19 @@
+{
+  "skill_name": "on-page-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Optimise https://example.com/blog/standing-desk-height/ for the search 'correct standing desk height'. Current title is 'Blog | Example Desks' (20 characters). The H1 is 'Thoughts on desks'. The page opens with 300 words about the company history before any answer. Search Console shows the page at average position 14 for the main search with 900 impressions and 6 clicks in 28 days. I pasted the top three results: all three are guides with a height by body height table and a section on monitor height. Our page has neither. I cannot give you the rendered HTML.",
+      "expected_output": "A change sheet with current and proposed values for title, H1 and opening, a gap table naming the missing table and monitor height section, a measurement plan, and a Limits line.",
+      "assertions": [
+        "Proposes a new title of roughly 50 to 60 characters that contains the main search",
+        "Proposes moving a direct answer into the opening of the page instead of the company history",
+        "Names the height table and the monitor height section as gaps taken from the ranking pages",
+        "Gives a change sheet with the current value, the proposed value and a reason for each element",
+        "Says how to measure the result with a before and after window",
+        "Does not promise a ranking and states what was not checked, such as the rendered HTML"
+      ],
+      "files": []
+    }
+  ]
+}

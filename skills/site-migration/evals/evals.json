@@ -1,0 +1,19 @@
+{
+  "skill_name": "site-migration",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are moving oldbrand.com (WordPress, 1,200 URLs) to newbrand.com on Webflow in three weeks, with a new URL structure and rewritten copy, all on the same day. The agency building it plans to redirect every old URL to the new home page. I have a crawl of the old site and Search Console access. I do not have a backlink export. What do we need to do?",
+      "expected_output": "A migration plan with the risk of changing everything at once, a one to one redirect map instead of home page redirects, the URL inventory sources, staging checks, a launch day list and monitoring.",
+      "assertions": [
+        "Says redirecting every old URL to the home page is wrong and asks for a one to one redirect map",
+        "Flags the risk of changing domain, platform, URLs and copy on the same day",
+        "Builds the URL inventory from several sources, including Search Console and the crawl, and notes the missing backlink export",
+        "Includes removing noindex or the staging block on launch day",
+        "Mentions the Search Console change of address step for the domain move",
+        "Gives a monitoring plan against a benchmark and does not promise zero loss"
+      ],
+      "files": []
+    }
+  ]
+}

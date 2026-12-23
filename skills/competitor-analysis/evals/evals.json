@@ -1,0 +1,18 @@
+{
+  "skill_name": "competitor-analysis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Do an SEO competitor analysis for my project management app, example-pm.com. I think my competitors are Asana and Monday. I pasted the top ten results for 12 of my target searches: a small tool called TaskNest appears in 9 of them, a software review directory appears in 10, Asana in 4 and Monday in 3. I have no keyword tool and no backlink tool.",
+      "expected_output": "Takes the competitor set from the pasted results, sorts competitors by type, gives gap tables without invented numbers, and ends with three moves.",
+      "assertions": [
+        "Names TaskNest and the review directory as real search competitors from the pasted results, not only Asana and Monday",
+        "Sorts competitors into types such as direct rival, directory or publisher, and giant",
+        "Marks search volume and link counts as not counted instead of inventing numbers",
+        "Gives keyword or content gaps and what the business could add for each",
+        "Ends with about three prioritised moves and what was not checked"
+      ],
+      "files": []
+    }
+  ]
+}
