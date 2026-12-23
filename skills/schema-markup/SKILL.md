@@ -36,3 +36,40 @@ Ready to adapt examples are in `references/templates.md`.
 
 ## Output format
 The JSON-LD block ready to paste, a short table of properties and where each value comes from on the page, and the validation results or the steps to run them.
+
+## Script
+`scripts/check_jsonld.py` reads a saved page or a `.json` file and checks every JSON-LD block. It reports blocks that do not parse, missing properties for common types, `@id` references that point nowhere, dates and prices in the wrong format and relative URLs. It needs Python 3 and nothing else. Run it on what you wrote before you hand it over, then run a rich result test.
+
+```
+python scripts/check_jsonld.py page.html
+```
+
+## Example
+The sample page in `examples/product-page.html` carries two blocks with the mistakes seen most often. This is part of the script output, unedited.
+
+| Severity | Node | Finding |
+|---|---|---|
+| Blocker | block 2 | does not parse. Expecting property name enclosed in double quotes at line 6. The whole block is ignored by search engines |
+| Major | Organization https://shop.example/#organization | logo is '/img/logo.png', not a full URL |
+| Major | Product https://shop.example/trail-runner-2/#product | missing image |
+| Major | Offer | price is '$89.00'. Use digits and a dot only, with the currency in priceCurrency |
+| Major | Offer | priceCurrency is 'usd', not an upper case three letter code such as USD |
+| Major | https://shop.example/#brand | is referenced by @id but no node on the page has that @id |
+| Minor | Offer | availability is 'InStock'. Use the full form such as https://schema.org/InStock |
+
+The corrected offer.
+
+```json
+"offers": {
+  "@type": "Offer",
+  "url": "https://shop.example/trail-runner-2/",
+  "price": "89.00",
+  "priceCurrency": "USD",
+  "availability": "https://schema.org/InStock"
+}
+```
+
+The parse error in block 2 was a comma after the last property. One stray comma removes the whole block, so parse errors are always fixed first.
+
+## Limits
+Say whether you saw the rendered page or only the source, whether a rich result test was run, and that no markup can promise a rich result.

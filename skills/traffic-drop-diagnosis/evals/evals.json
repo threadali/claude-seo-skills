@@ -1,0 +1,20 @@
+{
+  "skill_name": "traffic-drop-diagnosis",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our organic traffic fell about 35 percent three weeks ago. GA4 organic sessions went from 41,000 to 26,500 for the 28 days. Search Console clicks went from 39,800 to 25,900 in the same periods. We launched a new theme on the 4th and the drop starts on the 5th. In Search Console the blog pages are flat. The 14 service pages lost position, from an average of 4 to an average of 9, with impressions about the same. One page, /pricing-2025/, shows zero impressions now. No message under manual actions. My boss says it is a Google penalty. What happened and what do we do?",
+      "expected_output": "Confirms the drop is real (both sources agree), rejects the penalty claim, names rank loss on the service template tied to the theme launch as the main cause and the missing pricing page as a separate gone page, gives first actions and a date to remeasure.",
+      "assertions": [
+        "States the drop is real because Search Console and analytics both fell, so it is not a tracking fault",
+        "Says it is not a penalty because the manual actions report is empty",
+        "Names the service pages as rank loss (position fell while impressions held)",
+        "Ties the cause to the theme launch because the drop starts the day after it and only one template is hit",
+        "Treats /pricing-2025/ as a separate problem (removed, redirected, noindex or renamed) with a check and a fix",
+        "Gives a short recovery plan with first actions and a date to measure again",
+        "Ends with a Limits line or says what could not be confirmed, such as the year on year comparison"
+      ],
+      "files": []
+    }
+  ]
+}

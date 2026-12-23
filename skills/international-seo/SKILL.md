@@ -64,6 +64,28 @@ The goal is simple. A searcher in each country sees the version of the page writ
 4. Findings table for an existing site. Error, example URLs, count, fix, priority.
 5. What was not checked and why.
 
+## Script
+`scripts/check_hreflang.py` checks an export of hreflang tags (page, hreflang value, href). It finds invalid codes such as `en-uk`, pages that do not point to themselves, links that are not returned, pages that do not list every version and a missing `x-default`. It needs Python 3 and nothing else.
+
+```
+python scripts/check_hreflang.py hreflang.csv
+```
+
+## Example
+The sample in `examples/hreflang.csv` holds the tags of one pricing page in three versions. This is the script output, unedited.
+
+Pages 3. Tags 11. Findings 5.
+
+| Severity | Page | Finding |
+|---|---|---|
+| Blocker | https://example.com/us/pricing/ | hreflang en-uk is not valid. Use en-gb |
+| Blocker | https://example.com/us/pricing/ | points to https://example.com/de/preise/ (de) but that page does not link back |
+| Major | https://example.com/de/preise/ | does not list every version. It lacks en-us |
+| Major | https://example.com/pricing/ | is a target (x-default) but carries no hreflang tags in this file, so no link is returned. Add the full set to it or crawl it |
+| Major | https://example.com/us/pricing/ | does not list every version. It lacks en-gb |
+
+One fix clears four of the five. Put the same four tags on all four pages, with `en-gb` for the United Kingdom.
+
 ## Related skills
 `technical-seo`, `site-migration`, `keyword-research` (run it per market), `local-seo` for businesses with premises.
 

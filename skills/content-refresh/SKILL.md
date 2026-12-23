@@ -43,3 +43,34 @@ Factual or brand errors first, then decay on pages that drive key events, then s
 
 ## Output format
 A table of refresh briefs, highest priority first. Page, problem, evidence, change, sections, priority, before window, after window starts. Then pages checked with no problem found.
+
+## Script
+`scripts/gsc_quick_wins.py` reads a Search Console export and prints the three lists this skill starts from. Searches in positions 4 to 20, searches in the top five that earn few clicks, and searches split across two or more of your pages. It needs Python 3 and nothing else. Export queries and pages together if you can, because the third list needs both.
+
+```
+python scripts/gsc_quick_wins.py export.csv --min-impr 100 --low-ctr 2.0
+```
+
+## Example
+The sample export in `examples/gsc-export.csv` holds twelve rows for a solar installer. This is part of the script output, unedited.
+
+| Query | Page | Impressions | Clicks | Position |
+|---|---|---|---|---|
+| solar battery cost | https://example.com/solar-batteries/ | 7300 | 41 | 14.5 |
+| do solar panels work in winter | https://example.com/blog/solar-in-winter/ | 5200 | 96 | 4.6 |
+| solar panel cleaning cost | https://example.com/blog/cleaning-solar-panels/ | 3100 | 22 | 11.2 |
+
+| Query | Impressions | Pages sharing it |
+|---|---|---|
+| solar battery cost | 9800 | https://example.com/solar-batteries/ (7300 impressions, position 14.5)<br>https://example.com/blog/is-a-solar-battery-worth-it/ (2500 impressions, position 12.1) |
+
+The refresh brief that follows from the first row.
+
+| Field | Value |
+|---|---|
+| Page | https://example.com/solar-batteries/ |
+| Problem | Two pages share "solar battery cost" and neither is on page one |
+| Evidence | 9,800 impressions in the period, positions 14.5 and 12.1, 69 clicks between them |
+| Change | Make the product page the one answer for cost. Add a price table by battery size and an installed cost range near the top. Cut the cost section from the blog post to two lines and link it to the product page with the anchor "solar battery cost" |
+| Do not touch | The blog post's main subject, whether a battery is worth it. It ranks for other searches |
+| Measure | Position and clicks for "solar battery cost" on the product page, 28 days before against 28 days after, starting two weeks after the change is indexed |

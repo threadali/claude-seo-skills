@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Trail Runner 2 running shoe | Example Shop</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://shop.example/#organization",
+      "name": "Example Shop",
+      "url": "https://shop.example/",
+      "logo": "/img/logo.png"
+    },
+    {
+      "@type": "Product",
+      "@id": "https://shop.example/trail-runner-2/#product",
+      "name": "Trail Runner 2",
+      "brand": {"@id": "https://shop.example/#brand"},
+      "offers": {
+        "@type": "Offer",
+        "price": "$89.00",
+        "priceCurrency": "usd",
+        "availability": "InStock"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://shop.example/trail-runner-2/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Shoes", "item": "https://shop.example/shoes/"},
+        {"@type": "ListItem", "position": 2, "name": "Trail Runner 2"}
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How we test trail shoes",
+  "datePublished": "March 3, 2026",
+}
+</script>
+</head>
+<body><h1>Trail Runner 2</h1></body>
+</html>

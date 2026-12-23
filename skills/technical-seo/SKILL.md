@@ -57,5 +57,34 @@ Make sure every page that should rank can be crawled, rendered and kept in the i
 ## Output format
 A findings table. URL or pattern, what was found, why it matters, the fix, severity. Then the list of URLs to recrawl and the date to recheck the indexing report (two to four weeks).
 
+## Script
+`scripts/check_page.py` checks one URL from the raw HTML. It follows the redirects one hop at a time, reads robots.txt, the `X-Robots-Tag` header, the meta robots tag, the canonical, the title, the H1 count and hreflang, and flags signals that disagree. It needs Python 3 and nothing else. With `--html` it reads a saved file and does not touch the network, which lets you check a rendered copy saved from the browser.
+
+```
+python scripts/check_page.py https://example.com/page/
+python scripts/check_page.py https://example.com/page/ --html rendered.html
+```
+
+## Example
+A filter URL on a shop, saved as `examples/filter-page.html`. This is the script output, unedited.
+
+| Check | Found |
+|---|---|
+| Meta robots | noindex, follow |
+| Canonical | https://shop.example/running-shoes/ |
+| Title | Running shoes in blue, size 9 (29 characters) |
+| H1 count | 2 |
+
+| Severity | Finding |
+|---|---|
+| Blocker | canonical points to another URL and the page is also noindex. Pick one goal for the URL |
+| Minor | 2 H1 headings in the raw HTML. One is the norm |
+
+The finding as it goes into the report.
+
+| URL or pattern | Found | Why it matters | Fix | Severity |
+|---|---|---|---|---|
+| `/running-shoes/?color=` and `&size=` | noindex together with a canonical to the category | The two tags ask for different things, so search engines may pick either, and the noindex can be passed to the category | Nobody searches for blue in size 9 as a page, so keep the noindex, make the canonical point to the URL itself and leave the filter out of the sitemap | Blocker |
+
 ## Limits
 Say whether you saw rendered HTML, logs and Search Console, or only raw pages.

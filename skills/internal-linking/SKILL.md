@@ -41,5 +41,39 @@ The live sitemap or a crawl export with pages and their links. A topical map if 
 2. A link plan table. Source page, section, anchor, target, type.
 3. An audit table. Orphans, links to redirects or errors, pages deeper than three clicks, pages over or under budget, anchor conflicts.
 
+## Script
+`scripts/link_graph.py` reads an internal link export (source, target, anchor) and reports pages with no links, pages no path reaches from the home page, pages deeper than three clicks, pages with fewer than two linking pages, generic anchors and one anchor used for several pages. It needs Python 3 and nothing else. Pass the sitemap URLs with `--pages` so true orphans can be found.
+
+```
+python scripts/link_graph.py links.csv --home https://example.com/ --pages pages.txt
+```
+
+## Example
+A twelve page solar site, in `examples/links.csv` and `examples/pages.txt`. This is part of the script output, unedited.
+
+| Page | Problem |
+|---|---|
+| https://example.com/blog/is-a-solar-battery-worth-it/ | no internal link points to it |
+| https://example.com/blog/old-draft/ | no internal link points to it |
+| https://example.com/blog/hidden-guide/ | linked, but no path leads to it from the home page |
+
+| Page | Clicks from home |
+|---|---|
+| https://example.com/blog/solar-panel-angle/ | 4 |
+
+| Target | Problem | Anchor |
+|---|---|---|
+| https://example.com/solar-panels/ | generic or empty anchor | click here x1 |
+| https://example.com/solar-batteries/, https://example.com/solar-panels/ | one anchor used for several pages | solar panels |
+
+The link plan that follows from it.
+
+| From | To | Anchor | Where | Why |
+|---|---|---|---|---|
+| /solar-batteries/ | /blog/is-a-solar-battery-worth-it/ | is a solar battery worth it | In the cost section | Orphan, and the next question a buyer asks |
+| /blog/solar-panel-lifespan/ | /blog/solar-panel-angle/ | best angle for solar panels | In the section on output over time | Four clicks deep, only reachable through page 3 of the blog |
+| /blog/cleaning-solar-panels/ | /solar-panels/ | solar panels | Replace "click here" | Generic anchor on a money page |
+| /blog/cleaning-solar-panels/ | /solar-batteries/ | solar batteries | Replace "solar panels" | The anchor named the wrong page |
+
 ## Related skills
 `topical-map` before, `site-audit` and `technical-seo` for crawl depth and redirects.

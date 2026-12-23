@@ -1,0 +1,15 @@
+old_url,new_url
+https://old-shop.example/mens-shoes/,https://shop.example/men/shoes/
+https://old-shop.example/mens-shoes/running/,https://shop.example/men/shoes/running/
+https://old-shop.example/sale-2022/,https://old-shop.example/sale/
+https://old-shop.example/sale/,https://shop.example/sale/
+https://old-shop.example/blog/how-to-size-shoes/,https://shop.example/guides/shoe-size/
+https://old-shop.example/blog/shoe-care/,https://shop.example/
+https://old-shop.example/blog/old-news-1/,https://shop.example/
+https://old-shop.example/blog/old-news-2/,https://shop.example/
+https://old-shop.example/womens-shoes/,https://shop.example/women/shoes/
+https://old-shop.example/womens-shoes/,https://shop.example/women/
+https://old-shop.example/contact/,http://shop.example/contact/
+https://old-shop.example/a/,https://old-shop.example/b/
+https://old-shop.example/b/,https://old-shop.example/a/
+https://old-shop.example/kids/,https://shop.example/Kids/

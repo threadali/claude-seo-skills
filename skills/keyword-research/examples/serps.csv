@@ -1,0 +1,41 @@
+keyword,volume,position,url
+solar panel cost,9900,1,https://a.example/solar-cost/
+solar panel cost,9900,2,https://b.example/price-guide/
+solar panel cost,9900,3,https://c.example/cost-calculator/
+solar panel cost,9900,4,https://d.example/solar-prices/
+solar panel cost,9900,5,https://e.example/how-much/
+how much do solar panels cost,6600,1,https://b.example/price-guide/
+how much do solar panels cost,6600,2,https://a.example/solar-cost/
+how much do solar panels cost,6600,3,https://e.example/how-much/
+how much do solar panels cost,6600,4,https://c.example/cost-calculator/
+how much do solar panels cost,6600,5,https://f.example/quotes/
+solar panel price,2400,1,https://a.example/solar-cost/
+solar panel price,2400,2,https://d.example/solar-prices/
+solar panel price,2400,3,https://b.example/price-guide/
+solar panel price,2400,4,https://g.example/shop/panels/
+solar panel price,2400,5,https://e.example/how-much/
+solar panel installation cost,1900,1,https://h.example/install-cost/
+solar panel installation cost,1900,2,https://a.example/solar-cost/
+solar panel installation cost,1900,3,https://i.example/installers/
+solar panel installation cost,1900,4,https://b.example/price-guide/
+solar panel installation cost,1900,5,https://j.example/labour/
+solar panel size,1300,1,https://k.example/panel-dimensions/
+solar panel size,1300,2,https://l.example/sizes/
+solar panel size,1300,3,https://a.example/panel-size/
+solar panel size,1300,4,https://m.example/size-chart/
+solar panel size,1300,5,https://n.example/dimensions/
+solar panel dimensions,1600,1,https://k.example/panel-dimensions/
+solar panel dimensions,1600,2,https://m.example/size-chart/
+solar panel dimensions,1600,3,https://l.example/sizes/
+solar panel dimensions,1600,4,https://n.example/dimensions/
+solar panel dimensions,1600,5,https://o.example/specs/
+how many solar panels do i need,5400,1,https://p.example/calculator/
+how many solar panels do i need,5400,2,https://a.example/how-many/
+how many solar panels do i need,5400,3,https://q.example/sizing/
+how many solar panels do i need,5400,4,https://b.example/system-size/
+how many solar panels do i need,5400,5,https://r.example/estimate/
+solar calculator,4400,1,https://p.example/calculator/
+solar calculator,4400,2,https://s.example/tool/
+solar calculator,4400,3,https://t.example/savings-calculator/
+solar calculator,4400,4,https://q.example/sizing/
+solar calculator,4400,5,https://u.example/estimator/

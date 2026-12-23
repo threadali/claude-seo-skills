@@ -1,0 +1,12 @@
+page,hreflang,href
+https://example.com/us/pricing/,en-us,https://example.com/us/pricing/
+https://example.com/us/pricing/,en-uk,https://example.com/uk/pricing/
+https://example.com/us/pricing/,de,https://example.com/de/preise/
+https://example.com/us/pricing/,x-default,https://example.com/pricing/
+https://example.com/uk/pricing/,en-gb,https://example.com/uk/pricing/
+https://example.com/uk/pricing/,en-us,https://example.com/us/pricing/
+https://example.com/uk/pricing/,de,https://example.com/de/preise/
+https://example.com/uk/pricing/,x-default,https://example.com/pricing/
+https://example.com/de/preise/,de,https://example.com/de/preise/
+https://example.com/de/preise/,en-gb,https://example.com/uk/pricing/
+https://example.com/de/preise/,x-default,https://example.com/pricing/

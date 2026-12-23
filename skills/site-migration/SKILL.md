@@ -62,6 +62,33 @@ Old URLs returning 404 in the crawl stats and server logs. Pages left noindex. C
 5. The launch day list, adapted to this migration.
 6. The monitoring table. Metric, benchmark, day 1, week 1, week 4, week 12.
 
+## Script
+`scripts/check_redirect_map.py` checks the redirect map file before launch. It finds loops, chains, an old URL listed with two targets, targets that are not on the new site, non HTTPS targets and too many pages sent to the home page. It needs Python 3 and nothing else. `--flat` writes a copy of the map with every chain shortened to one hop.
+
+```
+python scripts/check_redirect_map.py map.csv --live new-urls.txt --flat map-fixed.csv
+```
+
+## Example
+The sample map in `examples/redirect-map.csv` has fourteen rows for a shoe shop moving to a new domain. This is the script output, unedited.
+
+Rows 14. Blockers 6. Major 3. Minor 1.
+
+| Severity | Line | Finding |
+|---|---|---|
+| Blocker | 6 | target https://shop.example/guides/shoe-size/ is not in the list of live new URLs |
+| Blocker | 11 | https://old-shop.example/womens-shoes/ is listed twice with different targets (first on line 10) |
+| Blocker | 12 | target http://shop.example/contact/ is not in the list of live new URLs |
+| Blocker | 13 | loop. https://old-shop.example/a/ > https://old-shop.example/b/ > https://old-shop.example/a/ |
+| Blocker | 14 | loop. https://old-shop.example/b/ > https://old-shop.example/a/ > https://old-shop.example/b/ |
+| Blocker | 15 | target https://shop.example/Kids/ is not in the list of live new URLs |
+| Major | all | 3 of 14 rows (21 percent) point at the home page. Give each a closer match or let it return 404 or 410 |
+| Major | 4 | chain of 2 hops. https://old-shop.example/sale-2022/ > https://old-shop.example/sale/ > https://shop.example/sale/. Point https://old-shop.example/sale-2022/ straight at https://shop.example/sale/ |
+| Major | 12 | target http://shop.example/contact/ is not HTTPS |
+| Minor | 15 | target https://shop.example/Kids/ has capital letters in the path |
+
+A map goes to launch only with zero blockers. Here the sizing guide was never rebuilt on the new site, so either build it or pick a real target before the day.
+
 ## Related skills
 `technical-seo` (redirects, canonicals, rendering), `site-audit` before and after, `international-seo` for structure changes across markets, `seo-reporting` to mark the migration on trend lines.
 

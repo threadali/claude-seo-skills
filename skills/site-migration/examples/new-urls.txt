@@ -1,0 +1,8 @@
+https://shop.example/
+https://shop.example/men/shoes/
+https://shop.example/men/shoes/running/
+https://shop.example/sale/
+https://shop.example/women/shoes/
+https://shop.example/women/
+https://shop.example/contact/
+https://shop.example/kids/

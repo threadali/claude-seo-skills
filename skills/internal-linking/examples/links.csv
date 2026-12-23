@@ -1,0 +1,15 @@
+source,target,anchor
+https://example.com/,https://example.com/solar-panels/,solar panels
+https://example.com/,https://example.com/solar-batteries/,solar batteries
+https://example.com/,https://example.com/blog/,blog
+https://example.com/blog/,https://example.com/blog/solar-panel-lifespan/,how long solar panels last
+https://example.com/blog/,https://example.com/blog/cleaning-solar-panels/,read more
+https://example.com/blog/,https://example.com/blog/page/2/,older posts
+https://example.com/blog/page/2/,https://example.com/blog/page/3/,older posts
+https://example.com/blog/page/3/,https://example.com/blog/solar-panel-angle/,best angle for solar panels
+https://example.com/blog/solar-panel-lifespan/,https://example.com/solar-panels/,solar panels
+https://example.com/blog/solar-panel-lifespan/,https://example.com/blog/cleaning-solar-panels/,how to clean solar panels
+https://example.com/blog/cleaning-solar-panels/,https://example.com/solar-panels/,click here
+https://example.com/blog/cleaning-solar-panels/,https://example.com/solar-batteries/,solar panels
+https://example.com/solar-panels/,https://example.com/solar-batteries/,solar batteries
+https://example.com/blog/old-draft/,https://example.com/blog/hidden-guide/,hidden guide

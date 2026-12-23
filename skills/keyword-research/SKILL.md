@@ -53,6 +53,26 @@ One row per keyword. Keyword, volume (or "signal: ..." or "not counted"), diffic
 - Do not group by look alike wording. "heater guide" and "heater review" are different pages.
 - Present the map as suggestions the person confirms. Missing volume stays "not counted".
 
+## Script
+`scripts/group_by_serp.py` runs the third grouping test for you. Give it the top results for each keyword (keyword, position, url, and volume if you have it) and it puts two keywords on one page when three or more of their top five results are the same. It needs Python 3 and nothing else. It does not fetch results. Paste them from a rank tool or collect them by hand.
+
+```
+python scripts/group_by_serp.py serps.csv --top 5 --overlap 3
+```
+
+## Example
+Eight solar keywords with their top five results, in `examples/serps.csv`. The domains are placeholders. This is the script output, unedited.
+
+| Group | Main keyword | Volume | Also on this page | Top result |
+|---|---|---|---|---|
+| G1 | solar panel cost | 9900 | how much do solar panels cost (4 shared), solar panel price (4 shared) | a.example/solar-cost |
+| G2 | how many solar panels do i need | 5400 | none | p.example/calculator |
+| G3 | solar calculator | 4400 | none | p.example/calculator |
+| G4 | solar panel installation cost | 1900 | none | h.example/install-cost |
+| G5 | solar panel dimensions | 1600 | solar panel size (4 shared) | k.example/panel-dimensions |
+
+How to read it. Cost, price and "how much" are one page. Installation cost looks like the same subject but shares only two results with cost, so it gets its own page. "How many panels do I need" and "solar calculator" share the top result but only two of five, so they stay apart until the intent check says otherwise. Eight keywords became five pages.
+
 ## Related skills
 `topical-map` (turn groups into a site plan), `competitor-analysis` (who ranks and where the gaps are), `content-brief`, `topic-research`.
 
