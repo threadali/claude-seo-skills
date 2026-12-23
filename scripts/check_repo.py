@@ -3,9 +3,10 @@
 #   python scripts/check_repo.py
 #
 # It checks every skill (frontmatter, name matches folder, description, files it
-# points to, eval files, trigger phrases, scripts that compile), every agent, the
+# points to, eval files, trigger phrases, scripts that compile and run on their
+# sample data), every agent, the
 # two manifests, the README skill table, and the plain punctuation rule for prose.
-import glob, json, os, re, sys
+import glob, json, os, re, subprocess, sys
 
 errors, warnings = [], []
 err, warn = errors.append, warnings.append
@@ -97,6 +98,32 @@ for name in skills:
     if "\n## Example" not in body:
         warn("%s has no worked example" % base)
 
+# Run every script on the sample data that ships with it. Exit code 1 means the
+# script found blockers in the sample, which is what the samples are for.
+SMOKE = {
+    "technical-seo/scripts/check_page.py": ["https://shop.example/running-shoes/?color=blue", "--html", "examples/filter-page.html"],
+    "site-migration/scripts/check_redirect_map.py": ["examples/redirect-map.csv", "--live", "examples/new-urls.txt"],
+    "schema-markup/scripts/check_jsonld.py": ["examples/product-page.html"],
+    "international-seo/scripts/check_hreflang.py": ["examples/hreflang.csv"],
+    "internal-linking/scripts/link_graph.py": ["examples/links.csv", "--home", "https://example.com/", "--pages", "examples/pages.txt"],
+    "image-seo/scripts/check_images.py": ["examples/product-page.html"],
+    "keyword-research/scripts/group_by_serp.py": ["examples/serps.csv"],
+    "content-refresh/scripts/gsc_quick_wins.py": ["examples/gsc-export.csv"],
+    "traffic-drop-diagnosis/scripts/gsc_compare.py": ["examples/pages-before.csv", "examples/pages-after.csv"],
+}
+ran = 0
+for script in sorted(glob.glob("skills/*/scripts/*.py")):
+    key = script.replace(os.sep, "/")[len("skills/"):]
+    if key not in SMOKE:
+        err("%s has no sample run in scripts/check_repo.py" % script)
+        continue
+    skill_dir = os.path.join("skills", key.split("/")[0])
+    r = subprocess.run([sys.executable, os.path.join("scripts", os.path.basename(script))] + SMOKE[key],
+                       cwd=skill_dir, capture_output=True, text=True, encoding="utf-8")
+    if r.returncode not in (0, 1) or "Traceback" in r.stderr or not r.stdout.startswith("# "):
+        err("%s failed on its sample data. %s" % (script, r.stderr.strip()[-200:]))
+    ran += 1
+
 for path in sorted(glob.glob("agents/*.md")):
     meta, body = frontmatter(path)
     if meta.get("name") != os.path.basename(path)[:-3]:
@@ -134,5 +161,5 @@ for w in warnings:
     print("warning.", w)
 for e in errors:
     print("ERROR.", e)
-print("Skills %d. Agents %d. Errors %d. Warnings %d." % (len(skills), len(glob.glob("agents/*.md")), len(errors), len(warnings)))
+print("Skills %d. Agents %d. Scripts run on sample data %d. Errors %d. Warnings %d." % (len(skills), len(glob.glob("agents/*.md")), ran, len(errors), len(warnings)))
 sys.exit(1 if errors else 0)
