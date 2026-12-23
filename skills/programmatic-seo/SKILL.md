@@ -55,6 +55,28 @@ The numbers are starting values. Tune them to the site and say so.
 5. The template outline with which field feeds each part.
 6. The batch plan and the gate.
 
+## Example
+A payroll software company wants a page for every "payroll software for [industry]" search and has a list of 400 industries. Illustrative data.
+
+Verdict. Build a smaller set. 46 of the 400 pass the quality bar today.
+
+| Field | Unique or shared | Coverage | Source |
+|---|---|---|---|
+| Industry name | Unique | 400 of 400 | The list |
+| Pay rules that apply (tips, piece rate, shift premiums, union scales) | Unique | 71 of 400 | Product team's rule library |
+| Customers in that industry, with a count | Unique | 58 of 400 | Customer database, only industries with 10 or more |
+| A named customer story | Unique | 12 of 400 | Published case studies |
+| Product screenshots | Shared | 400 of 400 | Same for every page |
+| Pricing | Shared | 400 of 400 | Same for every page |
+
+Quality bar. A page exists only when it has the pay rules and a customer count of 10 or more. 46 industries have both. For the other 354 the page would be the industry name dropped into shared copy, which is the thin pattern search engines remove.
+
+| Batch | Pages | Gate before the next batch |
+|---|---|---|
+| 1 | 10, the industries with a customer story | 7 of 10 indexed after four weeks and impressions on each |
+| 2 | 36, the rest that pass the bar | 70 percent indexed after four weeks |
+| Later | Any industry that reaches the bar | Same gate. Pages with no impressions after 90 days are improved or removed |
+
 ## Related skills
 `keyword-research`, `topical-map`, `internal-linking`, `technical-seo` for crawl and index checks, `local-seo` when the variable is a place.
 

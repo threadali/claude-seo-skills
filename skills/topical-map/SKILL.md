@@ -55,5 +55,22 @@ One row per page. ID, fate (improve, merge, new, section), pillar or supporting,
 - Missing volume stays "not counted" and is never guessed.
 - The map is a set of suggestions the person confirms or parks row by row.
 
+## Example
+Six rows from a map for a solar installer whose site already has eleven pages on the subject. Illustrative data, with the columns cut to fit.
+
+| ID | Fate | Type | Parent | Working title | URL | Main query | Demand | What we can add | Phase |
+|---|---|---|---|---|---|---|---|---|---|
+| P1 | Improve | Pillar | Home | Solar battery cost and sizes | /solar-batteries/ (exists) | solar battery cost | 9,800 impressions, position 14.5 | Real invoices from our installs | 1 |
+| P1.1 | Merge into P1 | none | P1 | none | /blog/battery-prices-2023/ (exists) | solar battery cost | Same query as P1 | none | 1 |
+| P1.2 | Improve | Supporting | P1 | Is a solar battery worth it | /blog/is-a-solar-battery-worth-it/ (exists) | is a solar battery worth it | 2,500 impressions | Payback from 40 customer bills | 1 |
+| P1.3 | New | Supporting | P1 | How long do solar batteries last | /blog/solar-battery-lifespan/ (planned) | solar battery lifespan | signal: asked on 9 of the last 30 sales calls | Capacity readings from batteries we fitted in 2019 | 3 |
+| P1.4 | Section | none | P1.2 | Can a battery run a house in a power cut | Section of P1.2 | will a solar battery work in a power cut | not counted | none needed | 1 |
+| P2 | New | Pillar | Home | Solar panel cost by system size | /solar-panel-cost/ (planned) | solar panel cost | 9,900 a month | Price per kW from 300 of our own quotes | 2 |
+
+Gaps. Nobody has asked for a row on battery recycling, yet two forum threads raise it.
+Left out. "DIY solar battery" (the business does not sell parts) and "solar battery brands compared" (nothing to add until we have fitted more than two brands).
+
+Three of the six rows are fixes to pages that exist, and they are phase 1. That is normal.
+
 ## Related skills
 `keyword-research` before, `content-brief` and `internal-linking` after, `content-refresh` for the improve rows.

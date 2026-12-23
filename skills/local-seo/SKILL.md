@@ -48,3 +48,30 @@ Three things decide the map pack. Relevance (the profile and site match the sear
 2. The exact name, address and phone string to use everywhere.
 3. A 30, 60 and 90 day plan.
 4. What to track monthly.
+
+## Example
+A dental practice with one location that wants more calls from map results. Illustrative data.
+
+| Area | Issue | Evidence | Fix | Priority |
+|---|---|---|---|---|
+| Business profile | Primary category is "Dentist" while the practice earns most from implants and the three practices above it use "Dental implants provider" as a secondary category | Profile categories compared on the live listings | Keep "Dentist" as primary. Add the true secondary categories | High |
+| Name, address, phone | Three versions of the name in use, and an old phone number on two directories | Site footer, profile and six directory listings compared | Use one string everywhere. Correct the two listings | High |
+| Reviews | 38 reviews, the last one five months ago. The nearest rivals have 120 to 300 and get new ones weekly | Review dates on the live listings | Ask every patient at checkout with a short link. Reply to every review inside two days | High |
+| Service pages | One "Services" page lists twelve treatments in a line each | Site crawl | One page per treatment people search for, starting with implants, whitening and emergency | Medium |
+| Local links | No links from local sites | Backlink export | Sponsor the school sports day already supported, and ask for a link from its page | Low |
+
+The exact string to use everywhere.
+
+```
+Example Dental Care
+14 Market Street, Springfield, IL 62701
+(217) 555-0142
+```
+
+| Days | Work |
+|---|---|
+| 1 to 30 | Categories, one name and number everywhere, review request at checkout, replies to all old reviews |
+| 31 to 60 | Implants, whitening and emergency pages with LocalBusiness and FAQ content that matches the page |
+| 61 to 90 | Remaining treatment pages, the school link, monthly photos |
+
+Track monthly. Calls and direction requests from the profile, review count and average, position in the map results for five searches checked from the town centre.

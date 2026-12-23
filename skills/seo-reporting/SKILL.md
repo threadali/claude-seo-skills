@@ -45,3 +45,26 @@ Changing definitions mid engagement destroys trust.
 4. Work done, as context.
 5. Three to five priorities for next period, each tied to the data shown.
 6. Notes. Date range, sources, definitions, events.
+
+## Example
+The first page of a monthly report for a solar installer. Illustrative data.
+
+Summary. Organic quote requests rose from 96 to 118, up 23 percent, and this is the number the business set as its goal. The rise came from the rebuilt battery page, which moved from position 14 to 6 for cost searches. Total clicks fell 4 percent because winter articles are out of season, the same dip as last year. Next month the panel category pages get the same rebuild.
+
+| Metric | This period | Last period | Change | Year on year |
+|---|---|---|---|---|
+| Organic quote requests | 118 | 96 | +23% | +31% |
+| Non brand clicks | 12,400 | 12,900 | -4% | +9% |
+| Brand clicks | 2,150 | 2,090 | +3% | +12% |
+| Searches on page one | 341 | 322 | +19 | not tracked last year |
+| Visits from AI assistants | 96 | 71 | +25 | not tracked last year |
+| Pages indexed, of pages submitted | 398 of 412 | 396 of 412 | +2 | not tracked last year |
+
+| Topic group | Clicks | Change | Cause |
+|---|---|---|---|
+| Battery cost | 1,240 | +810 | Page rebuilt on the 3rd with a price table. Position 14 to 6 |
+| Winter performance | 620 | -1,150 | Season. Position unchanged at 4.5, impressions down 60 percent, same as last year |
+| Panel cleaning | 980 | -40 | No change |
+| Tax credit | 60 | -420 | The 2025 URL was replaced with no redirect. Fixed on the 19th, recovering |
+
+Notes. 28 days ending on the last Sunday of the month against the 28 days before. Clicks from Search Console, quote requests from analytics, organic only. Brand means searches with the company name.

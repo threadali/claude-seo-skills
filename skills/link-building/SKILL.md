@@ -50,3 +50,27 @@ No single phrase on more than 20 percent of referring domains. If a site offers 
 4. Prospect table. Site, verdict (pass, conditional, fail), reasons, approach, contact role.
 5. Outreach drafts for the top prospects, marked "draft, not sent".
 6. Tracker columns. Target, source, anchor, placement, attribute, live date, indexed, status.
+
+## Example
+One prospect checked, then the reply. A site offers a guest post for 150 dollars with a followed link. Illustrative data.
+
+| Check | Found | Result |
+|---|---|---|
+| Domain score against age | Score of 62 on a domain five months old | Automatic fail. Not believable |
+| Score against traffic | 300 visits a month with a score above 50 | Flag |
+| Who they link to | Recent posts link to casino, crypto and CBD sites | Automatic fail. Link farm pattern |
+| Content | No named authors, four or more unrelated links in each post | Guest post farm |
+| Placement offered | In the body, followed, exact match anchor "best accounting software" | Paid followed link with an exact match anchor |
+
+Verdict. Fail. Two automatic fails, so the score is never calculated.
+
+The warning, said once. A paid link that passes ranking credit breaks search engine policy for both sites. If you still want a paid placement on any site, it must carry `rel="sponsored"`, and then it is advertising, not link building. The decision is yours.
+
+What to do with the 150 dollars instead. Put it toward one asset worth linking to. For accounting software, a table of filing deadlines by state that is kept up to date earns links from the small business sites this prospect only pretends to be.
+
+Draft reply, not sent.
+
+```
+Thanks for the offer. We do not pay for followed links, so we will pass.
+If you ever cover filing deadlines, we keep a state by state table you are welcome to cite.
+```

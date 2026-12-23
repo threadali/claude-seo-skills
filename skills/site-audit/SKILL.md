@@ -57,5 +57,21 @@ Always a blocker. Two pages competing for the same query, a money page with no i
 4. What was not checked and why.
 5. The "Limits" line, always the last line of the audit.
 
+## Example
+The top of an audit for an online shop, from a crawl export and Search Console, with no backlink data. Illustrative data.
+
+Summary. The shop has a sound structure but sends search engines mixed signals on a third of its URLs. The three biggest problems are a sitemap that lists 600 dead or hidden URLs, two category pages competing for the main search, and 310 product pages crawled but not indexed because they are near copies. Fixing the first two takes one day and clears the way for every other page.
+
+| # | Issue | Evidence | Layer | Severity | Impact | Effort | Fix | Owner |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Two category pages compete for "mens running shoes" | `/mens-running-shoes/` and `/running-shoes-men/` both get impressions and swap positions between 7 and 15 | Architecture | Blocker | 5 | 1 | Keep the one with more links, 301 the other, update internal links | Developer |
+| 2 | Sitemap lists URLs that cannot be indexed | 600 of 1,900 sitemap URLs return 301 or carry noindex | Crawl and index | Major | 4 | 1 | Generate the sitemap from indexable 200 pages only | Developer |
+| 3 | Product variants are near copies | 310 URLs "crawled, currently not indexed", all colour variants with the same text | On-page | Major | 4 | 3 | One URL per product with variants as options, canonical from the old variant URLs | Developer |
+| 4 | Cart and checkout both blocked and noindex | `Disallow: /cart` in robots.txt and a noindex tag on the same pages | Crawl and index | Minor | 1 | 1 | Low risk on these pages. Keep the block, drop the tag, and never copy this pattern to pages that matter | Developer |
+
+Not checked. Links and authority (no backlink export). Page experience from field data (no access).
+
+Limits. Layers 5 and 6 were not checked. The crawl did not render scripts. Crawl data from the 2nd, Search Console data for the 28 days before it.
+
 ## Limits
 End every audit with a "Limits" line. Name the layers you could not check for lack of data, whether the crawl rendered scripts, and the date of the data.

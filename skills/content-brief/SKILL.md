@@ -40,5 +40,8 @@ Results were read live or pasted, never invented. The site was checked for a pag
 - Length barely affects whether a page is quoted by AI answers. Do not pad.
 - Mark FAQ, how to and product sections so `schema-markup` can follow.
 
+## Example
+A filled brief for "how long do solar batteries last" is in `references/example-brief.md`. Three things in it are worth copying. The answer is written before the article is (field 19). Each claim names its proof and whether you already hold it (field 14). The two sections no ranking page has are marked "ours only" in the structure (field 11).
+
 ## Related skills
 `topical-map` before, `seo-article-writing` and `content-qa` after.

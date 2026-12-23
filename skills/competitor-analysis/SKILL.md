@@ -45,6 +45,27 @@ The sites that beat you in search are often not the companies you think of as ri
 6. Three moves, each with the pages to build or fix, what we add, effort and how to measure it.
 7. What was not checked and why.
 
+## Example
+A standing desk shop names two rival shops as its competitors. The top ten results for its 30 most important searches say otherwise. Illustrative data.
+
+| Domain | Type | Share of the 300 results checked | Strongest page types | Why they win |
+|---|---|---|---|---|
+| reviewsite.example | Publisher | 41 results | "Best standing desk" round ups, single product reviews | Tests the desks itself, with photos and measurements |
+| bigretailer.example | Retailer | 37 | Category pages | Range, reviews on every product, strong brand |
+| rivalshop.example | Direct rival | 22 | Category pages, a desk height calculator | The calculator earns links and ranks for sizing searches |
+| forum.example | Forum | 19 | Threads on wobble and motor noise | Real owners answering real questions |
+| othershop.example | Direct rival | 4 | Product pages | Named by the client, barely present in search |
+
+The real competition for most searches is a review site and a forum, not the two shops the client watches.
+
+| Group | Example searches | Who ranks | Intent | Demand | Fit | Suggested page |
+|---|---|---|---|---|---|---|
+| Sizing | standing desk height calculator, what height should a standing desk be | rivalshop, two ergonomics sites | Informational with a tool | 9,300 a month | High | A height calculator with a size chart |
+| Stability | standing desk wobble, most stable standing desk | forum, reviewsite | Commercial | signal, 14 forum threads this year | High | A wobble test of our own desks with video |
+| Comparison | standing desk vs desk converter | reviewsite, bigretailer | Commercial | 2,400 a month | Medium | A comparison guide |
+
+Three moves. Build the height calculator (the rival's is the only one and earns its links). Publish a wobble test with measurements nobody else has. Add reviews and a buying guide to the category pages to match the retailer.
+
 ## Related skills
 `keyword-research` before or after, `topical-map` to place the gaps in a site plan, `on-page-seo`, `link-building`, `content-brief`.
 

@@ -62,6 +62,24 @@ A store ranks through its category pages for the broad searches and its product 
 4. Page plans for the top categories and the product page template.
 5. What was not checked and why.
 
+## Example
+The filter decision table for a shoe shop with 40 categories and five filters. Illustrative data.
+
+| Filter | Do people search for it? | Decision | URL | Reason |
+|---|---|---|---|---|
+| Gender (men, women, kids) | Yes, "mens running shoes" | Indexable, built as real subcategories | `/running-shoes/men/` | Clear demand and a stable set of products |
+| Brand | Yes, "nike running shoes" | Indexable, one page per brand within a category | `/running-shoes/nike/` | Clear demand. Own title, heading and intro |
+| Colour | Rarely, "black running shoes" has demand, "teal" has none | Indexable for the five colours with demand, noindex for the rest | `/running-shoes/black/` | Decide per value, not per filter |
+| Size | No | Noindex, follow | `?size=9` | Nobody searches by size and stock changes daily |
+| Sort order and price range | No | Blocked in robots.txt | `?sort=`, `?price=` | Pure waste. Thousands of URLs with the same products |
+| Two or more filters together | No | Noindex, follow, canonical to itself | `?color=black&size=9` | Combinations multiply without end |
+
+One finding from the same store, as it goes in the table.
+
+| Issue | Evidence | Fix | Pages affected | Priority |
+|---|---|---|---|---|
+| Discontinued products return 200 with "no longer available" | 1,140 URLs, for example `/p/trail-runner-1/`, 310 of them with links from other sites | 301 the 310 with links to the successor or the category. Return 410 for the rest and remove them from the sitemap | 1,140 | High |
+
 ## Related skills
 `site-audit` and `technical-seo` for the full crawl, `keyword-research`, `schema-markup`, `internal-linking`.
 

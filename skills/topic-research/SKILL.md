@@ -56,5 +56,21 @@ A table, best first, with rank, topic, main topic, theme or reader, reason, proo
 ## Gaps to name honestly
 End every answer with a "Limits" line, even when none bit. Matching is word based, not meaning based. "Proven" needs view counts, which only some platforms give. Past posted or rejected topics are not tracked unless the brand has a log. Say which of these applied.
 
+## Example
+Three candidates for a brand that sells website monitoring, scored with the fast formula. Illustrative data.
+
+| Rank | Topic | Main topic | Reason | Proof | Score | Working |
+|---|---|---|---|---|---|---|
+| 1 | Why a large CDN outage took down sites that had a backup | uptime monitoring | Hot | 12 h old, in 3 sources, discussion 0.40 | 83 | 0.35 x 0.93 + 0.30 x 0.75 + 0.35 x 0.80 |
+| 2 | How one team cut false alerts by half | alerting | Proven | Competitor video, 12,000 views, 3.2x their usual 3,700 | 71 | 0.35 x 0.57 + 0.30 x 1.00 + 0.35 x 0.60 |
+| 3 | Why does my uptime check pass while users see errors | synthetic monitoring | Problem | Forum question, 9 answers, 24 points, 5 days old | 45 | 0.35 x 0.29 + 0.30 x 0.30 + 0.35 x 0.75 |
+
+How the first score is built. Freshness is 1 minus 12 divided by 168, which is 0.93. Strength for a hot item is the larger of its pull (0.40) and sources divided by 4 (0.75). Topic share is 0.80. The weighted sum is 0.83, shown as 83.
+
+Counts. Read 64, kept 3, dropped 61. No main topic 38, no reason to post now 14, already covered 6, maintenance notice 3.
+Could not read. One forum that needs a login.
+
+Limits. Matching is word based. View counts were available for video only. No log of past posts was supplied, so the list is unchecked against what was already published.
+
 ## Related skills
 `topic-sources` (where to find candidates), `keyword-research` (grouping searches by intent), `topical-map`, `content-brief` (after a topic is chosen), `content-refresh`.

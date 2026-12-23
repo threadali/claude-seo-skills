@@ -53,6 +53,31 @@ Take one published page and one search, find why the page loses to the ones abov
 3. The gap table against the ranking pages.
 4. What to measure. Position, clicks and click through rate for the main search, 28 days before against 28 days starting a week after the change.
 
+## Example
+The page `/solar-batteries/` and the search "solar battery cost". Search Console shows position 14.5 and 7,300 impressions in 28 days. Illustrative data.
+
+Verdict. The page can rank (200, indexable, self canonical). It is the right type, because four of the top five results are product or category pages with a price section. The biggest gap is that every ranking page states a price range in the first screen and this page states none.
+
+| Element | Current | Proposed | Reason | Priority |
+|---|---|---|---|---|
+| Title tag | Solar Batteries, Example Solar (30 characters) | Solar Battery Cost in 2026 with Installed Prices by Size (56 characters) | The search is about cost and the title never says it | High |
+| Opening | Two paragraphs on the company's history | A 50 word answer giving the installed price range for the three sizes sold, with the date | All five ranking pages answer in the first screen | High |
+| Body | No price table | A table with size in kWh, battery price, installation, total. Then what moves the price | Four of five ranking pages have one. It is on the must add list | High |
+| H1 | Our Batteries | Solar battery cost and sizes | Says the same as the title in the reader's words | Medium |
+| Meta description | Empty | What a solar battery costs installed, by size, with what changes the price and how long payback takes. Updated for 2026. | Empty today, so the result shows a random line | Medium |
+| Internal links | One link in, from the menu | Links from the two battery articles with the anchor "solar battery cost" | The blog post on the same search competes with this page | Medium |
+| Schema | None | Product with Offer for each size, matching the table | Makes price in results possible. No promise | Low |
+
+| Subtopic | Us | Ranking pages | Action |
+|---|---|---|---|
+| Installed price range | No | 5 of 5 | Must add |
+| Price by battery size | No | 4 of 5 | Must add |
+| What changes the price | No | 4 of 5 | Must add |
+| Payback time | No | 3 of 5 | Must add |
+| Real invoices from our own installs | No | 0 of 5 | Ours only, the reason to prefer this page |
+
+Measure position, clicks and click rate for "solar battery cost", 28 days before against 28 days starting a week after the change.
+
 ## Related skills
 `content-refresh` (which pages to fix first), `content-qa` (grade a draft before publishing), `internal-linking`, `schema-markup`.
 
