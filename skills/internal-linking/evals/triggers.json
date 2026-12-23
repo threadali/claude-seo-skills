@@ -1,0 +1,24 @@
+{
+  "skill_name": "internal-linking",
+  "should_trigger": [
+    "add internal links to my new article",
+    "find orphan pages on my site",
+    "build an internal linking strategy for my topic cluster",
+    "what anchor text should I use for internal links",
+    "how many internal links should a page have"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "how do I get backlinks",
+      "goes_to": "link-building"
+    },
+    {
+      "phrase": "fix a 301 redirect chain",
+      "goes_to": "technical-seo"
+    },
+    {
+      "phrase": "plan my pillar pages",
+      "goes_to": "topical-map"
+    }
+  ]
+}

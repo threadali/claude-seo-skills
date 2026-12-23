@@ -5,13 +5,13 @@ A team of Claude Code agents that work like a real SEO agency. You talk to the S
 | Agent | Does | Skills it uses |
 |---|---|---|
 | `seo-account-lead` | Plans, hands off, checks and reports back | all, through the team |
-| `seo-strategist` | Keyword map, competitor gaps, topical map, publish order | keyword-research, competitor-analysis, topical-map, programmatic-seo, topic-research |
-| `technical-seo-auditor` | Audits, crawl and index fixes, structured data, site moves | site-audit, technical-seo, schema-markup, internal-linking, site-migration, international-seo, ecommerce-seo |
-| `content-strategist` | Topic picks, briefs, refresh plans, single page fixes | topic-research, topic-sources, content-brief, content-refresh, on-page-seo |
+| `seo-strategist` | Strategy and roadmap, keyword map, competitor gaps, topical map, publish order | seo-strategy, keyword-research, competitor-analysis, topical-map, programmatic-seo, topic-research |
+| `technical-seo-auditor` | Audits, crawl and index fixes, structured data, site moves | site-audit, technical-seo, schema-markup, internal-linking, site-migration, international-seo, ecommerce-seo, image-seo, eeat-audit |
+| `content-strategist` | Topic picks, briefs, refresh plans, single page fixes | topic-research, topic-sources, content-brief, content-refresh, on-page-seo, eeat-audit |
 | `seo-content-writer` | Articles and pages, pre-publish QA | seo-article-writing, content-qa, schema-markup |
 | `link-builder` | Link plans, prospect checks, outreach drafts | link-building |
 | `local-seo-specialist` | Business profile, maps, reviews, local pages | local-seo, schema-markup, content-brief |
-| `reporting-analyst` | Monthly reports, KPI setup, drop diagnosis | seo-reporting, content-refresh |
+| `reporting-analyst` | Monthly reports, KPI setup, drop diagnosis | seo-reporting, traffic-drop-diagnosis, content-refresh |
 
 ## How a job flows
 1. You ask the lead, for example "grow organic leads for example.com".

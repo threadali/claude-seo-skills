@@ -1,0 +1,24 @@
+{
+  "skill_name": "site-audit",
+  "should_trigger": [
+    "audit my website for seo",
+    "run an seo health check on example.com",
+    "why isn't my site ranking on google",
+    "can you do a full seo audit of our new client's site",
+    "I need an seo audit report I can send to a client"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "check this one published blog post against the keyword best crm software",
+      "goes_to": "on-page-seo"
+    },
+    {
+      "phrase": "our pages show crawled currently not indexed in search console",
+      "goes_to": "technical-seo"
+    },
+    {
+      "phrase": "organic traffic fell 40% last week, find out why",
+      "goes_to": "traffic-drop-diagnosis"
+    }
+  ]
+}

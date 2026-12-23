@@ -1,0 +1,24 @@
+{
+  "skill_name": "seo-strategy",
+  "should_trigger": [
+    "create an seo strategy for my startup",
+    "give me a 90 day seo plan",
+    "where do I start with seo for a brand new website",
+    "how long will seo take and how much traffic can we expect",
+    "what should we prioritize in seo next quarter"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "build a topical map for my niche",
+      "goes_to": "topical-map"
+    },
+    {
+      "phrase": "run a full seo audit",
+      "goes_to": "site-audit"
+    },
+    {
+      "phrase": "write a go to market plan for our product launch",
+      "goes_to": "none"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "content-qa",
+  "should_trigger": [
+    "review my article before I publish it",
+    "is this draft ready to go live",
+    "grade this blog post draft for seo",
+    "run a pre publish checklist on this landing page draft",
+    "check the claims and sources in this draft"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "this page is live and not ranking, what do I change",
+      "goes_to": "on-page-seo"
+    },
+    {
+      "phrase": "write the article from this brief",
+      "goes_to": "seo-article-writing"
+    },
+    {
+      "phrase": "audit the e-e-a-t of our site",
+      "goes_to": "eeat-audit"
+    }
+  ]
+}

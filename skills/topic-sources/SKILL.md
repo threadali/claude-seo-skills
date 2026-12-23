@@ -63,3 +63,24 @@ For every source record per run the items found, items kept, outcome (fetched, s
 2. Pick 3 to 6 source kinds that fit. A developer tool suits Hacker News, Stack Exchange, Dev.to and Discourse. A local business suits review sites, Google autocomplete and local forums.
 3. Query with the main topic words (6 at most per source) plus question words.
 4. Hand the raw items to `topic-research`. Report which sources you could not read and why.
+
+## Example
+A run for a brand that sells website monitoring, with the source health log it must return. Illustrative data.
+
+Sources picked. Hacker News, Stack Exchange, Dev.to, one Discourse forum, two competitor feeds. Six kinds, chosen because the readers are developers.
+
+| Source | Query | Found | Kept | Outcome | Status over the last runs |
+|---|---|---|---|---|---|
+| Hacker News | uptime monitoring, outage, alert fatigue | 8 | 3 | Fetched | Working |
+| Stack Exchange (serverfault) | uptime check passes users see errors | 8 | 2 | Fetched | Working |
+| Dev.to | tag monitoring, top 7 days | 8 | 1 | Fetched | Working |
+| Discourse forum | latest.json | 0 | 0 | Blocked, login wall | Not working, was working last week |
+| Competitor feed A | RSS | 6 | 1 | Fetched | Working |
+| Competitor feed B | RSS | 0 | 0 | Error, feed returns 404 | Partly |
+| Reddit | site:reddit.com through a search engine, titles only | 5 | 1 | Fetched, titles only | Working |
+
+Requests 9 of the 12 allowed. One request a second per host. Stored title, link, date and counts only.
+
+Went from working to failing. The Discourse forum now asks for a login. It is marked "can't read" and was not retried. Ask the owner whether a paste of the week's top threads is worth the time.
+
+The eight kept items go to `topic-research` for screening and scoring.

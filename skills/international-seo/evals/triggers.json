@@ -1,0 +1,24 @@
+{
+  "skill_name": "international-seo",
+  "should_trigger": [
+    "set up hreflang tags for en-us, en-gb and de",
+    "our uk page is ranking in the us instead of the us page",
+    "should we use subfolders or country domains for international expansion",
+    "fix hreflang no return tag errors",
+    "we're launching the site in spanish, what's the seo plan"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "rank my business in three cities in texas",
+      "goes_to": "local-seo"
+    },
+    {
+      "phrase": "translate this article into french",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "change our domain from .co.uk to .com",
+      "goes_to": "site-migration"
+    }
+  ]
+}

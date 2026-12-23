@@ -1,0 +1,24 @@
+{
+  "skill_name": "link-building",
+  "should_trigger": [
+    "how do I get backlinks to my site",
+    "someone offered me a guest post for $100, should I take it",
+    "is this website a good link prospect",
+    "write outreach emails for link building",
+    "should I disavow these spammy links"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "plan the internal links for my blog",
+      "goes_to": "internal-linking"
+    },
+    {
+      "phrase": "write a press release for our funding round",
+      "goes_to": "sibling:press-worthy-pr-claude-skills"
+    },
+    {
+      "phrase": "who are my real competitors in search",
+      "goes_to": "competitor-analysis"
+    }
+  ]
+}

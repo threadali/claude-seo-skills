@@ -1,0 +1,24 @@
+{
+  "skill_name": "on-page-seo",
+  "should_trigger": [
+    "optimize this page for the keyword emergency plumber austin",
+    "why is my page stuck on page 2",
+    "write a better title tag and meta description for this url",
+    "on-page seo checklist for a blog post that's already published",
+    "compare my landing page to the top 3 results and tell me what's missing"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "review my draft before I publish it",
+      "goes_to": "content-qa"
+    },
+    {
+      "phrase": "which of my old posts should I update first",
+      "goes_to": "content-refresh"
+    },
+    {
+      "phrase": "audit my whole site",
+      "goes_to": "site-audit"
+    }
+  ]
+}

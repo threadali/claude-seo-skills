@@ -1,0 +1,24 @@
+{
+  "skill_name": "image-seo",
+  "should_trigger": [
+    "how do I write alt text for my product photos",
+    "my audit says 500 images are missing alt tags",
+    "should I use webp or avif",
+    "why don't my images show up in google images",
+    "optimize the images on my blog for seo"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "generate a hero image for my post",
+      "goes_to": "none"
+    },
+    {
+      "phrase": "my lcp is 4.2 seconds, fix my core web vitals",
+      "goes_to": "sibling:fast-lane-performance-claude-skills"
+    },
+    {
+      "phrase": "add product schema with price",
+      "goes_to": "schema-markup"
+    }
+  ]
+}

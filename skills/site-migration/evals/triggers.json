@@ -1,0 +1,24 @@
+{
+  "skill_name": "site-migration",
+  "should_trigger": [
+    "we're changing our domain name, how do we keep our rankings",
+    "migrating from wordpress to webflow, give me the seo checklist",
+    "build a 301 redirect map for our redesign",
+    "moving from http to https, what should I check",
+    "we're merging two websites into one"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "one page has a redirect chain, fix it",
+      "goes_to": "technical-seo"
+    },
+    {
+      "phrase": "traffic dropped and we haven't changed anything on the site",
+      "goes_to": "traffic-drop-diagnosis"
+    },
+    {
+      "phrase": "add a german version of our site",
+      "goes_to": "international-seo"
+    }
+  ]
+}

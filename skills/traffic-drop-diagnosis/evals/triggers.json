@@ -1,0 +1,24 @@
+{
+  "skill_name": "traffic-drop-diagnosis",
+  "should_trigger": [
+    "why did my organic traffic drop",
+    "our rankings disappeared overnight",
+    "did the google core update hit us",
+    "do we have a google penalty",
+    "traffic has been declining slowly for 6 months, diagnose it"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the monthly seo report",
+      "goes_to": "seo-reporting"
+    },
+    {
+      "phrase": "which old posts are worth updating",
+      "goes_to": "content-refresh"
+    },
+    {
+      "phrase": "our google ads traffic dropped",
+      "goes_to": "sibling:click-magnet-ads-claude-skills"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "content-brief",
+  "should_trigger": [
+    "write a content brief for how to choose a crm",
+    "create an outline for a blog post on solar battery cost",
+    "I need a brief for my freelance writer on this keyword",
+    "what headings should an article targeting this keyword have",
+    "what do I need to include to beat the pages ranking for this search"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write the article for me",
+      "goes_to": "seo-article-writing"
+    },
+    {
+      "phrase": "review this draft before it goes live",
+      "goes_to": "content-qa"
+    },
+    {
+      "phrase": "plan all the articles for my niche",
+      "goes_to": "topical-map"
+    }
+  ]
+}

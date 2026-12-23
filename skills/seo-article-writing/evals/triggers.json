@@ -1,0 +1,24 @@
+{
+  "skill_name": "seo-article-writing",
+  "should_trigger": [
+    "write a blog post about how long solar panels last",
+    "turn this brief into a full article",
+    "rewrite this page so it ranks better",
+    "this draft sounds like ai, make it read like a person wrote it",
+    "write seo content for my services page"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write a title tag and meta description for this live page",
+      "goes_to": "on-page-seo"
+    },
+    {
+      "phrase": "write a linkedin post about our launch",
+      "goes_to": "sibling:feed-worthy-social-claude-skills"
+    },
+    {
+      "phrase": "grade my article before I publish",
+      "goes_to": "content-qa"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "skill_name": "competitor-analysis",
+  "should_trigger": [
+    "do an seo competitor analysis for my site",
+    "why is competitor.com outranking me",
+    "keyword gap analysis against these three domains",
+    "who are my real search competitors",
+    "what content do my competitors have that I'm missing"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "compare my page with the top results for this one keyword",
+      "goes_to": "on-page-seo"
+    },
+    {
+      "phrase": "analyze my competitors' facebook ads",
+      "goes_to": "sibling:click-magnet-ads-claude-skills"
+    },
+    {
+      "phrase": "check if this site is good to get a link from",
+      "goes_to": "link-building"
+    }
+  ]
+}

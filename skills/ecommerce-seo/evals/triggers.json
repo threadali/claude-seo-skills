@@ -1,0 +1,24 @@
+{
+  "skill_name": "ecommerce-seo",
+  "should_trigger": [
+    "seo for my shopify store",
+    "how do I optimize product pages for google",
+    "my category pages aren't ranking",
+    "what do I do with out of stock product pages",
+    "filter urls are creating thousands of duplicate pages on my woocommerce site"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "write product copy that converts better",
+      "goes_to": "sibling:human-touch-copywriting-claude-skills"
+    },
+    {
+      "phrase": "write product json-ld with price and reviews",
+      "goes_to": "schema-markup"
+    },
+    {
+      "phrase": "we're moving our store from magento to shopify",
+      "goes_to": "site-migration"
+    }
+  ]
+}

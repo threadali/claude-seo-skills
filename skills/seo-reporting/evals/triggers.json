@@ -1,0 +1,24 @@
+{
+  "skill_name": "seo-reporting",
+  "should_trigger": [
+    "build a monthly seo report for my client",
+    "what kpis should I report for seo",
+    "write an executive summary of our seo performance this quarter",
+    "how do I report traffic from chatgpt in the seo report",
+    "impressions are up but clicks are down, how do I explain it in the report"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "our traffic dropped 40%, find out why",
+      "goes_to": "traffic-drop-diagnosis"
+    },
+    {
+      "phrase": "set up ga4 conversion tracking",
+      "goes_to": "sibling:measured-analytics-claude-skills"
+    },
+    {
+      "phrase": "which pages should we refresh",
+      "goes_to": "content-refresh"
+    }
+  ]
+}

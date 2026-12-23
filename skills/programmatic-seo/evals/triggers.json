@@ -1,0 +1,24 @@
+{
+  "skill_name": "programmatic-seo",
+  "should_trigger": [
+    "I want to build 5,000 city pages from a template",
+    "plan a programmatic seo project for our integrations pages",
+    "are my generated location pages doorway pages",
+    "google isn't indexing my pseo pages",
+    "create tool vs tool comparison pages at scale"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "set up my google business profile for 3 locations",
+      "goes_to": "local-seo"
+    },
+    {
+      "phrase": "fix the filter urls on my shopify store",
+      "goes_to": "ecommerce-seo"
+    },
+    {
+      "phrase": "create a topical map for my blog",
+      "goes_to": "topical-map"
+    }
+  ]
+}

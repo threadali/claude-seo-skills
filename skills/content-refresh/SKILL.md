@@ -1,6 +1,6 @@
 ---
 name: content-refresh
-description: Find which published pages to update from Search Console and GA4 data and turn each problem into a refresh brief with evidence and a before and after measurement. Use when asked why traffic dropped on a page, to find content decay, striking distance or quick win keywords (positions 4 to 20), pages with low click through rate, keyword cannibalisation between your own pages, queries a page does not answer, outdated content to update, or to plan a content refresh or content pruning.
+description: Find which published pages to update from Search Console and GA4 data and turn each problem into a refresh brief with evidence and a before and after measurement. Use when asked why traffic dropped on a page, to find content decay, striking distance or quick win keywords (positions 4 to 20), pages with low click through rate, keyword cannibalisation between your own pages, queries a page does not answer, outdated content to update, or to plan a content refresh or content pruning. A drop across the whole site has its own skill, traffic-drop-diagnosis.
 metadata:
   version: 1.0.0
 ---

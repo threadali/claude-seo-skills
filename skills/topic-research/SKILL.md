@@ -36,7 +36,7 @@ Where to look is a separate skill, `topic-sources`.
 
 ## Fast formula (posts and videos)
 `score = 0.35 x freshness + 0.30 x strength + 0.35 x min(1, topic share)`
-- freshness = max(0, 1 - age_hours / 168). Undated items use 72 hours and can never be "hot".
+- `freshness = max(0, 1 - age_hours / 168)`. Undated items use 72 hours and can never be "hot".
 - strength for proven = min(1, views / (3 x usual)), for hot = max(pull, min(1, sources / 4)), for problem = max(0.3, pull).
 - pull = min(1, (points or score + 2 x (comments or answers)) / 200).
 - topic share = how much of the main topic the text covers.

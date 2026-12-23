@@ -48,7 +48,7 @@ Always a blocker. Two pages competing for the same query, a money page with no i
 - Judge page speed on field data from real users, not lab scores alone.
 - Never promise rankings or rich results. Say what the fix makes possible.
 - Data you do not have is listed as "not checked", never guessed. A partial audit says which layers it covered.
-- Deep dives live in other skills. Crawl and index detail in `technical-seo`, structured data in `schema-markup`, links in `link-building`, internal links in `internal-linking`, a single page in `on-page-seo`, online stores in `ecommerce-seo`, several countries or languages in `international-seo`, a site move in `site-migration`.
+- Deep dives live in other skills. Crawl and index detail in `technical-seo`, structured data in `schema-markup`, links in `link-building`, internal links in `internal-linking`, a single page in `on-page-seo`, online stores in `ecommerce-seo`, several countries or languages in `international-seo`, a site move in `site-migration`, a fall in traffic in `traffic-drop-diagnosis`, trust and expertise in `eeat-audit`, images in `image-seo`. For what to do first across all of it, `seo-strategy`.
 
 ## Output format
 1. Summary in five sentences or fewer. Health in one line, the three biggest problems, what fixing them unlocks.

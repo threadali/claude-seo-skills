@@ -1,6 +1,6 @@
 ---
 name: topical-map
-description: Plan every page a site needs to be the go to source on a subject, as a topical map of pillar and supporting pages with what already exists, what to build, what to merge, parents, links and a publish order. Use when asked for a topical map, topic clusters, a content plan or content strategy, a hub and spoke or pillar page structure, site architecture for content, how to build topical authority, what to write first, or how many articles a niche needs.
+description: Plan every page a site needs to be the go to source on a subject, as a topical map of pillar and supporting pages with what already exists, what to build, what to merge, parents, links and a publish order. Use when asked for a topical map, topic clusters, a content plan or content strategy, a hub and spoke or pillar page structure, site architecture for content, how to build topical authority, what to write first, or how many articles a niche needs. For the whole plan across technical work, content and links use seo-strategy.
 metadata:
   version: 2.0.0
 ---
@@ -40,7 +40,7 @@ A topical map is the list of pages a site needs to own a subject, built from wha
 Never publish many supporting pages before the pillars they support. Depth beats width.
 
 ## Output format
-One row per page. ID, fate (improve, merge, new, section), pillar or supporting, parent, working title, URL (existing or planned), main query, other queries, intent, reader and stage, demand (volume, "signal: ...", or "not counted"), what we can add, links out with anchors, phase, status. Under the table, two short lists. Questions with no row yet (gaps). Groups left out, with the reason.
+One row per page. ID, fate (improve, merge, new, section), pillar or supporting, parent, working title, URL (existing or planned), main query, other queries, intent, reader and stage, demand (volume, `signal: ...`, or "not counted"), what we can add, links out with anchors, phase, status. Under the table, two short lists. Questions with no row yet (gaps). Groups left out, with the reason.
 
 ## Gate before briefs
 - Every live page on the subject appears in the map, with a fate.

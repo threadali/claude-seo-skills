@@ -64,7 +64,7 @@ Verdict. The page can rank (200, indexable, self canonical). It is the right typ
 | Opening | Two paragraphs on the company's history | A 50 word answer giving the installed price range for the three sizes sold, with the date | All five ranking pages answer in the first screen | High |
 | Body | No price table | A table with size in kWh, battery price, installation, total. Then what moves the price | Four of five ranking pages have one. It is on the must add list | High |
 | H1 | Our Batteries | Solar battery cost and sizes | Says the same as the title in the reader's words | Medium |
-| Meta description | Empty | What a solar battery costs installed, by size, with what changes the price and how long payback takes. Updated for 2026. | Empty today, so the result shows a random line | Medium |
+| Meta description | Empty | What a solar battery costs installed, by size, with what changes the price and how long payback takes. Real prices from our own 2026 installs. | Empty today, so the result shows a random line | Medium |
 | Internal links | One link in, from the menu | Links from the two battery articles with the anchor "solar battery cost" | The blog post on the same search competes with this page | Medium |
 | Schema | None | Product with Offer for each size, matching the table | Makes price in results possible. No promise | Low |
 
@@ -79,7 +79,7 @@ Verdict. The page can rank (200, indexable, self canonical). It is the right typ
 Measure position, clicks and click rate for "solar battery cost", 28 days before against 28 days starting a week after the change.
 
 ## Related skills
-`content-refresh` (which pages to fix first), `content-qa` (grade a draft before publishing), `internal-linking`, `schema-markup`.
+`content-refresh` (which pages to fix first), `content-qa` (grade a draft before publishing), `internal-linking`, `schema-markup`, `image-seo`, `eeat-audit`.
 
 ## Limits
 Say whether you read the rendered HTML or only the visible text, whether the results were live or pasted, and whether Search Console data was available.

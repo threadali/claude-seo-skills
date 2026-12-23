@@ -1,0 +1,24 @@
+{
+  "skill_name": "eeat-audit",
+  "should_trigger": [
+    "do an e-e-a-t audit of my site",
+    "how do I show expertise and trust on my health blog",
+    "set up author pages the right way",
+    "is my content trustworthy enough for a ymyl topic",
+    "review our content quality after the core update"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "review this draft before publishing",
+      "goes_to": "content-qa"
+    },
+    {
+      "phrase": "we lost half our traffic after the core update, why",
+      "goes_to": "traffic-drop-diagnosis"
+    },
+    {
+      "phrase": "how do I get more google reviews for my shop",
+      "goes_to": "local-seo"
+    }
+  ]
+}

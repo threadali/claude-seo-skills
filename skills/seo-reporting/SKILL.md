@@ -1,6 +1,6 @@
 ---
 name: seo-reporting
-description: Build a monthly or quarterly SEO report that leads with business outcomes, explains every rise and drop, and ends with next steps, from Search Console, GA4, rank tracking and backlink data. Use when asked for an SEO report, a client report, monthly SEO results, KPIs for SEO, why organic traffic changed, how to report AI referral traffic from ChatGPT or Perplexity, impressions up but clicks down, or an executive summary of SEO performance.
+description: Build a monthly or quarterly SEO report that leads with business outcomes, explains every rise and drop, and ends with next steps, from Search Console, GA4, rank tracking and backlink data. Use when asked for an SEO report, a client report, monthly SEO results, KPIs for SEO, how to explain a traffic change to a client, how to report AI referral traffic from ChatGPT or Perplexity, impressions up but clicks down, or an executive summary of SEO performance. To find the cause of a drop use traffic-drop-diagnosis.
 metadata:
   version: 1.0.0
 ---

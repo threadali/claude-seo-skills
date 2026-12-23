@@ -1,0 +1,24 @@
+{
+  "skill_name": "schema-markup",
+  "should_trigger": [
+    "add schema markup to my homepage",
+    "write json-ld for a product with reviews",
+    "search console shows structured data errors, missing field offers",
+    "how do I get star ratings and rich snippets in google",
+    "generate LocalBusiness schema for my dental clinic"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "set up my google business profile",
+      "goes_to": "local-seo"
+    },
+    {
+      "phrase": "write alt text for my product images",
+      "goes_to": "image-seo"
+    },
+    {
+      "phrase": "write the faq section of my article",
+      "goes_to": "seo-article-writing"
+    }
+  ]
+}

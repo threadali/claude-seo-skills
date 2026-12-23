@@ -39,7 +39,7 @@ Different intent means a different page. Same intent in different words means th
 8. **Prioritise.** Fit with what the business sells first, then difficulty, then volume. High volume that does not fit the business is low priority.
 
 ## Output format
-One row per keyword. Keyword, volume (or "signal: ..." or "not counted"), difficulty, intent, question answered, journey stage, source, group id, page type, priority, notes. Sort by group, then by volume, so the top row of each group is the main keyword. The number of groups should roughly equal the number of pages you plan.
+One row per keyword. Keyword, volume (or `signal: ...` or "not counted"), difficulty, intent, question answered, journey stage, source, group id, page type, priority, notes. Sort by group, then by volume, so the top row of each group is the main keyword. The number of groups should roughly equal the number of pages you plan.
 
 ## Gate before handing on (all must be true)
 - Every keyword has an intent, the question it answers, and a journey stage.

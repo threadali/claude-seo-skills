@@ -1,0 +1,24 @@
+{
+  "skill_name": "keyword-research",
+  "should_trigger": [
+    "do keyword research for a home solar company",
+    "group these 200 keywords by intent",
+    "which keywords should this page target",
+    "find long tail and question keywords for standing desks",
+    "build me a keyword map from my search console queries"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "build a topical map for my niche",
+      "goes_to": "topical-map"
+    },
+    {
+      "phrase": "what keywords do my competitors rank for that I don't",
+      "goes_to": "competitor-analysis"
+    },
+    {
+      "phrase": "what's trending that we should post about this week",
+      "goes_to": "topic-research"
+    }
+  ]
+}

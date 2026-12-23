@@ -1,0 +1,24 @@
+{
+  "skill_name": "topical-map",
+  "should_trigger": [
+    "create a topical map for a personal injury law firm",
+    "plan topic clusters and pillar pages for my blog",
+    "how many articles do I need to cover this niche",
+    "what should I write first to build topical authority",
+    "build a hub and spoke content plan for home fitness"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "give me an seo strategy for the next quarter",
+      "goes_to": "seo-strategy"
+    },
+    {
+      "phrase": "write a content brief for this keyword",
+      "goes_to": "content-brief"
+    },
+    {
+      "phrase": "find trending topics to post about this week",
+      "goes_to": "topic-research"
+    }
+  ]
+}

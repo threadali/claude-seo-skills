@@ -1,0 +1,24 @@
+{
+  "skill_name": "local-seo",
+  "should_trigger": [
+    "how do I rank in the google map pack",
+    "optimize my google business profile",
+    "local seo for a plumber in denver",
+    "how do I get more google reviews",
+    "my business has 4 locations, how do I do seo for each"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "seo for my online store that ships nationwide",
+      "goes_to": "ecommerce-seo"
+    },
+    {
+      "phrase": "write LocalBusiness json-ld for my clinic",
+      "goes_to": "schema-markup"
+    },
+    {
+      "phrase": "run google ads for my dental clinic",
+      "goes_to": "sibling:click-magnet-ads-claude-skills"
+    }
+  ]
+}

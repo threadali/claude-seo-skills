@@ -1,22 +1,25 @@
 # Page One · Claude SEO Skills and Agents
 
-Claude SEO skills for Claude Code that take a site from first audit to page one. You get 21 skills and 8 agents for technical SEO audits, keyword research, topical maps, content briefs, article writing, schema markup, local SEO, link building and reporting. Install once and ask in plain words.
+Claude SEO skills for Claude Code that take a site from first audit to page one. You get 25 skills, 8 agents and 9 checker scripts for SEO strategy, technical SEO audits, keyword research, topical maps, content briefs, article writing, schema markup, local SEO, ecommerce SEO, link building and reporting. Install once and ask in plain words.
 
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#install-in-60-seconds)
-[![Skills 21](https://img.shields.io/badge/skills-21-brightgreen.svg)](#the-21-seo-skills)
+[![Skills 25](https://img.shields.io/badge/skills-25-brightgreen.svg)](#the-25-seo-skills)
 [![Agents 8](https://img.shields.io/badge/agents-8-brightgreen.svg)](#the-seo-agent-team)
 
 **Who it is for.** Site owners, in house marketers, freelancers and SEO agencies who want Claude to do SEO work the way a careful agency does it.
 
 **What you get.**
 
+- An SEO strategy and 90 day roadmap built on the one thing holding the site back
 - A full SEO site audit with every fix ranked by impact and effort
 - A keyword map and a topical map that give every search exactly one page
 - Content briefs, SEO articles and a pass or fail check before anything goes live
 - Technical SEO fixes for crawling, indexing, redirects, hreflang and site migrations
 - Playbooks for local SEO, ecommerce SEO, programmatic SEO and link building
-- A monthly SEO report that explains every rise and drop
+- A monthly SEO report that explains every rise and drop, and a diagnosis when traffic falls
+- Nine small Python scripts that check redirect maps, hreflang, JSON-LD, internal links, images and Search Console exports
+- A worked example inside every skill, so you can see the output before you ask
 - No paid SEO tools needed to start, and nothing published without your yes
 
 ## Install in 60 seconds
@@ -39,7 +42,7 @@ cp -r page-one-seo-claude-skills/skills/* ~/.claude/skills/
 cp page-one-seo-claude-skills/agents/*.md ~/.claude/agents/
 ```
 
-## The 21 SEO skills
+## The 25 SEO skills
 
 The skills follow one method from research to reporting, so the output of one is the input of the next.
 
@@ -61,11 +64,14 @@ flowchart LR
 | `schema-markup` | Write and check JSON-LD structured data that matches the page |
 | `site-migration` | Move domain, platform or URLs with a redirect map and a launch day list |
 | `international-seo` | Set up hreflang and the right structure for several countries or languages |
+| `image-seo` | Give every image a file name, alt text, format and loading rule that works for search and speed |
+| `eeat-audit` | Score a site for experience, expertise, authority and trust, with the fix for each gap |
 
-### Keyword research and content strategy skills
+### SEO strategy, keyword research and content planning skills
 
 | Skill | Ask it to |
 |---|---|
+| `seo-strategy` | Find what holds the site back and plan the next 90 days with owners, KPIs and an honest traffic range |
 | `keyword-research` | Map searches by intent so every group gets exactly one page |
 | `competitor-analysis` | Find who really ranks for your searches and the keyword, content and link gaps |
 | `topical-map` | Plan pillar and supporting pages with parents, links and a publish order |
@@ -90,12 +96,35 @@ flowchart LR
 | `ecommerce-seo` | Fix category pages, product pages, filters and out of stock pages on an online store |
 | `link-building` | Earn backlinks and check every prospect before outreach |
 
-### SEO reporting and content refresh skills
+### SEO reporting, traffic drop and content refresh skills
 
 | Skill | Ask it to |
 |---|---|
 | `seo-reporting` | Report outcomes, explain every rise and drop, set next steps |
 | `content-refresh` | Find decaying pages and quick wins in Search Console and plan the fix |
+| `traffic-drop-diagnosis` | Find why organic traffic or rankings dropped and what to do first |
+
+## SEO scripts that run without any install
+
+Nine of the skills carry a small Python script. Each one needs Python 3 and nothing else, reads a file you already have, and prints a table you can paste into a report. Sample data sits next to each script so you can try it first.
+
+| Script | In skill | What it checks |
+|---|---|---|
+| `check_page.py` | `technical-seo` | One URL. Redirect hops, robots.txt, noindex, canonical, title, H1 and signals that disagree |
+| `check_redirect_map.py` | `site-migration` | A redirect map before launch. Loops, chains, double targets, dead targets, too many pages sent home |
+| `check_jsonld.py` | `schema-markup` | JSON-LD in a saved page. Parse errors, missing properties, broken ids, wrong price and date formats |
+| `check_hreflang.py` | `international-seo` | Hreflang tags. Invalid codes, missing return links, missing self reference and x-default |
+| `link_graph.py` | `internal-linking` | An internal link export. Orphan pages, click depth, weak pages and anchor problems |
+| `check_images.py` | `image-seo` | Images in a saved page. Alt text, file names, sizes, lazy loading and formats |
+| `group_by_serp.py` | `keyword-research` | Keyword grouping by shared results, so each group becomes one page |
+| `gsc_quick_wins.py` | `content-refresh` | A Search Console export. Striking distance searches, low click rate and one search split over two pages |
+| `gsc_compare.py` | `traffic-drop-diagnosis` | Two Search Console exports. Who lost clicks and whether it was rank, demand, click rate or a page that is gone |
+
+Try one from the repo folder.
+
+```
+python skills/site-migration/scripts/check_redirect_map.py skills/site-migration/examples/redirect-map.csv
+```
 
 ## The SEO agent team
 
@@ -114,6 +143,19 @@ Three of the nine fixes it returned, unedited.
 | 7 | **Name the common alternatives in `whentouse.html`**, with one fair section covering PostgreSQL, MySQL and plain files. | The page compares SQLite with client/server databases only as a category, plus the "competes with fopen()" line. People probably search by name (my guess). | Medium | Low |
 
 It also listed what it could not check and marked every search phrase as a guess. The full output with the topical map and the brief is in [docs/examples/first-seo-review.md](docs/examples/first-seo-review.md). The site is a neutral public example, not a client.
+
+### A second example, straight from a script
+
+A traffic drop on a made up solar site, 28 days before against 28 days after a redesign. This is the unedited output of `gsc_compare.py` on the sample files in the repo.
+
+| Cause | Rows | Clicks lost | Share |
+|---|---|---|---|
+| rank loss | 2 | 1860 | 69% |
+| gone | 1 | 480 | 18% |
+| demand loss | 1 | 330 | 12% |
+| click loss | 3 | 35 | 1% |
+
+Two money pages lost rank on the day their template changed, one page vanished because its URL changed with no redirect, and one article lost only seasonal demand. The `traffic-drop-diagnosis` skill reads this table and tells you which of the three needs work.
 
 ## How it behaves
 
@@ -140,6 +182,14 @@ The plugin install is for Claude Code. Each skill is a standard `SKILL.md` folde
 ### Which skill should I start with?
 
 Start with `site-audit` on a site that already exists, or `keyword-research` on a new one. If you are not sure, ask the `seo-account-lead` agent and it will plan the order.
+
+### Why did my organic traffic drop and can Claude find out?
+
+Ask "why did my organic traffic drop" and give it two Search Console exports. The `traffic-drop-diagnosis` skill sizes the drop, rules out tracking and seasonal causes, names the kind of loss for each page and matches it to a cause. It will not call something a penalty unless the manual actions report says so.
+
+### How were the skills tested?
+
+Every skill has a test case with pass marks in its `evals` folder and a file of five requests that should load it and three that should not. All 200 trigger phrases route to the right skill in a description only routing test. Every script was run on the sample data that ships with it. `python scripts/check_repo.py` checks the whole repo.
 
 ### Will it change or publish anything on my site?
 

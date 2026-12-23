@@ -53,5 +53,33 @@ Cut on sight. Openers like "In today's fast paced world" or "It is important to 
 - Stay inside the length range. Longer is not better.
 - Hand over the draft with a short note. Claims marked `[NEEDS PROOF]`, brief items you could not meet, and what would make it stronger.
 
+## Example
+One opening, before and after the edit passes. The brief asks "how long do solar batteries last" and gives the answer and the angle. Illustrative data.
+
+Before.
+
+> In today's fast paced world, more and more homeowners are looking to unlock the benefits of solar energy. Moreover, batteries are a robust, seamless and game changing addition to any system. But how long do they really last? It may depend on various factors. Let's delve in.
+
+After.
+
+> Most home solar batteries are sold with a ten year warranty and are designed to keep working beyond it, with less capacity each year. How long yours lasts depends mainly on heat, how deeply it is drained each day and the chemistry. Below are readings from 34 batteries we fitted in 2019, taken this year.
+
+| Pass | What changed |
+|---|---|
+| Concrete | "Various factors" became heat, depth of daily drain and chemistry. "More and more homeowners" was cut because it had no number |
+| Direct | The answer moved to the first sentence. "It may depend" became "depends" |
+| Natural | The closing question and "Let's delve in" were cut |
+| Reader stakes | The last sentence says what proof the reader is about to get |
+| Mechanics | 55 words, inside the 40 to 60 word answer. "Moreover" and the list of three adjectives are gone |
+
+The hand over note that goes with the draft.
+
+```
+Words 1,640, range in the brief 1,400 to 1,900.
+Numbers. 9 in the draft, 8 sourced. 1 marked [NEEDS PROOF: share of capacity left at year six, waiting for the service team's export].
+Headings match the brief, 6 of 6, none added.
+Links. 2 of 2 planned links placed with their anchors.
+```
+
 ## Related skills
 `content-brief` before, `content-qa` after, `schema-markup` for the page's structured data.

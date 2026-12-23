@@ -1,0 +1,24 @@
+{
+  "skill_name": "technical-seo",
+  "should_trigger": [
+    "search console says crawled currently not indexed for 300 pages",
+    "is my robots.txt blocking google",
+    "fix the canonical tag issues on my site",
+    "my react site isn't getting indexed, is it a javascript rendering problem",
+    "check my xml sitemap and redirect chains"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "we're moving from wordpress to shopify next month, what do we need for seo",
+      "goes_to": "site-migration"
+    },
+    {
+      "phrase": "set up hreflang for our french and german versions",
+      "goes_to": "international-seo"
+    },
+    {
+      "phrase": "add product schema to my page",
+      "goes_to": "schema-markup"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: content-qa
-description: Grade an SEO article or page draft before publishing, part by part with pass marks, check every claim against its proof, and judge honestly whether it beats the pages that rank, with the exact fix for each failure. Use when asked to review, proofread for SEO, quality check, grade or approve an article, blog post or landing page, check a draft before publishing, find why a draft is not ready, or run a pre publish checklist on headings, title, meta, links, images, schema and author details. For a page that is already live use on-page-seo.
+description: Grade an SEO article or page draft before publishing, part by part with pass marks, check every claim against its proof, and judge honestly whether it beats the pages that rank, with the exact fix for each failure. Use when asked to review, proofread for SEO, quality check, grade or approve an article, blog post or landing page, check a draft before publishing, find why a draft is not ready, or run a pre publish checklist on headings, title, meta, links, images, schema and author details. For a page that is already live use on-page-seo. For trust and expertise across a site use eeat-audit.
 metadata:
   version: 2.1.0
 ---

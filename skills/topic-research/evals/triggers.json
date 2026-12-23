@@ -1,0 +1,24 @@
+{
+  "skill_name": "topic-research",
+  "should_trigger": [
+    "find trending topics for our linkedin posts this week",
+    "what should we write about next",
+    "score and rank these 30 content ideas",
+    "give me hot topics in devops right now",
+    "build a shortlist of video ideas for our brand"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "where can I find content ideas without paying for tools",
+      "goes_to": "topic-sources"
+    },
+    {
+      "phrase": "keyword research for crm software",
+      "goes_to": "keyword-research"
+    },
+    {
+      "phrase": "topical map for a crm blog",
+      "goes_to": "topical-map"
+    }
+  ]
+}

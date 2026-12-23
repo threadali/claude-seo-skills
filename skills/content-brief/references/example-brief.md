@@ -32,7 +32,7 @@ A filled brief for a solar installer. Illustrative data. The results and forum l
 16 Internal links    /solar-batteries/ with the anchor "solar battery cost", in the replacement section
                      /blog/is-a-solar-battery-worth-it/ with the anchor "is a solar battery worth it", in the first section
 17 Title             How Long Do Solar Batteries Last? What Ours Hold Today (54 characters)
-18 Meta description  How long a home solar battery lasts, what shortens its life, and what 34 batteries we installed in 2019 still hold today. With warranty small print. (151 characters)
+18 Meta description  How long a home solar battery lasts, what shortens its life, and what 34 batteries we installed in 2019 still hold today. With the warranty small print. (152 characters)
 19 Answer first      Most home solar batteries are sold with a ten year warranty and are designed to keep working beyond it, with less capacity each year. How long yours lasts depends mainly on heat, how deeply it is drained each day and the chemistry. Below are readings from batteries we fitted in 2019. (51 words)
 20 FAQ               Can a solar battery last 20 years (people also ask)
                      What happens to a solar battery after the warranty ends (forum)

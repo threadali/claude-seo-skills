@@ -1,0 +1,24 @@
+{
+  "skill_name": "topic-sources",
+  "should_trigger": [
+    "where can I find content ideas for free",
+    "how do I search reddit and hacker news for topic ideas",
+    "which sources should I read for trending topics in my niche",
+    "can you scrape twitter with proxies to find topics",
+    "our topic list is thin, what other sources can we add"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "score these topics and pick the best five",
+      "goes_to": "topic-research"
+    },
+    {
+      "phrase": "find sites to get backlinks from",
+      "goes_to": "link-building"
+    },
+    {
+      "phrase": "do keyword research for my shop",
+      "goes_to": "keyword-research"
+    }
+  ]
+}

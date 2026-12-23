@@ -1,0 +1,24 @@
+{
+  "skill_name": "content-refresh",
+  "should_trigger": [
+    "which of my old blog posts should I update",
+    "find striking distance keywords in my search console export",
+    "this article lost traffic, how do I refresh it",
+    "find my pages with a low click through rate",
+    "should I delete or prune old content"
+  ],
+  "should_not_trigger": [
+    {
+      "phrase": "the whole site lost traffic after the core update",
+      "goes_to": "traffic-drop-diagnosis"
+    },
+    {
+      "phrase": "write a brand new article on this topic",
+      "goes_to": "seo-article-writing"
+    },
+    {
+      "phrase": "build the monthly report",
+      "goes_to": "seo-reporting"
+    }
+  ]
+}
