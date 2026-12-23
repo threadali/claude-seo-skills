@@ -52,6 +52,7 @@ Each skill has test prompts with pass or fail checks in `skills/<name>/evals/eva
 **seo-article-writing.** After the fixes the draft keeps the brief's headings in order, uses the link with its URL, marks six claims `[NEEDS PROOF]` and has a body of about 1,300 words. The judge still fails it. The output is long and the judge appears not to read all of it, so this case was checked by hand. One real gap remains. The opening still states a common figure (yearly output loss) before marking it for a source.
 
 ## Open
+- Six skills added on 22 December 2026 (on-page-seo, ecommerce-seo, international-seo, programmatic-seo, site-migration, competitor-analysis) each have one case that has not been scored yet. The run above covers the first 15 skills only.
 - Run each case three times to get a steadier score.
 - Find out why link-building answers without loading its skill.
 - Split the article writing check into shorter checks the judge can read.
