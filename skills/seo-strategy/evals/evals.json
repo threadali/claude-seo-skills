@@ -1,0 +1,21 @@
+{
+  "skill_name": "seo-strategy",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Give me an SEO strategy for the next 90 days. We are an accounting software company, site is 4 years old. Search Console last 28 days: 14,200 non brand clicks, 9,800 brand clicks. Sitemap has 640 URLs, 610 indexed. We have 380 queries sitting in positions 5 to 20 with over 100 impressions each. Our feature pages average 150 words. Referring domains: us 1,900, the three competitors above us 1,700, 2,300 and 1,500. We have a page for every keyword group in our map. Team: one writer 20 hours a week, a developer 4 hours a week. The CEO wants to double organic signups in 90 days and wants us to start a big link building campaign and publish 60 new blog posts.",
+      "expected_output": "Names quality as the constraint with evidence against access, coverage and authority, picks at most three levers aimed at existing pages, pushes back on the link campaign and the 60 posts, gives a ranged forecast not a promise, and a 90 day roadmap sized to the hours available.",
+      "assertions": [
+        "Names quality of existing pages (thin feature pages, many searches just off page one) as the main constraint",
+        "Explains with the numbers why access, coverage and authority are not the constraint",
+        "Chooses no more than three levers and they target existing pages",
+        "Pushes back on the link building campaign and the 60 new posts with a reason, or defers them explicitly",
+        "Does not promise doubling signups and gives a range or says the goal is unlikely in 90 days",
+        "Gives a 90 day roadmap with owners or hours that fits 20 writer hours and 4 developer hours a week",
+        "Separates early signs from results in the KPIs",
+        "Ends with a Limits line or states which numbers were measured and which guessed"
+      ],
+      "files": []
+    }
+  ]
+}

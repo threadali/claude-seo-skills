@@ -1,0 +1,20 @@
+{
+  "skill_name": "image-seo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our audit tool says 1,800 product images have missing alt text. The product template outputs <img src=\"/media/IMG_20931.JPG\" loading=\"lazy\"> for the main photo and for the gallery photos. Each product has a name, a colour and 4 photos (front, side, back, detail). We sell handmade leather bags. What should the alt text be, and what else should we fix about the images? I can't show you the photos.",
+      "expected_output": "A template level fix: an alt text pattern built from product name, colour and view that differs per photo, descriptive file names, width and height, main image not lazy loaded, modern formats with srcset, with a note that alt text written without seeing the photos needs a check.",
+      "assertions": [
+        "Recommends fixing the product template rather than writing 1,800 alt texts by hand",
+        "Gives an alt text pattern that uses the product name, colour and the view, so the four photos of one product differ",
+        "Warns against keyword stuffing or repeating the same alt text on every photo",
+        "Says the main product image should not be lazy loaded",
+        "Recommends descriptive hyphenated file names instead of the camera file name",
+        "Recommends width and height attributes and a modern format or responsive sizes",
+        "States that the alt text could not be checked against the actual photos"
+      ],
+      "files": []
+    }
+  ]
+}
