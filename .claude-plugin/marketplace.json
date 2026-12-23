@@ -11,8 +11,8 @@
     {
       "name": "page-one-seo",
       "source": "./",
-      "description": "Get to page one with Claude SEO skills and agents for technical audits, content briefs, topic clusters, schema, local SEO and reporting. Install once and ask Claude Code to audit, plan or write.",
-      "version": "0.3.0",
+      "description": "Claude SEO skills and agents that take a site from first audit to page one. Technical SEO audits, keyword research, topical maps, content briefs, article writing, schema markup, local SEO, ecommerce SEO, link building and reporting. Install once and ask Claude Code in plain words.",
+      "version": "0.4.0",
       "author": {
         "name": "Ali Sheikh",
         "url": "https://rankarrow.com"
@@ -20,7 +20,7 @@
       "homepage": "https://github.com/threadali/page-one-seo-claude-skills",
       "license": "MIT",
       "category": "marketing",
-      "keywords": ["seo", "technical seo", "site audit", "keyword research", "topical map", "content brief", "schema", "local seo", "link building", "seo reporting"]
+      "keywords": ["seo", "claude skills", "seo audit", "technical seo", "on-page seo", "keyword research", "competitor analysis", "topical map", "content brief", "seo writing", "schema markup", "local seo", "ecommerce seo", "international seo", "hreflang", "programmatic seo", "site migration", "link building", "seo reporting", "seo agent"]
     }
   ]
 }
