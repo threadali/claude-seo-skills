@@ -5,9 +5,9 @@ A team of Claude Code agents that work like a real SEO agency. You talk to the S
 | Agent | Does | Skills it uses |
 |---|---|---|
 | `seo-account-lead` | Plans, hands off, checks and reports back | all, through the team |
-| `seo-strategist` | Keyword map, topical map, publish order | keyword-research, topical-map, topic-research |
-| `technical-seo-auditor` | Audits, crawl and index fixes, structured data | site-audit, technical-seo, schema-markup, internal-linking |
-| `content-strategist` | Topic picks, briefs, refresh plans | topic-research, topic-sources, content-brief, content-refresh |
+| `seo-strategist` | Keyword map, competitor gaps, topical map, publish order | keyword-research, competitor-analysis, topical-map, programmatic-seo, topic-research |
+| `technical-seo-auditor` | Audits, crawl and index fixes, structured data, site moves | site-audit, technical-seo, schema-markup, internal-linking, site-migration, international-seo, ecommerce-seo |
+| `content-strategist` | Topic picks, briefs, refresh plans, single page fixes | topic-research, topic-sources, content-brief, content-refresh, on-page-seo |
 | `seo-content-writer` | Articles and pages, pre-publish QA | seo-article-writing, content-qa, schema-markup |
 | `link-builder` | Link plans, prospect checks, outreach drafts | link-building |
 | `local-seo-specialist` | Business profile, maps, reviews, local pages | local-seo, schema-markup, content-brief |

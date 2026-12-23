@@ -1,8 +1,8 @@
 ---
 name: technical-seo
-description: Diagnose and fix crawl and index problems so search engines can find, read and keep the right pages. Use when pages are not indexed, Search Console shows "crawled, currently not indexed", "discovered, not indexed", soft 404 or duplicate without canonical, when checking robots.txt, noindex, canonical tags, XML sitemaps, redirects, status codes, faceted navigation, URL parameters, pagination, JavaScript rendering, HTTPS and host settings, crawl budget, log files, IndexNow or a site migration.
+description: Diagnose and fix crawl and index problems so search engines can find, read and keep the right pages. Use when pages are not indexed, Search Console shows "crawled, currently not indexed", "discovered, not indexed", soft 404 or duplicate without canonical, when checking robots.txt, noindex, canonical tags, XML sitemaps, redirects, status codes, faceted navigation, URL parameters, pagination, JavaScript rendering, HTTPS and host settings, crawl budget, log files or IndexNow. A full site move has its own skill, site-migration.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Technical SEO

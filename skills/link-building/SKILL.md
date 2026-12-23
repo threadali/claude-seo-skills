@@ -1,8 +1,8 @@
 ---
 name: link-building
-description: Plan link building that earns editorial links and vet every link prospect before outreach, with an anchor text plan, linkable asset ideas, outreach drafts and a link tracker. Use when asked to build backlinks, plan a link building campaign, check whether a site is worth a link or a guest post, answer a paid link or guest post offer, review a backlink profile or anchor text, spot link farms or private blog networks, decide on a disavow, write outreach emails for links, or plan digital PR for links.
+description: Plan link building that earns editorial links and vet every link prospect before outreach, with an anchor text plan, linkable asset ideas, outreach drafts and a link tracker. Use when asked how to get or build backlinks, to plan a link building campaign, whether to buy backlinks, how to reply when someone offers a paid link, a sponsored post or a guest post for a fee, whether a site is worth a link, to review a backlink profile or anchor text, spot link farms or private blog networks, decide on a disavow, write outreach emails for links, or plan digital PR for links.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Link building

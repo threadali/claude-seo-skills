@@ -2,7 +2,7 @@
 name: keyword-research
 description: Build a keyword map for a site or topic that groups searches by intent and assigns each group to one page, with no two pages competing. Use when asked for keyword research, a keyword list, search intent mapping, keyword grouping or clustering, which keywords a page should target, finding long tail or question keywords, checking keyword cannibalisation, or planning pages from Search Console queries. Starts from the brand's main subject, not from a tool export.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Keyword research
@@ -54,7 +54,7 @@ One row per keyword. Keyword, volume (or "signal: ..." or "not counted"), diffic
 - Present the map as suggestions the person confirms. Missing volume stays "not counted".
 
 ## Related skills
-`topical-map` (turn groups into a site plan), `content-brief`, `topic-research`.
+`topical-map` (turn groups into a site plan), `competitor-analysis` (who ranks and where the gaps are), `content-brief`, `topic-research`.
 
 ## Limits
 Say which sources you could read, whether volume came from a tool, and whether intent was checked on live results.

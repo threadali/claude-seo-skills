@@ -2,7 +2,7 @@
 name: site-audit
 description: Run a full SEO site audit and return a ranked findings table with evidence, severity, effort and the fix for each issue, plus an action plan. Use when asked to audit a website, run an SEO health check, find why a site does not rank, review a site before or after a migration or redesign, check a new client site, or produce an SEO audit report or deliverable. Works from a crawl export, Search Console data, a URL list or live pages. Covers architecture, crawl and index control, on-page, technical and schema, links, page experience and AI answer readiness.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Site audit
@@ -48,7 +48,7 @@ Always a blocker. Two pages competing for the same query, a money page with no i
 - Judge page speed on field data from real users, not lab scores alone.
 - Never promise rankings or rich results. Say what the fix makes possible.
 - Data you do not have is listed as "not checked", never guessed. A partial audit says which layers it covered.
-- Deep dives live in other skills. Crawl and index detail in `technical-seo`, structured data in `schema-markup`, links in `link-building`, internal links in `internal-linking`.
+- Deep dives live in other skills. Crawl and index detail in `technical-seo`, structured data in `schema-markup`, links in `link-building`, internal links in `internal-linking`, a single page in `on-page-seo`, online stores in `ecommerce-seo`, several countries or languages in `international-seo`, a site move in `site-migration`.
 
 ## Output format
 1. Summary in five sentences or fewer. Health in one line, the three biggest problems, what fixing them unlocks.
