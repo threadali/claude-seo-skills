@@ -10,7 +10,7 @@
   "should_not_trigger": [
     {
       "phrase": "write product copy that converts better",
-      "goes_to": "sibling:human-touch-copywriting-claude-skills"
+      "goes_to": "sibling:claude-copywriting"
     },
     {
       "phrase": "write product json-ld with price and reviews",

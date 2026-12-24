@@ -14,7 +14,7 @@
     },
     {
       "phrase": "set up ga4 conversion tracking",
-      "goes_to": "sibling:measured-analytics-claude-skills"
+      "goes_to": "sibling:claude-ga4-analytics"
     },
     {
       "phrase": "which pages should we refresh",

@@ -70,7 +70,7 @@ Evidence list.
 | Claim | Proof | Result |
 |---|---|---|
 | "Panels lose about 0.5 percent of output a year" | Cited study with a year | Pass |
-| "92 percent of our customers see no drop after ten years" | Own data, 11 systems | Fail. A percentage on fewer than 30 items. Write "10 of 11 systems" |
+| "91 percent of our customers see no drop after ten years" | Own data, 11 systems | Fail. A percentage on fewer than 30 items. Write "10 of 11 systems" |
 | "We tested 40 panels" | No raw data on file | Fail. Remove or supply the data |
 
 Verdict. Return with fixes. Rewrite the opening, restate the percentage as a count, prove or remove the test claim, then regrade the intro and the evidence only.

@@ -67,7 +67,7 @@ A personal finance blog, one article sampled, strict bar because the subject is 
 | Signal | Part | State | Evidence | Fix |
 |---|---|---|---|---|
 | Named author | Expertise | Weak | Byline reads "Team Finance". No person | Name the writer. Link the byline to an author page |
-| Reviewed by a qualified person | Expertise | Missing | No reviewer on any of the eight sampled articles | Have a qualified adviser review money advice. Show "Reviewed by", the name, the qualification and the date |
+| Reviewed by a qualified person | Expertise | Missing | No reviewer named on the sampled article | Have a qualified adviser review money advice. Show "Reviewed by", the name, the qualification and the date |
 | First hand detail | Experience | Missing | The article on index funds has no account screenshots, no numbers of its own, no worked case | Add one worked example with real figures and the date |
 | Sources | Expertise | Weak | Three statistics with no source. One links to a page that returns 404 | Link each number to its first source. Fix the dead link |
 | Last updated | Trust | Weak | Shows "Updated 2026". The tax limits quoted are from two years earlier | Correct the limits. Show the full date and a line on what changed |

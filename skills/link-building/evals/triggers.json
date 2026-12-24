@@ -14,7 +14,7 @@
     },
     {
       "phrase": "write a press release for our funding round",
-      "goes_to": "sibling:press-worthy-pr-claude-skills"
+      "goes_to": "sibling:claude-digital-pr"
     },
     {
       "phrase": "who are my real competitors in search",

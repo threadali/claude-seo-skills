@@ -14,7 +14,7 @@
     },
     {
       "phrase": "analyze my competitors' facebook ads",
-      "goes_to": "sibling:click-magnet-ads-claude-skills"
+      "goes_to": "sibling:claude-ads-skills"
     },
     {
       "phrase": "check if this site is good to get a link from",

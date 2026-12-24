@@ -5,7 +5,7 @@
     "url": "https://rankarrow.com"
   },
   "metadata": {
-    "description": "Claude SEO skills and agents by Rank Arrow"
+    "description": "Claude SEO skills and agents by Ali Sheikh"
   },
   "plugins": [
     {
@@ -17,7 +17,7 @@
         "name": "Ali Sheikh",
         "url": "https://rankarrow.com"
       },
-      "homepage": "https://github.com/threadali/page-one-seo-claude-skills",
+      "homepage": "https://github.com/threadali/claude-seo-skills",
       "license": "MIT",
       "category": "marketing",
       "keywords": ["seo", "claude skills", "seo audit", "technical seo", "on-page seo", "keyword research", "competitor analysis", "topical map", "content brief", "seo writing", "schema markup", "local seo", "ecommerce seo", "international seo", "hreflang", "programmatic seo", "site migration", "link building", "seo reporting", "seo strategy", "traffic drop", "image seo", "e-e-a-t", "seo agent"]

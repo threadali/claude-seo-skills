@@ -14,7 +14,7 @@
     },
     {
       "phrase": "write a linkedin post about our launch",
-      "goes_to": "sibling:feed-worthy-social-claude-skills"
+      "goes_to": "sibling:claude-social-media"
     },
     {
       "phrase": "grade my article before I publish",

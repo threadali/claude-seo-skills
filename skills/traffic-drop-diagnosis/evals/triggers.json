@@ -18,7 +18,7 @@
     },
     {
       "phrase": "our google ads traffic dropped",
-      "goes_to": "sibling:click-magnet-ads-claude-skills"
+      "goes_to": "sibling:claude-ads-skills"
     }
   ]
 }

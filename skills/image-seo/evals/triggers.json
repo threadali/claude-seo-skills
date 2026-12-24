@@ -14,7 +14,7 @@
     },
     {
       "phrase": "my lcp is 4.2 seconds, fix my core web vitals",
-      "goes_to": "sibling:fast-lane-performance-claude-skills"
+      "goes_to": "sibling:claude-page-speed"
     },
     {
       "phrase": "add product schema with price",
