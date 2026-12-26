@@ -2,7 +2,7 @@
 name: local-seo
 description: Get a local business into the map pack and local results with a Google Business Profile, consistent name, address and phone, location and service pages, reviews, citations and local links. Use when asked about local SEO, Google Business Profile or Google Maps rankings, the local pack, "near me" searches, a service area business, multi location SEO, NAP consistency, citations and directories, getting more reviews, replying to reviews, or local landing pages for a dentist, plumber, lawyer, restaurant, clinic or other local business.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # Local SEO
@@ -11,43 +11,180 @@ Three things decide the map pack. Relevance (the profile and site match the sear
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
+## Ground rules
+- **The real name only.** No services or towns added to the business name. It breaks the profile guidelines and risks suspension.
+- **Never** buy reviews, write them, offer a reward for them, or ask only happy customers. The last one is called gating and is against the rules too.
+- **Never invent** an address, a virtual office, a phone line, staff, awards or "years in business".
+- **Ask first before** changing the name, address, primary category or phone on a live profile, before merging or closing a profile, and before removing a location page. The first four can trigger a new verification.
+- **Drafts only.** Posts, replies and listings go to the owner to approve. The owner signs in. Never handle passwords.
+- **Say the truth about distance.** One address will not rank across a whole metro area.
+
+## Where the facts come from
+The owner and official papers for name, address, phone and hours. The live profile and live map results for what searchers see. The site. Then directories. When two places show different details, ask the owner which is right. Never pick the one that appears most often.
+
+## Start with the case
+| Case | What changes |
+|---|---|
+| Shop, clinic, restaurant (customers visit) | Address shown. Photos, hours and directions carry weight |
+| Service area business (goes to customers) | Hide the address, list only areas truly served, twenty at most. No location pages for places with no staff |
+| Both | Show the address and set the service area |
+| Several branches | One profile, one page and its own reviews for each |
+| Practitioners in one office (dentists, lawyers) | The practice has a profile. A public facing practitioner may have their own. Avoid many people with the same category |
+| Online only | Not eligible for a profile. Use the other skills |
+| New business | Verification and first reviews before anything else |
+| Suspended profile | Stop. Fix what breaks the rules, gather papers, then appeal once |
+
 ## Before you start (restate in five lines)
 1. Business name, type and the services that matter most.
-2. Storefront or service area business (serves customers at their address).
+2. Which case above.
 3. Number of locations.
 4. The towns or areas it really serves.
-5. Data you have. Profile insights, a geo grid rank check, the review count and rating, the top three competitors in the pack.
+5. Data you have. Profile performance, a grid rank check, review count and dates, the top three in the pack.
+
+## Questions worth asking
+1. What is the exact name on the sign and on invoices? Default. The one on the site footer, marked "to confirm".
+2. Which three services bring the best work? Default. The first three in the menu.
+3. Who can ask for reviews, and at what moment? Default. The person who finishes the job, the same day.
+
+## Data and what it adds
+| Source | What it adds | If missing, write |
+|---|---|---|
+| Profile access (as manager) | Categories, services, performance, edits | skipped: public view only |
+| Grid rank check | Where you fade with distance | skipped: five searches checked by hand from the town centre |
+| Listing export or search by phone number | Old and duplicate listings | skipped: main directories checked by hand |
+| Search Console filtered to town and service words | What the site already earns | skipped |
+| Call tracking or a diary of calls | Real leads | skipped: profile calls only |
 
 ## The method
-1. **Baseline.** Current pack positions across a grid around the business, profile calls, direction requests and website clicks, review count, rating and pace, and competitors' categories and reviews.
-2. **Fix one exact name, address and phone.** The real business name with no added keywords. One address format. A local phone number. Use the same string everywhere, down to "St" versus "Street".
-3. **Complete the profile.**
-   - Verify it. Merge or close duplicates.
-   - The most specific true primary category, then every secondary category that is really true.
-   - Description, hours and holiday hours, services with descriptions, products, attributes, service areas, booking link.
-   - Real photos of the outside, inside, team and work, added every month. A few short videos.
-   - Turn on messaging only if someone will answer fast.
-4. **Site pages.** One page per location and one per main service (service by location for several locations). Each page has unique text, a map, the exact name, address and phone, local reviews and photos, a clear call to action and matching LocalBusiness structured data (see `schema-markup`).
-5. **Citations.** Fix the main data aggregators and top directories first, then industry and city directories real customers use. Remove duplicates.
-6. **Reviews.** A repeatable ask after each job with a direct review link. Reply to every review in the owner's voice within two days, naming the service and town naturally. Route unhappy customers to a fix.
-7. **Local content and links.** Area guides, local case studies, events, sponsorships, local press, chambers and partner sites. Local relevance beats volume.
-8. **Weekly activity.** Profile posts for offers, events and news. Fresh photos and products.
-9. **Track monthly.** Re-run the grid, profile actions, review pace and share of the pack.
 
-## Rules that matter
-- Never add keywords to the business name. It breaks the profile guidelines and risks suspension.
-- A service area business hides its address and lists only areas it truly serves, about twenty at most.
-- City pages that only swap the town name are doorway pages. Each needs real local content.
-- Each location needs its own profile, page and reviews. Never point every location at one page.
-- To compete, aim for a rating around 4.3 to 4.7 and a review count near the top three in the pack, gained at a steady pace. Never buy or gate reviews.
-- Distance is real. One address will not rank across a whole metro area. Say so before anyone promises it.
-- Draft posts and review replies for the owner to approve. Nothing is posted for them.
+### Step 1. Baseline
+Write down pack positions for five to ten service searches across a grid or from three named points, profile calls, direction requests and site clicks for three months, review count, average and dates of the last ten, and the same public facts for the top three rivals.
 
-## Output format
-1. Findings table. Area, issue, evidence, fix, priority.
-2. The exact name, address and phone string to use everywhere.
-3. A 30, 60 and 90 day plan.
-4. What to track monthly.
+### Step 2. Fix one exact name, address and phone
+Choose one string and use it everywhere, down to "St" or "Street". Then compare.
+
+```
+python scripts/check_nap.py listings.csv --name "Example Dental Care" --address "14 Market Street, Springfield, IL 62701" --phone "(217) 555-0142"
+```
+
+| Finding | Do this |
+|---|---|
+| Different phone | Fix first. It loses calls today |
+| Old address | Fix, starting with maps and the largest directories |
+| Different name | Fix |
+| Only the format differs | Leave unless you are editing anyway |
+| Two listings on one site | Ask to merge or remove the weaker one |
+
+A tracking number can be the main number on the profile if the real one is kept as an additional number.
+
+### Step 3. Complete the profile
+Work through every field in `references/profile.md`. The ones that matter most, in order.
+1. **Primary category.** The most specific one that is true of the main work. Look at the primary category of the top three for your main search.
+2. **Secondary categories.** Every one that is true, none that is hoped for.
+3. **Services** with short plain descriptions, and products where they fit.
+4. **Hours,** with holidays set ahead. Open 24 hours only if someone answers at 3 am.
+5. **Link** to the right page. The branch page for a branch, not the home page of a chain.
+6. **Photos.** Outside from the street, inside, team at work, finished jobs. Real ones, added monthly.
+7. **Attributes,** booking link and description.
+
+### Step 4. Read the map results
+For the main search open the top three profiles and compare.
+
+| Compare | If they are ahead |
+|---|---|
+| Category | Copy only if it is true for you |
+| Name with keywords | Report through "suggest an edit" if false. Do not copy it |
+| Reviews, count and dates | Set a weekly target for asks |
+| Words in reviews | Note the services and places customers mention |
+| Photos | Replace stock pictures |
+| Page the profile links to | Improve yours |
+| Distance from the search point | Nothing. Aim nearer home |
+
+### Step 5. Build the site pages
+| Business | Pages |
+|---|---|
+| One location | Home names the town and main service. One page per main service. Contact page with map |
+| Several locations | One page per branch. Service pages once, plus service by branch only where the service really differs |
+| Service area | One page per main service. Area pages only for places with real jobs to show |
+
+Every location page needs the exact name, address and phone in text, hours, a map, how to get there and park, who works there, services at that branch, its own photos and true reviews, a clear call to action, and matching LocalBusiness data from `schema-markup`.
+
+**The area page test.** Cover the place name. If the page could be about any town, do not publish it. Real content is jobs done there with photos, local rules, local problems (hard water, old buildings), travel time and named staff.
+
+### Step 6. Clean the listings
+Order. The map services people use (Google, Apple, Bing), the big general directories of the country, then trade bodies, then town and industry sites that real customers read. Fix wrong details before adding new listings. About twenty to forty good ones are plenty for most small businesses. Hundreds of unread directories add nothing.
+
+### Step 7. Set up reviews that keep coming
+1. Pick the moment. The job is done and the customer is pleased with it.
+2. One person asks everyone, in person, then sends the direct review link the same day.
+3. One reminder after about three days. Then stop.
+4. Never say what to write or how many stars. "Mention what we did for you" is fine.
+5. Reply to every review, ideally within two days, in the owner's voice.
+
+| Review | Reply |
+|---|---|
+| Good | Thank by name, mention the job in a natural way, short |
+| Bad and true | Say sorry, say what happens next, move it to the phone. Never argue |
+| Bad and unknown | Say you cannot find the visit and ask them to call. Then report if it breaks the rules |
+| Health or legal | Never confirm they were a patient or client |
+
+Pace matters more than a burst. A steady few a week looks like a real business because it is one.
+
+### Step 8. Earn local links and mentions
+Suppliers, trade bodies, sponsored teams, schools, charities, local press, neighbours in related trades. Start with what the business already does and has no link for. Local relevance beats volume. Send larger plans to `link-building`.
+
+### Step 9. Keep it alive and track it
+Each month. Four posts for offers, events or news, new photos, services checked, holiday hours set, and the baseline measured again from the same points.
+
+## Score the local presence
+| Part | Points | Full marks |
+|---|---|---|
+| Profile rules, name, category, verified | 20 | All correct |
+| Profile complete | 15 | Every field that applies |
+| Reviews, count and pace against the top three | 20 | Level or ahead, with new ones this month |
+| Replies | 5 | All answered |
+| Same details everywhere | 10 | No wrong phone or address |
+| Location and service pages | 15 | Unique and useful |
+| Local links and mentions | 10 | Several real ones |
+| Structured data and tracking | 5 | Valid, calls counted |
+
+The pass line is 75. A false name or address caps the score at 40, because the profile may be suspended.
+
+## Places a quick pass misses
+- Duplicate profiles from a former owner, address or practitioner.
+- Edits made by the public or by Google and accepted without anyone noticing. Check the profile monthly.
+- The old phone number in the site's header image, PDF price list or structured data.
+- Holiday hours, and hours that differ between the profile, the door and the site.
+- Photos added by customers, which often show first.
+- The booking or menu link, which can point to a third party.
+- Reviews on other sites that rank for the business name.
+- The service area drawn far wider than the vans go.
+
+## Output
+Save as `seo/local-<business>-<date>.md`. Findings are short bullets. The tables are the action list, the listing check and the plan.
+1. Summary with the score, the case, what is realistic at this address, and the first three jobs.
+2. The exact name, address and phone string.
+3. Findings by area, each with evidence and fix.
+4. Action list.
+
+| Area | Issue | Evidence | Fix | Priority | Effort | Expected effect | Owner |
+|---|---|---|---|---|---|---|---|
+
+5. A 30, 60 and 90 day plan.
+6. Drafts. Review request, five replies, four posts, all marked "for approval".
+7. What to track monthly, what was not checked, limits.
+
+## Done means
+- The name matches the sign, and the owner confirmed the string.
+- The primary category is true and compared with the top three.
+- No listing on the main sites shows a wrong phone or address.
+- Every page for a place passes the area page test.
+- A named person asks for reviews and a named person replies.
+- The baseline has fixed points and a date to repeat.
+- The owner heard what the address can and cannot win.
+
+## Script
+`scripts/check_nap.py` needs Python 3 and nothing else. It compares a list of listings with the right string, separates real differences from format differences, and finds two listings on one site. Try it on `examples/listings.csv`.
 
 ## Example
 A dental practice with one location that wants more calls from map results. Illustrative data.
@@ -75,3 +212,20 @@ Example Dental Care
 | 61 to 90 | Remaining treatment pages, the school link, monthly photos |
 
 Track monthly. Calls and direction requests from the profile, review count and average, position in the map results for five searches checked from the town centre.
+
+## Illustration
+Starbucks shows two ideas that a small chain can use. Every branch is a place of its own on the map, with its own hours, photos and reviews, because someone searching for coffee wants the one nearby. And the name on the map is simply Starbucks, not "Starbucks Best Coffee Latte Open Late". If one of the best known names in the trade does not need extra words, neither does a corner café. The café's advantage is what a chain cannot say, such as who bakes, where the beans come from and which school fair it supports.
+
+## Practical notes
+- Rankings change from street to street. A single check from your own desk proves nothing.
+- Video verification is common. Have the sign, the inside, the tools or van and a paper with the address ready to film in one go.
+- Several edits in one day can trigger a review of the profile. Space out important ones.
+- The profile's own chat and free website features were closed by Google in 2024. Older guides still mention them.
+- A new review can take days to show, and some are filtered. Do not ask the customer to post it again.
+- Add campaign tags to the profile's site link, or its visits are mixed with other organic traffic. Point it at a page whose canonical is clean.
+
+## Hand over to
+`schema-markup` for LocalBusiness data. `on-page-seo` for the main service page. `link-building` for local links. `content-brief` for service and area pages. `seo-reporting` for monthly numbers. `international-seo` if branches are in several countries.
+
+## Limits
+Say from where and when rankings were checked, whether you had profile access or only the public view, and which listings were not looked at.
