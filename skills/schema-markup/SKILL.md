@@ -47,6 +47,9 @@ A business nobody can visit is not a LocalBusiness. A brand that makes a thing a
 2. Are the ratings on the page from real customers, and on which system? Default. Leave ratings out.
 3. Can code go in the template, or only page by page? Default. A block per page, ready to paste.
 
+## Checks along the way
+`references/checks.md` holds 89 lines in thirteen groups, each with the fault and the fix. Run A to D on every site, then the groups its table names for this kind of business. The same file shows how to find which plugin prints a block, how to fix by kind of fault, and how to compare many pages in one table.
+
 ## The method
 
 ### Step 1. List what exists
@@ -119,6 +122,18 @@ Check the matching report in Search Console after one, two and four weeks. Valid
 | Type with no rich result, entity worth naming | Add if cheap. It helps understanding |
 | Nothing on the page fits a type | Breadcrumbs and the sitewide entities are enough |
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The owner wants stars and has no reviews | Explain once why invented ratings are out. Offer a way to collect real ones |
+| Reviews live on another platform | Link to them. Do not mark them up as your own |
+| Two plugins each do half the job well | Pick the one fed by the database, then add the missing properties to it by template |
+| A tool says "missing field" for a fact you do not have | Leave the warning, and write the reason in the notes |
+| Page and markup differ, and the markup is right | Correct the page first. The visitor saw the wrong one |
+| One product sold in several shops of yours | One Offer per shop on that shop's own page |
+| The page mixes a guide and a product | Mark the main content. The other thing gets a link, not a second main entity |
+| Markup can only be added by a tag manager | Accept it for breadcrumbs and Organization. For price and stock ask for the template |
+
 ## Rich results that changed
 Rules move, so check Google's search documentation on the day.
 - **FAQ.** Since August 2023 Google has limited it to well known government and health sites. Keep `FAQPage` only when the questions are visible and useful.
@@ -165,6 +180,8 @@ Do it in the template and test three pages of it, one of them an odd case such a
 ## Done means
 - Every block parses and passes both tests, or the person has the exact steps to run them.
 - Every value was matched to visible text.
+- Every group in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
+- Each block has a named owner (theme, plugin, app or template).
 - One Organization `@id` is used across the site, and no `@id` points nowhere.
 - No page has two blocks for the same thing.
 - The live page was tested, including a sold out or odd one.
