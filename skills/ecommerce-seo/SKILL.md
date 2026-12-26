@@ -46,6 +46,9 @@ Platform notes. **Shopify** repeats products under collection paths and makes ta
 2. What happens today when a product sells out or is dropped? Default. Test five and describe what you find.
 3. Who writes product text, and how much time is there? Default. Best sellers only.
 
+## Checks along the way
+`references/checks.md` holds 86 lines in twelve groups, each with the fault and the fix, and a table that says which groups weigh most for this kind of store. It also shows how to pick the sample, how to rewrite supplier text, how to decide on a single filter value, and how to test the stock rules.
+
 ## The method
 
 ### Step 1. Map searches to page types
@@ -149,6 +152,18 @@ The pass line is 75. If indexed URLs are more than about three times the number 
 - Currency and language versions made by an app.
 - Copied text the shop supplied to marketplaces, which then outrank it.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| 5,000 thin products and one writer | Top fifty by margin by hand, patterns from true attributes for the rest, and leave the tail plain |
+| The category ranks and the owner wants a new name | Change the label on the page, keep the address, and watch the main search |
+| A reseller outranks you for your own product | Add what only the maker has. Parts, repairs, sizes measured by you, the reason for each change |
+| A colour sells well and nobody searches for it | An option, shown first. No page of its own |
+| A dropped product still earns visits | Keep the page with help for owners and a link to the successor, as long as it is of use |
+| Platform cannot do what is needed | Say so with the limit found, and give the closest thing that works. A move goes to `site-migration` |
+| Conversion and search want different things | Show both, name the cost, and let the owner choose. Text below the products is often enough |
+| The peak season starts next week | Text, stock and links only. Templates and addresses wait |
+
 ## Fix in this order
 1. Block or canonicalise pure waste, clean the sitemap.
 2. Stock and discontinued rules.
@@ -176,6 +191,7 @@ Save as `seo/store-<domain>-<date>.md`. Findings are short bullets with the URL 
 - Top categories and products were read in full, tabs open.
 - Ten products agree between page, markup and feed, or the differences are listed.
 - The person confirmed the filter table before any rule went live.
+- Every group in `references/checks.md` that fits the store is ticked, or named as not checked with a reason.
 
 ## Rules that matter
 - Paginated category pages stay indexable with a self canonical, and every product is reachable through plain links.
