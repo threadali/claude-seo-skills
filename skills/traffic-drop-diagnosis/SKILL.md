@@ -2,7 +2,7 @@
 name: traffic-drop-diagnosis
 description: Find out why organic traffic or rankings dropped across a site and what to do first, by sizing the drop, ruling out tracking and seasonal causes, splitting the loss by page, query, country and device, naming the kind of loss (rank, demand, click rate or pages gone) and matching it to a cause such as a Google update, a technical change, lost links, a competitor or a manual action. Use when asked why organic traffic dropped, why rankings fell or disappeared, whether a Google core update or a penalty hit the site, to diagnose a sudden or slow decline in clicks or impressions, or to plan a recovery.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # Traffic drop diagnosis
@@ -11,24 +11,83 @@ A drop has one of a small number of causes, and each one leaves a different mark
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
+## Ground rules
+- **No changes during the diagnosis.** The exception is a proven block, such as a sitewide noindex. Report that at once and ask for a yes to fix it.
+- **Never say "penalty"** unless the manual actions report shows one. An update is not a penalty and has no review to file.
+- **Every cause carries its evidence.** A suspect with no evidence is listed as "not confirmed".
+- **Name an update only from the engine's own status page,** with its start and end dates. Do not work from memory or rumour.
+- **Do not promise recovery** or a date for it.
+- **Calm first.** Say within the first lines whether this is urgent.
+
+## How urgent is it
+| Sign | Urgency |
+|---|---|
+| Home page or whole templates return errors, noindex or a robots.txt block | Now. Fix within hours |
+| Security warning, hacked pages, manual action | Now |
+| One template or folder fell on one day | This week |
+| Money pages lost several positions | This week, diagnosis before edits |
+| Slow slide over months | Plan it |
+| Same dip as last year | Not urgent |
+
+## Where the facts come from
+Search Console first, because it measures search itself. Then the site's release log, the live site, analytics, a crawl, the engine's status dashboard, and a rank tracker. A rank tracker checks a few words from one place, so it never overrules Search Console. When two sources disagree, that disagreement is the first clue.
+
 ## Before you start (restate in five lines)
 1. The site and what counts as the drop (clicks, rankings, leads or sales).
 2. When it started, to the day if known, and whether it was a cliff or a slide.
-3. What changed on the site in the four weeks before. Releases, redesigns, URL changes, plugins, content removed, hosting, consent banners, tracking tags.
-4. Data you have. Search Console (best), analytics, a rank tracker, a crawl, server logs.
+3. What changed in the four weeks before. Releases, redesigns, URL changes, plugins, content removed, hosting, consent banners, tracking tags.
+4. Data you have, and what is missing.
 5. The two periods to compare. Same length, same days of the week. With no data, say the diagnosis is a list of suspects and not a finding.
 
-## The method
-1. **Check the drop is real.** Compare clicks in Search Console with organic sessions in analytics. If analytics fell and Search Console did not, the cause is tracking (a tag removed, a consent banner, a channel rule), not search. Stop and fix measurement.
-2. **Check the season.** Compare with the same weeks last year. A drop that repeats every year is demand, not a fault.
-3. **Size and shape.** Percent lost, the start date, cliff or slide. A cliff in one day points to a technical change, a manual action or an update. A slide over months points to decay, competitors or lost links.
-4. **Split the loss.** By page, by query, by country, by device and by search type (web, image, video, news). Split brand from non brand. Run `scripts/gsc_compare.py` on two page exports and two query exports to get the losers and their share of the loss.
-5. **Name the kind of loss for each big loser.** The table below. This is the step that decides everything after it.
-6. **Match to a cause** with the cause table. Line the start date up with your own release log first, then with confirmed search updates and the manual actions report.
-7. **Confirm with one more piece of evidence** before calling it. A crawl for technical causes, the live results for rank loss, the links report for lost links.
-8. **Write the recovery plan.** The cause, the evidence, the first three actions, what not to touch, and the date to measure again.
+## Questions worth asking
+1. What changed on the site or the business that month? Default. "Not known", and look for traces in the CMS and the Internet Archive.
+2. Did paid ads, email or press change too? Default. Not checked.
+3. Can I see Search Console, including manual actions and page indexing? Default. Suspects only.
 
-## Kinds of loss
+## The method
+
+### Step 1. Check the drop is real
+| Search Console clicks | Analytics organic sessions | Reading |
+|---|---|---|
+| Down | Down by a like amount | Real |
+| Flat | Down | Tracking. Tag removed, consent banner, channel rule, script error. Stop and fix measurement |
+| Down | Flat | Check property (www, http, subfolder), filters and dates. Then look at whether another channel is mislabelled |
+| Impressions down sharply, clicks flat | Flat | A change in how impressions are counted. In September 2025 many sites saw this when result pages of 100 stopped being available to tools |
+
+### Step 2. Find the day
+Plot daily clicks for 16 months. Mark the first day under the normal range for that weekday. Then name the shape.
+
+| Shape | Suspects first |
+|---|---|
+| Cliff in a day, whole site | Block, noindex, host failure, manual action, hack |
+| Cliff in a day, one template | Release, redirect fault, canonical fault |
+| Step over one to three weeks | Search update |
+| Slide over months | Decay, rivals, lost links, changing results |
+| Saw teeth | Your own pages competing, or server trouble |
+| Short dip then back | Outage, holiday, reporting gap |
+
+### Step 3. Check the season
+Compare with the same weeks last year, matched by weekday. A drop that repeats each year is demand. With under a year of data, compare with a public trends tool and say it is weaker evidence.
+
+### Step 4. Split the loss
+By page, query, country, device and search type (web, image, video, news, Discover). Split brand from non brand. Run the script on two page exports, then on two query exports.
+
+```
+python scripts/gsc_compare.py before.csv after.csv
+```
+
+| Loss sits in | Look at |
+|---|---|
+| One device | Mobile rendering, pop-ups, a results layout change |
+| One country | hreflang, a geo redirect, a new local rival |
+| One folder or template | Release log for that template |
+| One search type | News or Discover rules, a video or image change |
+| Brand searches | Advertising, press, name change, a rival bidding on the name |
+| Everything evenly | Host, sitewide setting, broad update |
+
+### Step 5. Name the kind of loss for each big loser
+This decides everything after it.
+
 | What the data shows | Kind | Usually means |
 |---|---|---|
 | Position fell, impressions held | Rank loss | An update, a competitor, a page change, lost links, two of your pages competing |
@@ -36,7 +95,9 @@ A drop has one of a small number of causes, and each one leaves a different mark
 | Position and impressions held, clicks fell | Click loss | A new search feature above you (AI answer, ads, map, videos), a worse title, a lost rich result |
 | Impressions went to zero | Gone | Page removed, redirected, noindex, blocked, canonicalised away or dropped from the index |
 
-## Causes and their marks
+### Step 6. Match to a cause
+Line the start date up with your own release log first, then with confirmed search updates, then with the manual actions report. The marks to look for are here. Tests for each cause, step by step, are in `references/cause-tests.md`.
+
 | Cause | Mark in the data | Confirm with | First action |
 |---|---|---|---|
 | Tracking broke | Analytics down, Search Console flat | Tag check on live pages | Fix the tag. No SEO change |
@@ -52,22 +113,72 @@ A drop has one of a small number of causes, and each one leaves a different mark
 | Search feature above you | Click loss on question searches, position unchanged | Look at the live results | Earn the feature or target searches without it |
 | Server trouble | Crawl stats show errors or slow responses, pages dropping out | Crawl stats and host status, server logs | Fix hosting before anything else |
 
-## Rules that matter
-- One cause is rare on a big drop. Rank the causes by the share of lost clicks each explains.
-- Never say "penalty" unless the manual actions report shows one. An update is not a penalty and has no review to file.
-- Do not rewrite or delete pages in the first week after an update. Wait for the rollout to end, then compare.
-- Brand clicks falling is a business signal (less advertising, bad press, a name change), not an SEO fault.
-- If the start date is unknown, find it from daily clicks before doing anything else.
-- Every cause in the answer carries its evidence. A suspect with no evidence is listed as "not confirmed".
+### Step 7. Try to prove yourself wrong
+For the leading cause ask what else would have to be true. If a template change is to blame, pages that did not use it should have held. If an update is to blame, rivals of one kind should have gained. If neither holds, the cause is wrong or not alone. Then get one more piece of evidence of a different kind. A crawl, the live results, or the links report.
 
-## Output format
-1. The verdict in three sentences. How big, since when, the most likely cause and how sure you are.
+### Step 8. Share out the blame
+One cause is rare on a big drop. Give each cause its share of the lost clicks and a level of certainty.
+
+| Certainty | Means |
+|---|---|
+| Confirmed | Date, pages and a direct test all agree |
+| Likely | Two of the three agree |
+| Not confirmed | Only one, or only a hunch |
+
+The shares should add up to roughly the whole loss. Write "unexplained" for the rest.
+
+### Step 9. Write the recovery plan
+The cause, the evidence, the first three actions with owners and effort, what not to touch, the date to measure again, and the sign that would show the plan is wrong.
+
+| Cause type | Recovery normally needs |
+|---|---|
+| Block or fault | A fix and a recrawl. Days to weeks |
+| Redirect fault after a move | Correct redirects. Weeks |
+| Update, quality of pages | Better pages across the affected type. Often months, and sometimes the next broad update |
+| Decay | Refresh page by page. Weeks each |
+| Manual action | Fix, then a review by the engine |
+| Demand | Nothing in SEO. Move effort to searches with demand |
+
+These are rough ranges from common experience, not promises.
+
+## Places a quick pass misses
+- `X-Robots-Tag` headers and firewall rules added by another team.
+- A property that no longer covers the site after a move to https or www.
+- Pages that dropped because their links from the menu or home page were removed, though the pages did not change.
+- A robots.txt from staging that went live with the release.
+- A consent banner that cut analytics on the same day as a real, smaller loss.
+- A content team that deleted or merged articles that month.
+- Expired products and events that earned most of the clicks.
+- Hacked pages, seen as thousands of odd URLs or foreign words in the query list.
+
+## Rules that matter
+- Do not rewrite or delete pages in the first week after an update. Wait for the rollout to end, then compare full weeks before with full weeks after.
+- Brand clicks falling is a business signal, not an SEO fault.
+- Never compare a month with a holiday to one without.
+
+## Output
+Save as `seo/drop-<domain>-<date>.md`. The findings are short bullets. The numbers are tables.
+1. Verdict in three sentences. How big, since when, the most likely cause and how sure you are. Then the urgency.
 2. Before and after table. Clicks, impressions, brand and non brand.
 3. Lost clicks by kind of loss, with share.
-4. Biggest losers table. Page or query, before, after, kind, suspected cause, evidence.
-5. Causes ruled out and how.
-6. Recovery plan. First three actions with an owner, what to leave alone, the date to measure again.
-7. The "Limits" line.
+4. Biggest losers. Page or query, before, after, kind, cause, evidence.
+5. Causes ruled out, and how.
+6. Recovery plan. Action, owner, effort, expected effect, check on.
+7. What to leave alone.
+8. Limits, always the last line.
+
+For a manager, give parts 1 and 6 on one page, without jargon.
+
+## Done means
+- Search and analytics were compared, or the gap is stated.
+- The start day was found in data, not taken from memory.
+- Pages covering at least about 80 percent of the lost clicks have a kind and a cause.
+- The main cause survived step 7.
+- Every ruled out cause names its test.
+- The plan has a date to measure again.
+
+## Script
+`scripts/gsc_compare.py` needs Python 3 and nothing else. It takes two Search Console exports of the same kind (pages or queries), gives totals, the share of the loss by kind, and the biggest losers.
 
 ## Example
 Two page exports for a solar installer, 28 days before and after a redesign went live. The files are in `examples/`. This is the script output, unedited.
@@ -99,8 +210,21 @@ The five biggest losers carry 99 percent of the lost clicks. The loss is concent
 
 How to read it. The blog held, so this is not a site wide update. Two money pages lost rank on the day their template changed, which makes the redesign the first suspect, so compare the old and new versions of those two pages for removed copy, headings and internal links. The tax credit page is gone because its URL changed to a 2026 version with no redirect, which is a one line fix. The winter article lost demand, not rank, so it needs no work.
 
-## Related skills
-`site-migration` (a drop after a move), `technical-seo` (pages gone or not indexed), `content-refresh` (single pages that decayed), `on-page-seo` (a page outranked), `seo-reporting` (explaining the change to a client).
+## Illustration
+Two everyday brands show why the season check comes before anything else. No data was read.
+
+- A shop that sells **Christmas** decorations loses most of its search clicks every January. Position holds, impressions fall. Compared with December it is a disaster, compared with last January it is normal.
+- A retailer of **Olympic Games** souvenirs sees demand rise and vanish on a cycle of years, so even last year is the wrong comparison. Use the trend of demand itself, and judge the site by position.
+
+## Practical notes
+- Search Console days run on Pacific time, so a release late in the evening elsewhere can appear on the day before.
+- The page table and the query table do not add up to the same total, because rare queries are hidden.
+- A long update can overlap with your release. Compare a template that did not change to separate them.
+- After a removal or block, impressions fall in days for pages crawled often and in weeks for deep ones. A slow fall can still have a sudden cause.
+- Annotate the chart with releases from today on. The next diagnosis will take an hour instead of a day.
+
+## Hand over to
+`site-migration` for a drop after a move. `technical-seo` for pages gone or not indexed, with the URL list. `content-refresh` for single pages that decayed. `on-page-seo` for a page outranked. `eeat-audit` when an update hit advice pages. `link-building` for lost links. `seo-reporting` to explain it to a client.
 
 ## Limits
 Say which data you had, whether both periods matched in length and weekdays, whether a year on year check was possible, and which causes stay "not confirmed".
