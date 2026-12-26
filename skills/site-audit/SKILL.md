@@ -103,6 +103,8 @@ Sort URLs into templates (home, category, product, service, location, article, a
 5. Does a fact here disagree with the same fact elsewhere (price, phone, hours, warranty, year founded)?
 6. What would the reader do next, and does the link for it work?
 
+`references/page-checks.md` turns this reading into 92 lines to tick, by kind of page, with the fault and the fix on each. It also has the fact table, which is the quickest way to find a phone number, price or warranty with two versions.
+
 ### Step 5. Look in the places a quick pass misses
 - Text inside tabs, accordions, "read more" blocks and pop-ups.
 - The mobile version, where content is sometimes left out. Google indexes the mobile version.
@@ -188,6 +190,11 @@ Before handing over, reload every URL quoted in a blocker or major finding. If t
 | Improve or remove a thin page | It has impressions, links or a job to do for customers | Redirect to the closest page, or 410 when nothing is close |
 | noindex or block a filter | People do not search for it but links and discovery matter | Block only pure waste such as sort order and session ids |
 | Report a low score from a tool | It matches something you saw on the page | Drop it |
+| Call a gap a fault | The reader or the search suffers from it and you can say how | List it as an idea, unscored |
+| Believe the owner over the page | They can show a record | Show both versions and mark the finding "waits for an answer" |
+| Audit pages behind a login | The owner asks and logs in for you | Leave them out and say so |
+| Keep reading a template | The last page showed a new kind of fault | Stop after three alike and call it a template fault |
+| Report before the audit is finished | A blocker keeps the site or the money pages out of search. Send it the same day | Hold it for the report |
 | Recommend a rebuild | Fixing templates costs more than replacing them and the owner already plans one | List template fixes |
 
 ## How to order the fixes
@@ -215,10 +222,11 @@ Save the report as `seo/audit-<domain>-<date>.md` and the action list as `seo/au
 | # | Issue | Evidence | Layer | Severity | Impact | Reach | Effort | Fix | Owner | How to verify |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-Group it into week one, month one and later. When the owner wants a short version, give the summary and the top ten rows only.
+Group it into week one, month one and later. When the owner wants a short version, give the summary and the top ten rows only, in the form at the end of `references/page-checks.md`.
 
 ## The audit is done when
 - Every money page was read in full, rendered, and has a line in the report or in "what works".
+- Every group in `references/page-checks.md` that fits the site is ticked, or named as not checked with a reason.
 - All seven layers are marked pass, fail or not checked, with a reason for each "not checked".
 - Every finding has a URL, a quote or value, a fix and an owner.
 - No finding is repeated in two layers.
