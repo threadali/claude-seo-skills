@@ -35,7 +35,7 @@ Replace every value in angle brackets. Delete properties you cannot fill truthfu
     {
       "@type": "BlogPosting",
       "@id": "https://<domain>/<path>/#article",
-      "headline": "<Title, 110 characters or fewer>",
+      "headline": "<Title, short and the same as on the page>",
       "image": "https://<domain>/<image>.jpg",
       "datePublished": "<2026-01-15>",
       "dateModified": "<2026-02-01>",

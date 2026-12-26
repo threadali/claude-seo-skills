@@ -1,6 +1,6 @@
 # Page One · Claude SEO Skills and Agents
 
-Claude SEO skills for Claude Code that take a site from first audit to page one. You get 25 skills, 8 agents and 9 checker scripts for SEO strategy, technical SEO audits, keyword research, topical maps, content briefs, article writing, schema markup, local SEO, ecommerce SEO, link building and reporting. Install once and ask in plain words.
+Claude SEO skills for Claude Code that take a site from first audit to page one. You get 25 skills, 8 agents and 19 checker scripts for SEO strategy, technical SEO audits, keyword research, topical maps, content briefs, article writing, schema markup, local SEO, ecommerce SEO, link building and reporting. Install once and ask in plain words.
 
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#install-in-60-seconds)
@@ -18,7 +18,8 @@ Claude SEO skills for Claude Code that take a site from first audit to page one.
 - Technical SEO fixes for crawling, indexing, redirects, hreflang and site migrations
 - Playbooks for local SEO, ecommerce SEO, programmatic SEO and link building
 - A monthly SEO report that explains every rise and drop, and a diagnosis when traffic falls
-- Nine small Python scripts that check redirect maps, hreflang, JSON-LD, internal links, images and Search Console exports
+- Clear pass marks and a list of the places a quick check misses in every skill
+- Nineteen small Python scripts that check drafts, keyword maps, redirect maps, hreflang, JSON-LD, internal links, images and Search Console exports
 - A worked example inside every skill, so you can see the output before you ask
 - No paid SEO tools needed to start, and nothing published without your yes
 
@@ -106,7 +107,7 @@ flowchart LR
 
 ## SEO scripts that run without any install
 
-Nine of the skills carry a small Python script. Each one needs Python 3 and nothing else, reads a file you already have, and prints a table you can paste into a report. Sample data sits next to each script so you can try it first.
+Eighteen of the skills carry a small Python script. Each one needs Python 3 and nothing else, reads a file you already have, and prints a table you can paste into a report. Sample data sits next to each script so you can try it first.
 
 | Script | In skill | What it checks |
 |---|---|---|
@@ -119,6 +120,16 @@ Nine of the skills carry a small Python script. Each one needs Python 3 and noth
 | `group_by_serp.py` | `keyword-research` | Keyword grouping by shared results, so each group becomes one page |
 | `gsc_quick_wins.py` | `content-refresh` | A Search Console export. Striking distance searches, low click rate and one search split over two pages |
 | `gsc_compare.py` | `traffic-drop-diagnosis` | Two Search Console exports. Who lost clicks and whether it was rank, demand, click rate or a page that is gone |
+| `crawl_triage.py` | `site-audit` | A crawl export. Counts of errors, thin pages, duplicates and pages buried too deep |
+| `check_keyword_map.py` | `keyword-research` | A keyword map. One search on two pages, missing fields and pages with no home |
+| `check_map.py` | `topical-map` | A topical map. Broken parents, pages with no links and two pages for one intent |
+| `check_draft.py` | `content-qa` | A draft. Length, headings, repeated phrases, filler and claims with no source |
+| `page_elements.py` | `on-page-seo` | Your saved page beside saved rival pages. Titles, headings and the parts most rivals have |
+| `serp_share.py` | `competitor-analysis` | Search results for your keywords. Which sites really compete with you and where |
+| `check_nap.py` | `local-seo` | Business listings. Names, addresses and phone numbers that do not match |
+| `anchor_mix.py` | `link-building` | A backlink export. The mix of link texts and the ones used too often |
+| `check_dataset.py` | `programmatic-seo` | A page dataset. Empty cells, duplicates and rows too thin to become a page |
+| `score_topics.py` | `topic-research` | A list of topic ideas. A score, a reason to post now and one plain reason for each drop |
 
 Try one from the repo folder.
 
@@ -189,7 +200,7 @@ Ask "why did my organic traffic drop" and give it two Search Console exports. Th
 
 ### How were the skills tested?
 
-Every skill has a test case with pass marks in its `evals` folder and a file of five requests that should load it and three that should not. All 200 trigger phrases route to the right skill in a description only routing test. Every script was run on the sample data that ships with it. `python scripts/check_repo.py` checks the whole repo.
+Every skill has a test case with pass marks in its `evals` folder and a file of five requests that should load it and three that should not. All 200 trigger phrases route to the right skill in a description only routing test. The skills were made deeper after that test and the test cases have not been scored again since. Every script was run on the sample data that ships with it. `python scripts/check_repo.py` checks the whole repo.
 
 ### Will it change or publish anything on my site?
 

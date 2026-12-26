@@ -1,7 +1,7 @@
 {
   "name": "page-one-seo",
-  "description": "Claude SEO skills and agents that take a site from first audit to page one. 25 skills, 8 agents and 9 checker scripts for SEO strategy, technical SEO audits, keyword research, topical maps, content briefs, article writing, schema markup, local SEO, ecommerce SEO, link building, reporting and traffic drop diagnosis. Install once and ask Claude Code in plain words.",
-  "version": "0.5.0",
+  "description": "Claude SEO skills and agents that take a site from first audit to page one. 25 skills, 8 agents and 19 checker scripts for SEO strategy, technical SEO audits, keyword research, topical maps, content briefs, article writing, schema markup, local SEO, ecommerce SEO, link building, reporting and traffic drop diagnosis. Install once and ask Claude Code in plain words.",
+  "version": "0.6.0",
   "author": {
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
