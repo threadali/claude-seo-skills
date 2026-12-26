@@ -39,7 +39,7 @@
 - [ ] **B3 Unknown is empty.** Fault. A zero where nothing was counted. Fix. Leave the cell empty, as the script expects.
 - [ ] **B4 Own customers are in it.** Fault. Only strangers. Fix. Ten questions from support or sales.
 - [ ] **B5 One story is one item.** Fault. Eight papers with the same report. Fix. One row, with the number of independent sources.
-- [ ] **B6 It is not all news.** Fault. A list that is dead next week. Fix. At least a third should be useful for a year.
+- [ ] **B6 It is not all news.** Fault. A list that is dead next week. Fix. Ideally a third or more is useful for a year. Change the share to suit the site.
 - [ ] **B7 It is wide.** Count items for each main topic. Fault. One topic has forty, two have none. Fix. Search again for the two, or ask if they matter.
 
 ## C. Reading an item
@@ -106,7 +106,7 @@
 - [ ] **J4 No near twins.** Fault. Three rows for one idea. Fix. Join them.
 - [ ] **J5 A mix of shelf lives.** Fault. All hot. Fix. Show at least one that lasts, if the output allows.
 - [ ] **J6 The odd one is marked.** A low score you believe in. Fault. Lost without a word. Fix. One line under the table.
-- [ ] **J7 Short enough to decide.** Fault. Forty rows for one post a week. Fix. Three times what they can publish.
+- [ ] **J7 Short enough to decide.** Fault. Forty rows for one post a week. Fix. About three times what they can publish, as a starting value.
 
 ## K. The hand over
 - [ ] **K1 Each row has a place for yes, later or no.** Fault. A list that is only to be read. Fix. The Confirm column.

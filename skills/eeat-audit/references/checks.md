@@ -1,6 +1,6 @@
 # Trust checks, one line each
 
-`references/scorecard.md` holds the signals that get points. This file is how to test them, with the fault and the honest fix on each line. Tick a line after opening the thing itself. A fail carries the address, the quote and the date. Lines marked **strict** are needed on health, money, law and safety, and good practice elsewhere.
+`references/scorecard.md` holds the signals that get points. This file is how to test them, with the fault and the honest fix on each line. Tick a line after opening the thing itself. A fail carries the address, the quote and the date. The strict lines are a starting set, so change it with the owner for the subject at hand. Lines marked **strict** are needed on health, money, law and safety, and good practice elsewhere.
 
 ## Contents
 - Which groups weigh most

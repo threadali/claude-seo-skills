@@ -1,6 +1,6 @@
 # Migration checks, one line each
 
-`references/staging-and-launch.md` has the page comparison and the timeline, `references/after-launch.md` the fault list for a move that went wrong. This file is the tick list for the whole project. Mark each line pass, fail, not needed or not checked, with a name and a date. A fail in a line marked **stop** holds the launch.
+`references/staging-and-launch.md` has the page comparison and the timeline, `references/after-launch.md` the fault list for a move that went wrong. This file is the tick list for the whole project. Mark each line pass, fail, not needed or not checked, with a name and a date. A fail in a line marked **stop** holds the launch. The stop lines are a starting set. The owner may turn one into a warning, in writing.
 
 ## Contents
 - Which groups by kind of move
@@ -116,7 +116,7 @@
 - [ ] **J2 A pages each day.** Fault. Only totals. Fix. A table.
 - [ ] **J3 Old and new added together.** Fault. A false fall. Fix. One chart.
 - [ ] **J4 Bots get through.** Fault. The new firewall blocks them. Fix. Crawl stats and log.
-- [ ] **J5 Nobody edits A pages.** Fault. Two causes at once. Fix. Freeze for four weeks.
+- [ ] **J5 Nobody edits A pages.** Fault. Two causes at once. Fix. Freeze them, four weeks as a starting value.
 - [ ] **J6 The trigger is known.** Fault. "We keep an eye on it". Fix. Number, date, person.
 
 ## K. Closing

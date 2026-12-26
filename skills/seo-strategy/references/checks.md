@@ -143,7 +143,7 @@ Take five searches that would bring money. For each, go down this list and note 
 Five searches give five marks. Three or more on one line name the constraint. If they are spread, take ten more searches. If it is still spread, the site has several small troubles, and `site-audit` with its fix list is the better first step.
 
 ## How to count the hours that really exist
-Ask each person what they did last week, not what they could do. Take the hours they name for this plan and cut a third, since holidays, illness and other bosses come first. Ask who can say no to them. Look at the last three things they promised, and how long those took. Use the smaller number and show the owner both.
+Ask each person what they did last week, not what they could do. Take the hours they name for this plan and cut a third (a starting value, change it once you know the team), since holidays, illness and other bosses come first. Ask who can say no to them. Look at the last three things they promised, and how long those took. Use the smaller number and show the owner both.
 
 ## How to put a price on one lead
 ```
@@ -159,7 +159,7 @@ Take all three from the owner. Illustrative figures. One in five buys, an order 
 | Do we have what is needed to make it better? | 3 in hand, 1 must be made, 0 unknown |
 | Hours | 3 under half a day, 2 a day, 1 more |
 
-Add them up and work from the top. This is a sorting aid, so move a row when you know better, and write why.
+Add them up and work from the top. This is a sorting aid with starting values, so change the points to suit the site, move a row when you know better, and write why.
 
 ## How to say no, in writing
 Four lines, no more.
@@ -179,6 +179,8 @@ We come back to your idea on [date]. It becomes right when [condition].
 6. Change one thing, write it down with the date, and set the next look for four weeks later.
 
 ## Three plans for three budgets
+Starting points from practice. Move the bands to fit the team.
+
 | Hours a week | A plan that fits | Leave out |
 |---|---|---|
 | Two to four | One page rebuilt each fortnight, one fault closed, profile kept fresh | New articles, outreach, reports longer than a page |

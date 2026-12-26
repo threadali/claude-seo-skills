@@ -27,7 +27,7 @@ SKILL.md holds the method and the scores. This file holds the lines to tick whil
 
 ## A. The searches
 - [ ] **A1 They are searches a buyer makes.** Read the list as a customer. Fault. Trade words only the firm uses. Fix. Take words from sales calls, support mail and Search Console.
-- [ ] **A2 They are spread.** Count buying, comparing and learning searches. Fault. All of one kind. Fix. At least a quarter from each, unless the site sells only one way.
+- [ ] **A2 They are spread.** Count buying, comparing and learning searches. Fault. All of one kind. Fix. Ideally a quarter or more from each as a starting value, unless the site sells only one way.
 - [ ] **A3 Every main product or service is in.** Fault. Ten searches for one product and none for the one that earns most. Fix. Two or three for each money line.
 - [ ] **A4 No brand names.** Fault. The client's own name or a rival's name in the counted list. Fix. Keep them in a separate list, since they bend the shares.
 - [ ] **A5 Near copies are one.** Fault. "Desk standing" and "standing desk" both counted. Fix. Keep one, or that subject counts twice.

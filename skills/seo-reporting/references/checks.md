@@ -47,7 +47,7 @@ SKILL.md holds the method, the reading tables and the send score. This file hold
 ## C. Search Console numbers
 - [ ] **C1 Right property.** Fault. Only `www`, or only one folder. Fix. The one that covers the whole site.
 - [ ] **C2 Filters are off.** Fault. Last week's country filter is still on. Fix. Start from a clean view.
-- [ ] **C3 Totals come from the chart.** Fault. Rows of the table added up, which leaves some out. Fix. Total from the chart, rows only for detail.
+- [ ] **C3 Totals come from the chart.** Fault. Rows of the table added up, which leaves out hidden queries and everything past 1,000 rows. Fix. Total from the chart, rows only for detail.
 - [ ] **C4 By page and by search are not mixed.** Fault. Two views with different totals in one table. Fix. One view for each table, named.
 - [ ] **C5 Position goes with impressions.** Fault. Position alone. Fix. Show both, since new low places pull the average down.
 - [ ] **C6 The type of search is named.** Web, image, video, news. Fault. A jump from image search is shown as web. Fix. Separate.
@@ -150,7 +150,7 @@ So the question for the client is not "why did traffic fall" but "why do fewer p
 5. If both rose alike, it was the market. If only the worked pages rose, the work is the likely reason.
 6. Look for something else that hit only those pages, such as a menu link or a campaign.
 
-Write "worked pages rose 34 percent, like pages 6 percent". With fewer than about ten pages in a group, call it a sign and not a result.
+Write "worked pages rose 34 percent, like pages 6 percent". With fewer than about ten pages in a group (a starting value), call it a sign and not a result.
 
 ## How to explain an average position
 Say it with a picture. "We came first in one race. Then we entered nine more and came fiftieth in each. Our average got much worse, and we lost nothing." Then show the share of searches on page one instead, since that number moves the way people expect.

@@ -186,7 +186,7 @@ Changing the currency is rarely enough. Work down this list and stop when a buye
 5. Rules, plugs, sizes or seasons that differ.
 6. A question that only buyers there ask.
 
-If you cannot fill three of the six, one version for both is the better answer.
+If you cannot fill three of the six, one version for both is normally the better answer. Three is a starting value.
 
 ## How to close or merge a version
 Closing takes a clear yes from the owner. Save a copy of the pages and their numbers first. Redirect each page to its equal in the version that stays, not to the home page. Take the closed version out of every set, the sitemap and the switcher on the same day. Tell visitors on arrival, in their language, what has changed and whether you still deliver. Keep the redirects.
