@@ -44,6 +44,9 @@ Search Console first, because it measures search itself. Then the site's release
 2. Did paid ads, email or press change too? Default. Not checked.
 3. Can I see Search Console, including manual actions and page indexing? Default. Suspects only.
 
+## Checks along the way
+`references/checks.md` opens with what to do in the first hour, then holds 66 lines in eleven groups that follow the steps, each with the fault and the fix. Tick G before you write a verdict. It also shows how to rebuild a change log when "nothing changed", how to read ten lost queries, what can be said with little data, and plain wording for the client.
+
 ## The method
 
 ### Step 1. Check the drop is real
@@ -141,6 +144,17 @@ The cause, the evidence, the first three actions with owners and effort, what no
 
 These are rough ranges from common experience, not promises.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| A release and an update in the same week | Compare templates the release did not touch. Share the loss between both and say how sure you are |
+| The team wants to roll everything back | Roll back only what the evidence points at. A second big change hides the first |
+| Rank fell by one or two places everywhere | Look at demand and layout first. Then compare with last year. It may be normal movement |
+| The best page fell and nothing explains it | Say "not confirmed". Restore lost links and old facts, which can do no harm, and look again in four weeks |
+| The owner has already changed twenty things | Stop further edits, list them with dates, and restart the clock |
+| The loss is real and clicks were worthless | Say that too. Compare leads from those pages before spending on them |
+| The drop hides a longer slide | Repair the cliff first, then treat the slide as its own job with `content-refresh` |
+
 ## Places a quick pass misses
 - `X-Robots-Tag` headers and firewall rules added by another team.
 - A property that no longer covers the site after a move to https or www.
@@ -176,6 +190,7 @@ For a manager, give parts 1 and 6 on one page, without jargon.
 - The main cause survived step 7.
 - Every ruled out cause names its test.
 - The plan has a date to measure again.
+- Every group in `references/checks.md` is ticked, or named as not checked with a reason.
 
 ## Script
 `scripts/gsc_compare.py` needs Python 3 and nothing else. It takes two Search Console exports of the same kind (pages or queries), gives totals, the share of the loss by kind, and the biggest losers.
