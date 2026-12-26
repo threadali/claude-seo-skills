@@ -38,6 +38,17 @@ If two sources disagree, use neither as settled. Give both with their dates or a
 | Product or category text | See `ecommerce-seo` for what buyers need |
 | Several articles at once | One brief each. Vary openings and structure, or they read as a set |
 
+**What changes by type of page.** Patterns for each are in `references/drafting.md`, part 5.
+
+| Page | First lines | Proof that counts | Mistake to watch for |
+|---|---|---|---|
+| Guide or answer | The answer with its condition | Studies, own data | A long way in |
+| How to | Result, time, tools | Someone did it | Steps copied from other articles |
+| Comparison | The pick per reader | Same test for all | Rows that suit one side |
+| Service | What, for whom, where | A real job | Text any rival could use |
+| Category | What is here, then products | Knowledge of the range | Essay above the grid |
+| Case study | Result with dates | Records and the customer's yes | Credit for everything |
+
 ## Questions worth asking
 1. Whose voice, and can I see two pages you like? Default. Plain, direct, second person.
 2. Who is the author? Default. Leave `[AUTHOR]` and list it in the note.
@@ -50,6 +61,8 @@ If two sources disagree, use neither as settled. Give both with their dates or a
 2. Put the evidence in a list. Claim, proof, state. Anything not "have it" will be marked in the draft.
 3. Split the length range across sections, aiming for the middle of it. Intro about 5 to 8 percent, the ours only sections the largest share.
 4. For a new voice write three samples first. The intro, the hardest section and one FAQ answer. The person approves the voice before the full draft.
+
+**Order of writing.** Write the ours only sections first, while you are fresh and the proof is in front of you. Then the must cover sections, the opening, the questions, the ending, and the title and description last. The text reads in page order. It does not have to be written that way.
 
 ### Step 2. Write the opening
 The first paragraph is the direct answer, 40 to 60 words, counted, inside the first 150 words. Then one or two sentences on what this page adds and for whom.
@@ -71,6 +84,8 @@ The first paragraph is the direct answer, 40 to 60 words, counted, inside the fi
 - Steps are numbered and each starts with a verb. A warning comes before the step it protects.
 - Use a table when the reader compares or looks something up. Use a list for three or more items of the same kind. Otherwise write sentences.
 - Stop when the question is answered.
+
+Vary the pattern from section to section (answer and reason, problem and fix, rule and exception, case, choice, myth, walk through). `references/drafting.md` shows the order of each, how to explain something hard, how to put a source into a sentence, and the six honest things to do when proof is missing.
 
 ### Step 4. Place product, links and action
 - **Product.** Ideally two or three places where it solves a problem the text just raised, each with proof. State one real limit. None in the intro.
@@ -104,6 +119,7 @@ Before and after pairs for each pass, the stock word list and the patterns that 
 Hand over at 80 or more. Under that, fix the lowest part and score again, up to twice. This is a self check. It does not replace `content-qa`.
 
 ### Step 8. Check before you hand over
+Tick the writer's checks W1 to W56 in `references/drafting.md`, part 7. Read the draft for each group. Do not tick from memory. Then these five, always.
 1. Count the words of the body. Trim or add until it sits inside the range, and state the count.
 2. Read every number. Each has a source and a year beside it, or a mark. Well known figures need a source too.
 3. Headings match the brief, in order, none added.
@@ -129,6 +145,25 @@ Hand over at 80 or more. Under that, fix the lowest part and score again, up to 
 - "Recently" and "this year" with no date.
 - A closing that starts "In conclusion" in other words.
 
+- Captions and text near the images, which are written last and checked least.
+- Two sections that would both be fine alone and say the same thing together.
+- A borrowed structure. The words are yours and the order of ideas is a rival's.
+- A figure that changed in the source after the brief was written.
+- The sentence before a list, which often promises a different number of items.
+
+## Working with the person's edits
+- Ask for edits on facts first and on style second. Style changes on a sentence that will be cut are wasted.
+- When an edit adds a claim, it needs proof like any other. Ask for it kindly, or mark it.
+- When an edit brings back a stock phrase, offer a version that keeps what they wanted to say.
+- Keep a list of the changes they make twice. After three articles that list is the voice guide.
+- When two people disagree, go back to the reader and the brief, not to the louder one.
+
+## Rewrites
+Save the old text first. Mark every section keep, improve, move, merge or cut with the queries it earns, change the opening before anything else, and leave the address alone. The seven steps are in `references/drafting.md`, part 6. Return the new draft and a table of what changed.
+
+| Section | Was | Now | Queries it holds | Reason |
+|---|---|---|---|---|
+
 ## Output
 Save the draft as `seo/draft-<slug>.md` with title and description in the frontmatter. After the draft, and outside its word count, a short note in bullets.
 - Words, and the range in the brief.
@@ -141,6 +176,7 @@ Save the draft as `seo/draft-<slug>.md` with title and description in the frontm
 - Every figure has a source and year, or a mark.
 - Headings, links and anchors match the brief.
 - The body is inside the range.
+- Every writer's check is ticked, or named in the note with a reason.
 - No stock phrase is left and no long dash is used as a pause.
 - One real limit is admitted.
 - The hand over note is attached.
