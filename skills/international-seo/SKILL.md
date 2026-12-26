@@ -66,6 +66,8 @@ Check demand first. Look at impressions by country in Search Console, then at lo
 | Country domain | `example.de` | A strong local brand with budget for each market | Each domain earns its links from zero |
 | Parameter | `example.com?lang=de` | Nothing | Hard to target and easy to break. Avoid |
 
+The words on authority in this table come from practice. Google's own comparison speaks of clear targeting, setup and cost, says a country domain targets one country only, and advises against parameters.
+
 For most businesses the answer is subfolders. Choose country domains only when each market has its own budget, team and links, or when law or custom demands it. Whatever you choose, use one pattern for every market.
 
 ### Step 3. Give every version its own URL
@@ -139,7 +141,7 @@ Test ten page groups by hand, across templates and in both directions.
 A banner in the visitor's language offers the local version and remembers the choice. The switcher is made of plain links to the same page in the other version, not to its home page. Name languages in their own language (Deutsch, Español). A flag is a country, not a language.
 
 ### Step 8. Link each version together
-Menu, breadcrumbs and body links stay inside the version. The switcher links across. Each version needs links from other sites in its country, since hreflang does not pass strength.
+Menu, breadcrumbs and body links stay inside the version. The switcher links across. Each version needs links from other sites in its country, since nothing in Google's documentation says hreflang passes strength.
 
 ### Step 9. Roll out in order
 1. One market, 10 to 30 pages that make a full visit possible (home, main products, delivery, contact, policies).
@@ -214,7 +216,7 @@ Save as `seo/international-<domain>-<date>.md`, with the version map as `seo/ver
 - Each market has its own numbers and a date to look again.
 
 ## Rules that matter
-- Hreflang does not raise rankings. It swaps which version is shown.
+- Do not sell hreflang as a ranking gain. Its documented job is to help search show the right version.
 - Two versions in one language with nearly the same text need real local differences, or one will be folded into the other.
 - Do not create a market folder with nothing local in it.
 - Make the visible text plainly one language, menus included. Google reads the language from the text and not from `lang` or the URL. Set `lang` all the same, for screen readers and other tools.
