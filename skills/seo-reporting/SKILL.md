@@ -2,7 +2,7 @@
 name: seo-reporting
 description: Build a monthly or quarterly SEO report that leads with business outcomes, explains every rise and drop, and ends with next steps, from Search Console, GA4, rank tracking and backlink data. Use when asked for an SEO report, a client report, monthly SEO results, KPIs for SEO, how to explain a traffic change to a client, how to report AI referral traffic from ChatGPT or Perplexity, impressions up but clicks down, or an executive summary of SEO performance. To find the cause of a drop use traffic-drop-diagnosis.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # SEO reporting
@@ -11,40 +11,159 @@ Report outcomes, not activity. Traffic, leads and revenue lead the report. "We p
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
-## Set once, keep every month
-1. **One main goal metric** agreed with the client, such as organic revenue, qualified leads, bookings or profile calls.
-2. **A fixed set of KPIs.** Visibility (impressions, average position, tracked rankings, share of voice), traffic (organic clicks, AI referral sessions), results (engaged sessions, key events, revenue), authority (referring domains, AI answer mentions).
-3. **A fixed keyword set** split into brand and non brand and by topic group.
-4. **Fixed sources.** Traffic from GA4, search visibility from Search Console, rankings from the rank tracker. Never mix Search Console clicks and GA4 sessions in one line without labels.
-5. **One definition of AI referral traffic**, kept the same each month. Footnote any other count.
-Changing definitions mid engagement destroys trust.
+## Ground rules
+- **Never invent or smooth a number.** Missing data is "not available this month" with the reason.
+- **Never hide a fall.** Put it in the first five sentences with its cause, or with "cause not found yet" and a date.
+- **Never claim brand growth,** seasonal growth or paid traffic as SEO work.
+- **No cause without evidence.** Write "caused by" only when the date, the pages and a check agree. Otherwise write "likely" or "at the same time as".
+- **Client data stays private.** No names, revenue or screenshots in any public place or tool the client has not approved.
+- **Drafts only.** The person sends the report.
 
-## The method each period
-1. Pull Search Console for a window ending three days ago (data lag). Filter by query type and by page or folder.
-2. Pull GA4 for organic and AI referral sessions, engaged sessions, key events and revenue.
-3. Pull rankings, share of voice and whether the domain appears in AI answers for target queries.
-4. Pull new referring domains and notable links if links are in scope.
-5. Compare month on month, year on year for seasonal businesses, and a three month rolling average to smooth noise. Show both percent and absolute change.
-6. Split before you conclude. Brand against non brand, informational against commercial, by topic group and page type.
-7. Explain each change by the work or event behind it. Diagnose any drop of 15 to 20 percent or more on a group before sending (algorithm update, deindexing, cannibalisation, tracking break).
-8. Mark every event on the trend lines. Updates, migrations, publishing bursts, tracking changes.
-9. Write the summary and the next steps.
+## Where the facts come from
+| Number | Source | Never |
+|---|---|---|
+| Clicks, impressions, position | Search Console | Mixed with sessions in one line without labels |
+| Sessions, key events, revenue | Analytics, organic only | Taken from a rank tool's estimate |
+| Leads that became sales | The CRM or the owner | Assumed |
+| Tracked rankings | One rank tracker, fixed list | Changed without a note |
+| Referring domains | One link tool | Compared between tools |
+
+Clicks and sessions never match exactly. Say so once in the notes. If they move in different directions, find out why before the report goes out.
+
+## Start with the case
+| Reader | Lead with | Length |
+|---|---|---|
+| Owner or director | Leads, sales, cost, what is next | One page |
+| Marketing manager | The same, then topic groups and causes | Two to four pages |
+| Technical or content team | What to fix, by URL | A list |
+| First report of a contract | Baseline and definitions, no claims of growth | Two pages |
+| Quarterly review | Progress against the plan, what to stop | Three to five pages |
+| After a bad month | The fall first, cause, plan, then the rest | One page plus evidence |
+
+By business. A shop reports organic revenue and margin categories. A local business reports calls, directions and bookings. Software reports sign ups or demo requests, then paying customers. A publisher reports readers who return and revenue for each visit.
+
+## Questions worth asking
+1. Which one number would you defend to your boss? Default. Leads from organic search.
+2. What happened in the business this period (prices, stock, ads, press, staff)? Default. "No events reported".
+3. Has any tracking changed? Default. Checked by comparing tag dates and sudden jumps.
+
+## Set once, keep every month
+1. **One main goal metric** agreed with the client.
+2. **A fixed set of KPIs.** Ideally six to ten. Visibility, traffic, results, authority.
+3. **A fixed list of searches,** split into brand and non brand and by topic group.
+4. **The brand filter,** with every misspelling, written down.
+5. **One definition of AI referral traffic.** Name the referrers counted.
+6. **The comparison windows.**
+
+Changing a definition in the middle destroys trust. If you must, show both versions for one period.
+
+## The method
+
+### Step 1. Check the data before reading it
+- Same number of days, same weekdays, ending at least three days ago.
+- Right property, no leftover filter.
+- Tag working on every day. A day at zero is a fault.
+- Key events not counted twice. Compare with real leads for one week.
+- Bot spikes, seen as one country or one page with no engagement.
+
+If a check fails, fix it or mark the number. Do not build a story on it.
+
+### Step 2. Pull and compare
+Month on month for speed, year on year for season, and a three month average for direction. Show percent and absolute change, because 100 percent of 4 is 4.
+
+| Change | Read it as |
+|---|---|
+| Under about 10 percent on small numbers | Normal movement. Say "steady" |
+| 10 to 20 percent | Worth a sentence with the likely cause |
+| Over about 20 percent on a group | Must have a cause, or a date by which there will be one |
+
+### Step 3. Split before you conclude
+Brand against non brand. Topic groups. Page types. Buying against learning searches. Country and device if they matter. A flat total often hides one group rising and one falling.
+
+### Step 4. Name the kind of change
+| Position | Impressions | Clicks | Kind |
+|---|---|---|---|
+| Better | Up | Up | Rank gain |
+| Same | Up | Up | More demand |
+| Same | Up | Flat or down | A feature takes the clicks, or impressions from new low positions |
+| Worse | Same | Down | Rank loss. Go to `traffic-drop-diagnosis` if it is large |
+| Same | Down | Down | Less demand or season |
+
+Impressions up with clicks flat or down is common now that AI answers close more searches. Say it before the client notices it, show the queries where it happens, and point to leads. Say "likely" unless you looked at the live results.
+
+### Step 5. Tie each change to an event
+Keep a log with dates. Work released, search updates from the engine's own status page, site releases, price changes, campaigns, tracking changes. Mark them on the charts. An event in the same week is a suspect, not proof.
+
+### Step 6. Check the work paid off
+For each piece of work done two to three months ago, compare before and after with pages that were not touched. Won, neutral or lost. Report the losses too. This is what makes the next plan believable.
+
+### Step 7. Write the summary
+Three to five sentences in this order. The main goal and its change. Why. The most important fall or risk. What happens next. What you need from them. No acronyms.
+
+| Weak | Strong |
+|---|---|
+| "We saw great growth in visibility" | "Quote requests rose from 96 to 118" |
+| "Traffic was impacted by seasonality" | "Winter articles lost 1,150 clicks, the same fall as last January" |
+| "We will continue to optimise" | "Next month we rebuild the three panel pages. Draft on the 10th for your approval" |
+
+### Step 8. Choose next steps
+Three to five, each tied to a number in the report, with an owner, effort, date and expected effect in words. Drop last month's items that nobody will do, and say so.
+
+## Reporting visits from AI assistants
+- Count sessions whose referrer is a named assistant. List the names in the notes.
+- Many visits arrive with no referrer, so the count is a minimum.
+- Clicks from AI summaries on the results page are inside normal organic clicks and cannot be split out.
+- Naming in answers changes from run to run. If you track it, use fixed questions, several runs and the date.
+- Compare the lead rate, not only the number of visits, and note when numbers are too small to compare.
+
+## Score the report before sending
+| Part | Points | Full marks |
+|---|---|---|
+| Leads with the goal metric | 20 | First sentence |
+| Every large change explained | 25 | With evidence and certainty |
+| Honest about falls | 15 | In the summary |
+| Data checked and labelled | 15 | Sources, dates, definitions |
+| Next steps | 15 | Tied to numbers, owned, dated |
+| Short and plain | 10 | A stranger to SEO understands page one |
+
+Send at 80 or more.
+
+## Places a quick pass misses
+- Brand clicks rising while non brand falls, which looks fine in the total.
+- One viral article hiding a fall in money pages.
+- A fall in average position caused by ranking for more searches.
+- Leads that rose because a form was counted twice.
+- A month with one weekend more.
+- A competitor's name inside "non brand".
+- Old promises. Read last month's next steps before writing.
+
+## Output
+Save as `seo/report-<client>-<period>.md`. The text is short bullets. The numbers are tables.
+1. Summary.
+2. KPI table. Metric, this period, last period, change, year on year.
+3. Rises and falls by topic group, each with cause and certainty.
+4. Results of earlier work.
+5. Work done, as context, in a few lines.
+6. Three to five priorities.
+7. Decisions needed from the client.
+8. Notes. Exact dates, sources, definitions, attribution model, events, what was not available.
+
+Use a line chart for a trend and bars for groups. One message in each chart title. No pie of twelve slices, no gauge, no two axes.
+
+## Done means
+- The first sentence is about the goal metric.
+- Each number has a source and a window, and was read back against that source.
+- Every group that moved more than about 20 percent has a cause or a date for one.
+- Brand and non brand are apart.
+- Falls are in the summary.
+- Every next step has an owner and a date.
+- A person read it before it left.
 
 ## Rules that matter
-- Impressions up with clicks flat or down is common now that AI answers close more searches. Say it before the client notices it, and point to visibility and lead quality.
-- Rankings are a leading signal, not the win. If clicks and conversions are flat, say so.
-- Take brand traffic out of non brand claims. Brand growth is not SEO work you can claim.
-- Own the setbacks. What happened, why, what we are doing.
+- Rankings are an early sign, not the win.
 - Cut metrics nobody can act on.
-- State the exact date range, the attribution model and the lookback window.
-
-## Output format
-1. Summary in three to five sentences. Main goal change, why, what is next.
-2. KPI table. Metric, this period, last period, change, year on year where seasonal.
-3. Wins and drops by topic group, each with its cause.
-4. Work done, as context.
-5. Three to five priorities for next period, each tied to the data shown.
-6. Notes. Date range, sources, definitions, events.
+- Own the setbacks. What happened, why, what we are doing.
+- Keep the same order each month, so readers find things.
 
 ## Example
 The first page of a monthly report for a solar installer. Illustrative data.
@@ -68,3 +187,24 @@ Summary. Organic quote requests rose from 96 to 118, up 23 percent, and this is 
 | Tax credit | 60 | -420 | The 2025 URL was replaced with no redirect. Fixed on the 19th, recovering |
 
 Notes. 28 days ending on the last Sunday of the month against the 28 days before. Clicks from Search Console, quote requests from analytics, organic only. Brand means searches with the company name.
+
+## Illustration
+Two ways to report the same made up month for an ice cream maker. Ben & Jerry's is a name people know, so picture a brand like it. All numbers are illustrative.
+
+- **Misleading.** "Organic traffic grew 40 percent from May to June." True, and mostly the weather.
+- **Useful.** "Organic traffic grew 40 percent from May to June, as it does each year. Against last June it grew 6 percent. Recipe pages brought all of that. Shop finder visits, which is the goal, were flat."
+
+The second version is shorter on glory, and it tells the reader where to work next.
+
+## Practical notes
+- Freeze the export files with the report. Numbers in Search Console and analytics can shift slightly later.
+- Build the report around a template, and write the summary last.
+- Send the summary in the message itself. Many clients never open the file.
+- If the news is bad, call before you send.
+- Analytics modelling and consent settings change totals. Note the setting beside the number.
+
+## Hand over to
+`traffic-drop-diagnosis` for a fall with no cause. `content-refresh` with pages that slid. `seo-strategy` when three reports in a row miss the plan. `link-building` and `local-seo` for their trackers.
+
+## Limits
+Say which sources were missing, which causes are only likely, and which definitions changed.
