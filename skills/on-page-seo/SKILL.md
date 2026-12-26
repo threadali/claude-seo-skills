@@ -2,7 +2,7 @@
 name: on-page-seo
 description: Optimise one live page for the search it should win, with a change sheet for the title tag, meta description, H1, URL, opening answer, headings, missing subtopics, images, internal links and schema, each change backed by what the top ranking pages do. Use when asked for on-page SEO, an on-page audit or checklist, to optimise a page or blog post for a keyword, why a page does not rank or is stuck on page two, to write or fix title tags and meta descriptions, to compare a page with competitors, or for a content gap analysis of a single URL.
 metadata:
-  version: 1.0.0
+  version: 2.0.0
 ---
 
 # On-page SEO
@@ -11,47 +11,162 @@ Take one published page and one search, find why the page loses to the ones abov
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
-## Before you start (restate in four lines)
-1. The page URL and the main search it should win. With no search given, propose one from the page and its Search Console queries and mark it "suggested, not confirmed".
-2. What the page is for (sale, lead, sign up, answer).
-3. Data you have. Search Console queries for the page, the rendered HTML, or only the visible text.
-4. Whether another page on the same site targets the same search. If one does, stop and settle that first with `keyword-research`.
+## Ground rules
+- **One page, one main search.** If the page tries to win two different intents, split it or pick one.
+- **Suggest, never publish.** Every change is a row the person says yes or no to.
+- **Never change a URL that ranks** without a redirect, a strong reason and a clear yes.
+- **Never remove** a section that earns clicks or links before checking which queries it holds.
+- **Never invent** results, prices, reviews or expertise to fill a gap. A gap the business cannot fill honestly stays open and is listed.
+- **Never copy** a rival's headings or wording. Learn what they cover, then write it your way.
+- **Never promise a ranking.** Say what each change makes possible and how to measure it.
+
+## Where the facts come from
+The live page for what is there. Search Console for which searches it already meets. The live results for what wins. The owner for what is true. If the page and the owner disagree on a price or a promise, that goes to the top of the sheet as a question.
+
+## Start with the case
+| Case | Sign | Main work |
+|---|---|---|
+| Never ranked | No impressions for the main search | Index check, page type, then coverage |
+| Page two | Position about 11 to 20 | Missing subtopics, links in |
+| Bottom of page one | Position about 4 to 10 | Title, opening, one better section, links in |
+| Top three, few clicks | Good position, low click rate | Title and description, or a feature above you |
+| Was better | Fell over months | Go to `content-refresh` |
+| Wrong page ranks | Another of your URLs shows | Settle the clash first with `keyword-research` |
+| Product or category page | Shop results | Buyer facts first, see `ecommerce-seo` |
+| Service page in one town | Map results on top | Add `local-seo` |
+
+## Questions worth asking
+1. Which search should this page win? Default. Propose one from its queries and mark it "suggested, not confirmed".
+2. What should the reader do here? Default. The main button on the page.
+3. Which facts may I state (price, time, area, guarantee)? Default. Only what the page already says.
+
+## Data and what it adds
+| Source | What it adds | If missing, write |
+|---|---|---|
+| Search Console, this page, 3 months | Queries it meets, position, click rate | skipped: no access, main search is a proposal |
+| Rendered HTML of this page | Every element as bots see it | skipped: visible text only |
+| Live results, read or pasted | Page type, features, rivals | skipped: results not read, confidence low |
+| Backlinks to the URL | How much is not about content | skipped |
 
 ## The method
-1. **Check the page can rank at all.** It returns 200, is indexable, has a self canonical and is in the sitemap. If any of these fail, that is the first change and the rest waits. Details live in `technical-seo`.
-2. **Read the results for the search.** Note the page type that ranks (guide, category, product, tool, comparison, video) and the format (list, steps, table). A page of the wrong type will not be fixed by better copy. Say so and recommend the right type.
-3. **Read three to five ranking pages in full.** Never invent results. If you cannot reach them, ask the person to paste them and lower the confidence of the sheet.
-4. **Build the gap table.** One row per subtopic, question or fact. Mark each as covered by us, covered by most of them, or covered by nobody. Rows most of them cover and we do not are the must add list. Rows nobody covers that the business can prove are the reason to prefer this page.
-5. **Go through the page elements** in the order below and write the current value, the proposed value and the reason.
-6. **Order the changes.** Blockers first, then intent and page type, then the must add list, then title and opening, then links and images.
 
-## Page elements
+### Step 1. Check the page can rank at all
+It returns 200, is indexable, names itself as canonical, is in the sitemap, and at least two related pages link to it. If any of these fail, that is the first change and the rest waits. Details live in `technical-seo`.
+
+### Step 2. Read its own searches
+Export the queries for this URL. Sort them into four groups.
+- **Main search and its variants.** Is the page's position rising or falling?
+- **Positions 4 to 20 for other questions.** Strengthen the section that answers each one.
+- **Impressions for something the page never answers.** Add a section if the reader is the same, else note a new page.
+- **Wrong intent.** Ignore.
+
+### Step 3. Read the results
+Note the page types in the top ten, the format of the top three, and every feature above the first plain result (ads, answer box, AI summary, map, shopping, video, questions).
+
+| You find | Then |
+|---|---|
+| Seven or more of the ten are a type you do not have | Say the page is the wrong type. Better copy will not fix it. Recommend the right one |
+| Results split between two types | Keep yours if it is one of them |
+| Features push results below the first screen | Aim for the feature, or accept fewer clicks and say so |
+| All ten are household names | Look for a narrower search the page can win first |
+
+### Step 4. Read three to five ranking pages in full
+Pick pages of your type and size, not only the giants. For each note the promise in the title, what the first screen gives, its sections, its proof, its date, and the one thing it does best. If you cannot reach them, ask the person to paste them and lower the confidence of the sheet.
+
+### Step 5. Build the gap table
+One row per subtopic, question or fact.
+
+| Row is covered by | Name it | Action |
+|---|---|---|
+| Most of them, not by us | Must add | Add, in our own words with our own proof |
+| Most of them and us, theirs is better | Improve | Say what makes theirs better, then fix that |
+| Us only, and useful | Keep | Move it higher |
+| Nobody, and we can prove it | Ours only | The reason to prefer this page |
+| One of them | Optional | Add only if this reader needs it |
+| Us only, and off the subject | Cut | Move it to its own page or remove it |
+
+If you have saved copies of the pages, the script finds words most rivals use and yours never does. Each is a pointer to a subject, not a word to insert.
+
+```
+python scripts/page_elements.py page.html --query "main search" --compare rival1.html rival2.html
+```
+
+### Step 6. Go through the page elements
+Check each one, then write the current value, the proposed value and the reason. The full tests, with faults and formulas for titles and openings, are in `references/elements.md`.
+
 | Element | What good looks like |
 |---|---|
-| Title tag | 50 to 60 characters, the main search near the front, one clear promise the page keeps, no repeat of another title on the site |
-| Meta description | About 150 characters, says what the reader gets, ends with a reason to click. Search engines may rewrite it |
-| URL | Short, lower case, hyphens, the topic in words. Never change a URL that already ranks without a redirect and a strong reason |
-| H1 | One per page, says the same thing as the title in the reader's words |
+| Title tag | Ideally 50 to 60 characters, the main search near the front, one promise the page keeps, unlike any other title on the site |
+| Meta description | Ideally about 150 characters, says what the reader gets, ends with a reason to click. Search engines may rewrite it |
+| URL | Short, lower case, hyphens, the subject in words |
+| H1 | One, says the same thing as the title in the reader's words |
 | Opening | A direct answer of 40 to 60 words inside the first 150 words |
-| Headings | Each one says what its section answers, in a logical order, with no skipped levels |
-| Body | Covers the must add rows, gives numbers and names instead of vague words, shows a date and a named author |
-| Images | Each adds information, has a descriptive file name and alt text, is sized and compressed, and is not the only place key text lives |
-| Internal links | Links in from related pages with a descriptive anchor, and links out to the parent and the next step |
-| Schema | The type that matches the page, matching the visible text. See `schema-markup` |
+| Headings | Each says what its section answers, in a logical order, no skipped levels |
+| Body | Covers the must add rows, numbers and names instead of vague words, a date and a named author |
+| Images | Each adds information, with a clear file name and alt text. No key text locked inside |
+| Links in | From related pages, descriptive anchor, in the body |
+| Links out | To the parent and the next step, near the section that raises it |
+| Structured data | The type that matches the page and the visible text. See `schema-markup` |
+| Next step | One main action, visible without hunting |
+
+### Step 7. Score the page against this search
+| Part | Points | Full | Half | None |
+|---|---|---|---|---|
+| Intent and page type | 25 | Same type and format as the winners | Right type, wrong format | Wrong type |
+| Answer | 15 | Direct, first screen | Present, further down | Missing |
+| Coverage | 20 | All must add rows | One or two missing | Most missing |
+| Something of its own | 15 | Proven and prominent | Present, buried | None |
+| Title and description | 10 | Specific, right search | Search present, dull | Search absent |
+| Structure and headings | 5 | Reads as an outline | Some vague | Styling only |
+| Links in | 10 | Several related pages with clear anchors | One or two | Menu only, or none |
+
+80 and over, the page itself is not the main problem, so look at links and brand. 55 to 79, the changes here should help. Under 55, or 0 on intent, rebuild rather than tweak. The pass line is 80.
+
+### Step 8. Order the changes
+Blockers, then intent and page type, then the must add list, then title and opening, then links in, then images and data. Give each an effort. Minutes, hours or days. When several changes are small, make them on one day and note the date, so there is one before and one after.
+
+## Places a quick pass misses
+- The title shown in results, which may not be the one you wrote. If it differs, find out why before rewriting.
+- Text inside tabs and accordions, and text that only appears on desktop.
+- A second H1 in a logo, banner or pop-up.
+- A date in the URL or title that has passed.
+- Old facts in the meta description, alt text or structured data.
+- Internal links that use the main search as anchor and point to another page.
+- The comments, related posts and boilerplate that make up most of the page's text.
+- The page seen on a phone, where the answer may start three screens down.
+
+## Output
+Save as `seo/onpage-<slug>-<date>.md`. The verdict and notes are short bullets. The change sheet and the gap table are tables.
+1. Verdict in three sentences. Can the page rank, is it the right type, what is the biggest gap. Then the score.
+2. Questions for the owner.
+3. Change sheet.
+
+| # | Element | Current | Proposed | Reason | Priority | Effort |
+|---|---|---|---|---|---|---|
+
+4. Gap table. Subtopic, us, ranking pages, action.
+5. Text ready to paste for the title, description, H1 and opening. For a title offer two or three choices and say which you would pick.
+6. What to measure.
+7. Not checked, then limits.
+
+## The sheet is done when
+- The main search is confirmed or marked as a proposal.
+- Every reason points to a ranking page, a query or a fault on the page, never to "best practice".
+- Each proposed line is written out in full and its length counted.
+- Every must add row has an action and a source for its facts.
+- Nothing proposed is untrue or unproven.
+- Links in are named, with the page and the sentence.
+- The before numbers are written down with their dates.
+
+After the changes go live, load the page, check that each row is really there in the rendered page, and ask for a recrawl. Compare position, clicks and click rate for the main search, 28 days before against 28 days starting a week after the change.
 
 ## Rules that matter
-- One page, one main search. If the page tries to win two different intents, split it or pick one.
-- Use Search Console before guessing. Queries where the page sits at positions 4 to 20 show what to strengthen. Queries the page does not answer show what to add.
-- Do not stuff the keyword. Use the main search in the title, H1, opening and one heading, then write normally with the words readers use.
-- Never copy a competitor's headings or wording. Learn what they cover, then write it your way.
+- Use the main search in the title, H1, opening and one heading. After that, write normally with the words readers use.
 - Word count is not a target. Add what is missing and cut what does not serve the search.
-- Never promise a ranking. Say what each change makes possible and how to measure it.
+- A page that is already first for its search is not a place to experiment.
 
-## Output format
-1. Verdict in three sentences. Can the page rank, is it the right type, and the biggest gap.
-2. The change sheet. Element, current, proposed, reason, priority.
-3. The gap table against the ranking pages.
-4. What to measure. Position, clicks and click through rate for the main search, 28 days before against 28 days starting a week after the change.
+## Script
+`scripts/page_elements.py` needs Python 3 and nothing else. It lists the title, description, H1, opening, outline, links, images and structured data types of a saved page, says which search words each lacks, and compares it with saved rivals. Try it on the files in `examples/`.
 
 ## Example
 The page `/solar-batteries/` and the search "solar battery cost". Search Console shows position 14.5 and 7,300 impressions in 28 days. Illustrative data.
@@ -78,8 +193,18 @@ Verdict. The page can rank (200, indexable, self canonical). It is the right typ
 
 Measure position, clicks and click rate for "solar battery cost", 28 days before against 28 days starting a week after the change.
 
-## Related skills
-`content-refresh` (which pages to fix first), `content-qa` (grade a draft before publishing), `internal-linking`, `schema-markup`, `image-seo`, `eeat-audit`.
+## Illustration
+Two pages on Wikipedia and Allrecipes show why page type comes first. For a search such as "history of pizza" people want an article, and an encyclopaedia page fits. For "pizza dough recipe" they want ingredients, steps and times, so a recipe page fits and the best essay on dough would not. If your page is an essay and the results are recipes, the first row of the sheet is "wrong type", and no title change comes before it. Check live results before saying this about a real page.
+
+## Practical notes
+- Google may show a title other than yours, often built from the H1 or from anchors. Making the title and H1 agree is the usual cure.
+- Descriptions are rewritten often, so spend your time on titles first.
+- A low click rate on a search for another company's name is normal. Leave it out of the sums.
+- Changing the title, body and URL on one day makes it impossible to learn which one mattered. Never include the URL.
+- An FAQ block no longer earns a rich result for most sites. Keep it only if it answers real questions.
+
+## Hand over to
+`content-brief` when the page needs a rebuild (give it the gap table). `seo-article-writing` for new sections. `content-qa` before the new text goes live. `internal-linking` with the links in list. `schema-markup`, `image-seo` and `eeat-audit` for those rows. `content-refresh` to choose which page comes next.
 
 ## Limits
 Say whether you read the rendered HTML or only the visible text, whether the results were live or pasted, and whether Search Console data was available.
