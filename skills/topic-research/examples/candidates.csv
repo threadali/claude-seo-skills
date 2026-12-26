@@ -1,0 +1,7 @@
+title,main_topic,topic_share,age_hours,sources,points,comments,competitor,views,usual_views,usual_items
+Why a large CDN outage took down sites that had a backup,uptime monitoring,0.8,12,3,40,20,,,,
+How one team cut false alerts by half,alerting,0.6,72,1,,,yes,12000,3700,8
+Why does my uptime check pass while users see errors,synthetic monitoring,0.75,120,1,24,9,,,,
+Monitoring tips,uptime monitoring,0.7,48,1,,,yes,900,1000,6
+Scheduled maintenance window tonight,uptime monitoring,0.6,3,1,,,,,,
+Best wool for a first scarf,,0,20,1,80,30,,,,
