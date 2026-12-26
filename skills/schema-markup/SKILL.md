@@ -115,12 +115,13 @@ Check the matching report in Search Console after one, two and four weeks. Valid
 | Situation | Do |
 |---|---|
 | Markup says something false | Fix or remove today |
-| Block does not parse | Fix today. The whole block is ignored |
+| Block does not parse | Fix today. Google cannot tell what the block is, and lists it as unparsable in Search Console |
 | Required property missing | Fix in the template |
 | Recommended property missing and the fact exists | Add |
 | Recommended property missing and no such fact | Leave the warning |
 | Type with no rich result, entity worth naming | Add if cheap. It helps understanding |
 | Nothing on the page fits a type | Breadcrumbs and the sitewide entities are enough |
+| The owner hopes markup lifts rankings | Say no. Google promises eligibility for a feature, not a higher place |
 
 ## Judgement calls
 | Situation | Do this |
@@ -135,12 +136,12 @@ Check the matching report in Search Console after one, two and four weeks. Valid
 | Markup can only be added by a tag manager | Accept it for breadcrumbs and Organization. For price and stock ask for the template |
 
 ## Rich results that changed
-Rules move, and older guides still promise results that may be gone. Until Google's search documentation shows otherwise on the day you check, promise nothing for these.
-- **FAQ.** Do not expect a rich result for an ordinary site. Keep `FAQPage` only when the questions are visible and useful.
-- **HowTo.** Treat it as retired. Do not add it for a rich result.
-- **Sitelinks search box.** Treat it as retired. No need to rush to remove old markup.
-- **Rarer types.** If an old guide promises one, confirm it still exists.
-- **Reviews of your own business** on your own site. Do not mark them up in the hope of stars.
+Rules move, and older guides still promise results that are gone. This list was checked against Google's documentation log on 26 December 2026. Look again before you promise anything.
+- **FAQ.** Gone for every site. Google stopped showing it on 7 May 2026 and removed the documentation. Keep `FAQPage` only when the questions are visible and you want the meaning in the data. It earns no rich result.
+- **HowTo.** Gone since 2023, on desktop and mobile.
+- **Sitelinks search box.** Gone since late 2024. No need to rush to remove old markup.
+- **Course info, estimated salary, learning video, special announcement, vehicle listing and practice problem.** No longer shown. Dataset markup is read by Dataset Search only.
+- **Reviews of your own business** on your own site. A page that uses `LocalBusiness` or another `Organization` type for a business that controls those reviews gets no stars. A review widget from another platform counts the same.
 
 ## Score the markup
 | Part | Points | Full marks |
@@ -188,8 +189,9 @@ Do it in the template and test three pages of it, one of them an odd case such a
 
 ## Rules that matter
 - Ratings must attach to a product, recipe, event, course or similar, stay inside their scale, and have a count above zero.
-- Product needs a name and one of review, aggregateRating or offers. For shopping listings add image, price, currency, availability, shipping and return policy.
-- Article should carry headline, image, dates and an author with a name and URL. Keep the headline short enough to show in full.
+- Product needs a name and one of review, aggregateRating or offers. A shopping listing needs name, image, and an offer with price and currency. Add availability, shipping and return policy when true.
+- Article has no required properties at Google. As a rule of this skill it still carries headline, image, dates and an author with a name and URL. Keep the headline short enough to show in full.
+- SoftwareApplication needs a name, a price in the offer (0 for a free app) and a true rating or review before a rich result is possible.
 - Escape quotes, and allow no comma after the last item.
 
 ## Script
@@ -241,8 +243,8 @@ The usual mistake is to put the maker's logo and profiles in the shop's Organiza
 ## Practical notes
 - Rich results can take weeks and may show for some searches only. A valid report with no stars is not an error.
 - The Rich Results Test only reports types that have a feature. Service and Organization details may show nothing there and still be fine.
-- Product data added late by scripts can be missed by shopping crawlers. Print it on the server.
-- Shipping and return details can be set once for the whole business in Merchant Center or on the Organization, which saves repeating them.
+- Google says product markup added by scripts makes shopping crawls less frequent and less reliable. Print it on the server.
+- Google recommends setting shipping and return details once for the whole business on the Organization, or in Merchant Center. Put them on an offer only when that product differs.
 - The `.html` you save must be the loaded page (save from the browser's element view), or data added by scripts is missing.
 
 ## Hand over to

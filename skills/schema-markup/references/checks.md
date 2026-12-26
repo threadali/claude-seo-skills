@@ -13,6 +13,7 @@ Have two things open side by side, the page as a visitor sees it and the markup 
 - How to fix by kind of fault
 - How to compare 20 pages quickly
 - Reading the reports
+- Where the rules come from
 
 ## Which groups to run
 | Site | Always | Then |
@@ -107,7 +108,7 @@ Have two things open side by side, the page as a visitor sees it and the markup 
 - [ ] **J1 One block per real place, on that place's page.** Fault. All branches on every page. Fix. Each on its own.
 - [ ] **J2 Closest type.** Fault. LocalBusiness for a dentist. Fix. Dentist.
 - [ ] **J3 Same details as the map profile.** Fault. "Street" and "St", a tracking number. Fix. Copy the agreed string from `local-seo`.
-- [ ] **J4 Hours as sets of days.** Fault. One text line, or closed days shown as 00:00. Fix. One entry per set, closed days left out.
+- [ ] **J4 Hours as sets of days.** Fault. One text line, or 00:00 to 23:59 on a day the place is closed. Fix. One entry per set. Closed days are left out, or have both `opens` and `closes` at 00:00.
 - [ ] **J5 No false address.** Fault. A home or a mailbox shown as a shop. Fix. Leave out the street, state the area served.
 - [ ] **J6 Pin.** Open the coordinates on a map. Fault. The wrong building, or latitude and longitude swapped. Fix. Copy again from the entrance.
 - [ ] **J7 Service names a provider.** Fault. A service with no link to the business. Fix. `provider` by id.
@@ -121,15 +122,15 @@ Have two things open side by side, the page as a visitor sees it and the markup 
 
 ## L. Events, jobs, video, questions, software
 - [ ] **L1 Event is over.** Fault. Last year's date with "scheduled". Fix. Keep the page as a record or retire it, and never move the date to keep the page alive.
-- [ ] **L2 Event moved or cancelled.** Fault. The page says so, the markup does not. Fix. `eventStatus`, and the old date in `previousStartDate`.
-- [ ] **L3 Event place.** Fault. A town with no venue. Fix. Name and full address, or the online address.
-- [ ] **L4 Job is open.** Fault. A filled job still marked up. Fix. Remove on the day, by rule and not by memory.
+- [ ] **L2 Event moved or cancelled.** Fault. The page says so, the markup does not. Fix. `EventCancelled` with the original date kept, or `EventRescheduled` with the new date and the old one in `previousStartDate`.
+- [ ] **L3 Event place.** Fault. A town with no venue. Fix. Name and full address. An event that is only online gets no event result at Google.
+- [ ] **L4 Job is open.** Fault. A filled job still marked up. Fix. An end date in `validThrough`, or removal on the day, by rule and not by memory. Expired jobs left open can bring a manual action.
 - [ ] **L5 Job pay.** Fault. A figure in the markup that the advert hides. Fix. Show it, or leave it out.
 - [ ] **L6 Video opens.** Play it logged out. Fault. Private, removed, or behind a form. Fix. Remove the markup.
 - [ ] **L7 Video picture and date.** Fault. The thumbnail is gone, or the date is the page's. Fix. The video's own.
 - [ ] **L8 Questions are on the page word for word.** Fault. Extra questions in the markup. Fix. Build from the visible block.
 - [ ] **L9 One question block per page.** Fault. Two plugins, two blocks. Fix. Merge.
-- [ ] **L10 Software price.** Fault. 0 for a product with only a free trial. Fix. The real lowest plan, or no offer.
+- [ ] **L10 Software price.** Fault. 0 for a product with only a free trial. Fix. The real lowest plan. Keep 0 for software that is truly free.
 - [ ] **L11 Software rating.** Fault. Taken from a review site and not shown or credited. Fix. Remove.
 
 ## M. Release and upkeep
@@ -170,3 +171,20 @@ Save the pages, run the script on each, and make one table with a row per page a
 | Valid items fall | Pages left the index, or the block broke | Compare with the indexing report for the same template |
 | Valid, no rich result | Not chosen, or a type with no feature | Check the feature still exists. Then wait |
 | Types nobody added | An app or plugin update | Find the printer |
+
+## Where the rules come from
+Read on 26 December 2026. All pages are in [Google's structured data gallery](https://developers.google.com/search/docs/appearance/structured-data/search-gallery) unless named.
+
+| Rule | Source |
+|---|---|
+| Visible content only, no guarantee of a rich result, manual actions | [General guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies) |
+| Retired features and their dates | [Documentation updates log](https://developers.google.com/search/updates) |
+| Name plus review, rating or offer | [Product snippet](https://developers.google.com/search/docs/appearance/structured-data/product-snippet) |
+| Image, price, currency, past `priceValidUntil`, shipping and returns | [Merchant listing](https://developers.google.com/search/docs/appearance/structured-data/merchant-listing) |
+| No required properties | [Article](https://developers.google.com/search/docs/appearance/structured-data/article) and [Organization](https://developers.google.com/search/docs/appearance/structured-data/organization) |
+| Hours, five decimals, price range | [Local business](https://developers.google.com/search/docs/appearance/structured-data/local-business) |
+| Own reviews, `bestRating` when the scale is not five | [Review snippet](https://developers.google.com/search/docs/appearance/structured-data/review-snippet) |
+| Dates, status, place | [Event](https://developers.google.com/search/docs/appearance/structured-data/event) |
+| Closing a job | [Job posting](https://developers.google.com/search/docs/appearance/structured-data/job-posting) |
+| Needed properties | [Video](https://developers.google.com/search/docs/appearance/structured-data/video), [Breadcrumb](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb), [Software app](https://developers.google.com/search/docs/appearance/structured-data/software-app) |
+| Unparsable blocks | [Search Console Help](https://support.google.com/webmasters/answer/9166415) |
