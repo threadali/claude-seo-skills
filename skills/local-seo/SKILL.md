@@ -13,7 +13,7 @@ Three things decide the map pack. Relevance (the profile and site match the sear
 
 ## Ground rules
 - **The real name only.** No services or towns added to the business name. It breaks the profile guidelines and risks suspension.
-- **Never** buy reviews, write them, offer a reward for them, or ask only happy customers. The last one is called gating and is against the rules too.
+- **Never** buy reviews, write them, offer a reward for them, or ask only happy customers. The last one is called gating and is against the rules too. So is giving staff a number of reviews to collect.
 - **Never invent** an address, a virtual office, a phone line, staff, awards or "years in business".
 - **Ask first before** changing the name, address, primary category or phone on a live profile, before merging or closing a profile, and before removing a location page. The first four can trigger a new verification.
 - **Drafts only.** Posts, replies and listings go to the owner to approve. The owner signs in. Never handle passwords.
@@ -26,10 +26,10 @@ The owner and official papers for name, address, phone and hours. The live profi
 | Case | What changes |
 |---|---|
 | Shop, clinic, restaurant (customers visit) | Address shown. Photos, hours and directions carry weight |
-| Service area business (goes to customers) | Hide the address, list only areas truly served, twenty at most. No location pages for places with no staff |
+| Service area business (goes to customers) | Hide the address, list only areas truly served, twenty at most and normally within about two hours' drive. No location pages for places with no staff |
 | Both | Show the address and set the service area |
 | Several branches | One profile, one page and its own reviews for each |
-| Practitioners in one office (dentists, lawyers) | The practice has a profile. A public facing practitioner may have their own. Avoid many people with the same category |
+| Practitioners in one office (dentists, lawyers) | The practice has a profile. A public facing practitioner who can be reached there may have their own, under their own name only. Support staff may not |
 | Online only | Not eligible for a profile. Use the other skills |
 | New business | Verification and first reviews before anything else |
 | Suspended profile | Stop. Fix what breaks the rules, gather papers, then appeal once |
@@ -78,7 +78,7 @@ python scripts/check_nap.py listings.csv --name "Example Dental Care" --address 
 | Only the format differs | Leave unless you are editing anyway |
 | Two listings on one site | Ask to merge or remove the weaker one |
 
-A tracking number can be the main number on the profile if the real one is kept as an additional number.
+Google asks for a number that connects to this location, local where possible, and lets you add more numbers. If you use a tracking number, keep the real one on the profile as well, and make sure the business owns both.
 
 ### Step 3. Complete the profile
 Work through every field in `references/profile.md`. The ones that matter most, in order.
@@ -97,7 +97,7 @@ For the main search open the top three profiles and compare.
 |---|---|
 | Category | Copy only if it is true for you |
 | Name with keywords | Report through "suggest an edit" if false. Do not copy it |
-| Reviews, count and dates | Set a weekly target for asks |
+| Reviews, count and dates | Ask every customer from now on. Count your asks, never set staff a number of reviews |
 | Words in reviews | Note the services and places customers mention |
 | Photos | Replace stock pictures |
 | Page the profile links to | Improve yours |
@@ -119,9 +119,9 @@ Order. The map services people use (Google, Apple, Bing), the big general direct
 
 ### Step 7. Set up reviews that keep coming
 1. Pick the moment. The job is done and the customer is pleased with it.
-2. One person asks everyone, in person, then sends the direct review link the same day.
+2. One person mentions it to everyone, without pressure, then sends the direct review link the same day.
 3. One reminder after about three days. Then stop.
-4. Never say what to write or how many stars. "Mention what we did for you" is fine.
+4. Never say what to write or how many stars. Google also bars asking for specific content, a staff member's name included, and pressing people to review while they are on the premises.
 5. Reply to every review, ideally within two days, in the owner's voice.
 
 | Review | Reply |
@@ -230,14 +230,14 @@ Example Dental Care
 Track monthly. Calls and direction requests from the profile, review count and average, position in the map results for five searches checked from the town centre.
 
 ## Illustration
-Look up Starbucks on the map in any large city for two ideas that a small chain can use. Every branch is a place of its own on the map, with its own hours, photos and reviews, because someone searching for coffee wants the one nearby. And the name on the map is simply Starbucks, not "Starbucks Best Coffee Latte Open Late". If one of the best known names in the trade does not need extra words, neither does a corner café. The café's advantage is what a chain cannot say, such as who bakes, where the beans come from and which school fair it supports.
+A made up chain, Copper Kettle Coffee, has six branches in one city. Every branch is a place of its own on the map, with its own hours, photos and reviews, because someone searching for coffee wants the one nearby. And the name on the map is simply Copper Kettle Coffee in all six, not "Copper Kettle Best Latte Open Late". A corner café beside it needs no extra words either. Its advantage is what a chain cannot say, such as who bakes, where the beans come from and which school fair it supports.
 
 ## Practical notes
 - Rankings can change from street to street. A single check from your own desk proves nothing.
 - Be ready to verify by video. Have the sign, the inside, the tools or van and a paper with the address ready to film in one go.
 - Space out important edits. Several in one day may bring a review of the profile.
-- Older guides name profile features that may be gone, such as chat or a free website. Look in the live profile before you plan around one.
-- A new review may take days to show, and some may never appear. Do not ask the customer to post it again.
+- Older guides name profile features that may be gone or limited. Chat, for one, is offered in some regions only. Look in the live profile before you plan around one.
+- Google checks reviews first, so a new one may take a few days to show, and one that breaks the rules never will. Do not ask the customer to post it again.
 - Add campaign tags to the profile's site link, or its visits are mixed with other organic traffic. Point it at a page whose canonical is clean.
 
 ## Hand over to

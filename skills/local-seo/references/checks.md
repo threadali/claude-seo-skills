@@ -14,6 +14,7 @@
 - How to ask for reviews without breaking rules
 - How to compare with the top three
 - What to say about distance
+- Where the profile rules come from
 
 ## Which groups weigh most
 | Business | First | Then |
@@ -36,7 +37,7 @@
 ## B. Profile rules
 - [ ] **B1 Nothing added to the name.** Fault. A service, a town, a slogan. Fix. The real name, after a yes.
 - [ ] **B2 The address may be shown.** Fault. A flat, a mailbox or a rented desk with no staff. Fix. Hide it and set the area.
-- [ ] **B3 One profile per place.** Search by phone, address and old names. Fault. Two. Fix. Report the double as moved or duplicate. Never close the one with the reviews.
+- [ ] **B3 One profile per place.** Search by phone, address and old names. Fault. Two. Fix. Report the double on Google Maps or ask support to merge them. Never close the one with the reviews.
 - [ ] **B4 The owner owns it.** Fault. A former agency or employee. Fix. Ask for the transfer through the platform.
 - [ ] **B5 Verified.** Fault. Not, or waiting. Fix. Get papers and sign ready, do it in one go.
 - [ ] **B6 No edits you did not make.** Compare with last month's copy. Fault. A new pin, category or link. Fix. Correct, and set a monthly check.
@@ -170,3 +171,16 @@ Fill it from the live profiles and date it. The first line often explains more t
 
 ## What to say about distance
 Use plain words early, so nobody pays for a promise. "From your door the map can show you for about this far. Beyond it, others are closer. We can still be found there by normal results, by pages about work you really did there, and by adverts." Then show the points from group D.
+
+## Where the profile rules come from
+Read on 26 December 2026. Rules change often, so open the page before you quote one.
+
+| Rule | Source |
+|---|---|
+| Name, address, phone, practitioners, virtual offices, two hours' drive | [Business Profile guidelines](https://support.google.com/business/answer/3038177) |
+| Twenty service areas, when to hide the address | [Service areas](https://support.google.com/business/answer/9157481) |
+| 750 characters, no links, chat in some regions | [Edit your profile](https://support.google.com/business/answer/3039617) |
+| Rewards, gating, staff reviews, asking for certain words | [Review policy](https://support.google.com/contributionpolicy/answer/7400114) |
+| Late or missing reviews | [Missing reviews](https://support.google.com/business/answer/10313341) |
+| Relevance, distance and prominence | [Local ranking](https://support.google.com/business/answer/7091) |
+| Appeals | [Suspended profiles](https://support.google.com/business/answer/4569145) |
