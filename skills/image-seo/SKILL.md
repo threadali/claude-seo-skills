@@ -28,7 +28,7 @@ The image itself, opened large. Then the page text around it, the product data, 
 | Shop | Found by eye, correct product, fast lists | Template for product and gallery images |
 | Recipes, travel, design, property | Image search traffic | Original photos, large preview, stable URLs |
 | Local trade | Proof of work | Own job photos with place and task in the text |
-| Publisher | Large image in results and Discover | Wide main image, right metadata |
+| Publisher | Large image in results and Discover | Main image at least 1,200 pixels wide, right metadata |
 | Software or B2B | Clarity and speed | Readable screenshots, diagrams with text beside them |
 | One page | That page | Steps 1 to 6 |
 
@@ -102,7 +102,7 @@ For thousands of products build a pattern from data. Name, colour, view, such as
 | Largest first screen image | Not lazy loaded. Add `fetchpriority="high"` |
 | Images below the first screen | `loading="lazy"` |
 | Width and height | Always set, on every image |
-| Stability | One URL per image for good. Image search drops images whose URLs keep changing |
+| Stability | One URL per image for good. Google asks for the same address wherever an image is used, so it can reuse its copy |
 
 A simple responsive pattern, with sizes to adapt.
 
@@ -125,7 +125,7 @@ A simple responsive pattern, with sizes to adapt.
 |---|---|---|
 | `<img>` element with a `src` | CSS background, or address only in `data-src` | Use a real `src` |
 | robots.txt on the image host | Blocks the folder or CDN | Allow image crawlers |
-| Page indexable | noindex page | Image will not be found through it |
+| Page indexable | noindex page | Open the page, or show the image on one that is open |
 | Stable address | New hash at every release | Keep old addresses alive |
 | Preview size | No `max-image-preview:large` | Add it to the robots meta tag |
 | Main image named | Missing in structured data and `og:image` | Add the same image to both |

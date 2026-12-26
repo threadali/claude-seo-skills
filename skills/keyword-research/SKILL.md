@@ -257,20 +257,20 @@ Eight solar keywords with their top five results, in `examples/serps.csv`. The d
 How to read it. Cost, price and "how much" are one page. Installation cost looks like the same subject but shares only two results with cost, so it gets its own page. "How many panels do I need" and "solar calculator" share the top result but only two of five, so they stay apart until the intent check says otherwise. Eight keywords became five pages.
 
 ## Illustration
-Nike shows why wording does not decide the page. Four searches a sports shop would meet, with the page type a searcher plainly wants.
+A made up shoe brand, Stridewell, shows why wording does not decide the page. Four searches a sports shop would meet, with the page type a searcher plainly wants.
 
 | Search | What the person wants | Page |
 |---|---|---|
-| nike | The brand itself | Navigational. Not a target for another shop |
-| nike running shoes | To browse and buy | Brand and category page |
-| nike pegasus vs vomero | Help choosing between two models | Comparison |
+| stridewell | The brand itself | Navigational. Not a target for another shop |
+| stridewell running shoes | To browse and buy | Brand and category page |
+| stridewell comet vs stridewell drift | Help choosing between two models | Comparison |
 | how to clean white trainers | A method | Guide, with a link to care products |
 
-All four could sit under "Nike" in a tool export. They are four intents and at most three pages. Confirm on live results before building.
+All four could sit in one tool export for the brand. They are four intents and at most three pages. Confirm on live results before building.
 
 ## Practical notes
 - Search Console hides rare queries, and its screen exports 1,000 rows. Filter by folder or by a word to see more.
-- The Ads planner may group close variants, so singular and plural can show the same number. That is one number, not two.
+- Google's Keyword Planner counts a keyword together with its close variants, so singular and plural can show the same number. That is one number, not two.
 - Planner numbers may come as wide ranges, most of all without ad spend. Use them to rank ideas, not to forecast.
 - Autocomplete changes with place and past searches. Use a private window and set the country.
 - Position in Search Console is an average over places and devices. Position 8 may be 3 on mobile and 13 on desktop.

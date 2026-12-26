@@ -13,6 +13,7 @@
 - How to answer a journalist's request
 - How to clean up bought links
 - How to judge a campaign
+- Where the policy facts come from
 
 ## Which groups to run
 | Job | Groups |
@@ -165,3 +166,12 @@ Answer within the hour if you can. Say in the first line who speaks and why they
 | Side effects | Mentions, invitations, new contacts | Spam in the inbox |
 
 Judge after a quarter, and compare with pages that got no links.
+
+## Where the policy facts come from
+Read on 26 December 2026. This is not legal advice.
+
+| Fact | Source |
+|---|---|
+| Money, goods, free products, bulk swaps and partner pages as link spam | [Google, spam policies](https://developers.google.com/search/docs/essentials/spam-policies) |
+| `sponsored`, `nofollow` and `ugc` | [Google, qualify outbound links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) |
+| When to disavow. Most sites never need to | [Search Console Help, disavow links](https://support.google.com/webmasters/answer/2648487) |

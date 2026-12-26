@@ -14,7 +14,7 @@ Earn links, do not rent them. One link from a real, read, on topic site beats ma
 ## Ground rules
 - **Drafts only.** The person sends every message, from their own name and address. No fake personas, no fake "I was reading your blog".
 - **Never invent** data, quotes, clients, awards or a personal story to win a link.
-- **Paid means marked.** A link paid for with money, goods or favours carries `rel="sponsored"` or `nofollow`. A paid followed link breaks search engine policy for both sites. Say it once, plainly, and let the client decide.
+- **Paid means marked.** A link paid for with money, goods or favours carries `rel="sponsored"` (the one Google prefers) or `nofollow`. A paid followed link breaks search engine policy for both sites. Say it once, plainly, and let the client decide.
 - **Automatic fails are final.** A site that fails one is out, whatever its score.
 - **Ask first before** any spend, any disavow file, any removal request sent in the client's name, and any campaign over about 50 messages.
 - **Respect a no.** One follow up, two at most, then stop. Follow the law on unsolicited email in the recipient's country.
@@ -204,7 +204,7 @@ If you ever cover filing deadlines, we keep a state by state table you are welco
 ```
 
 ## Illustration
-The Michelin Guide shows what a linkable asset can be. A tyre maker puts its name on a guide to restaurants, and people talk about the guide and not about rubber. The lesson is the match. People who drive to a good meal use tyres. A small firm can use the same test. What would our customers use every month, even if they never bought from us, that also leads towards what we sell?
+A made up tyre shop, Fellbridge Tyres, shows what a linkable asset can be. It keeps a list of mountain roads in its county, with gradient, surface and the days each was closed for snow, updated every winter. Cycling clubs, holiday lets and the local paper link to the list and not to the tyres. The lesson is the match. People who drive those roads need good tyres. Any small firm can use the same test. What would our customers use every month, even if they never bought from us, that also leads towards what we sell?
 
 ## Practical notes
 - Expect few replies, even to good pitches. Judge a campaign by links from sites you respect, not by messages sent.

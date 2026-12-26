@@ -15,6 +15,7 @@ SKILL.md holds the method, the file rules and the score. This file holds the lin
 - How to spot a made or borrowed picture
 - What to photograph next
 - An upload rule to hand over
+- Where the search facts come from
 
 ## Which groups to run
 | Job | Groups |
@@ -193,3 +194,14 @@ Give the team this, with their own names in it.
 4. No prices, dates or offers inside a picture.
 5. Only pictures we made or have a licence for. People have said yes.
 6. Look at the page on your phone before you leave it.
+
+## Where the search facts come from
+Read on 26 December 2026.
+
+| Fact | Source |
+|---|---|
+| CSS images are not indexed, sitemap entries, file names, formats including AVIF and WebP, one address per image | [Google, images](https://developers.google.com/search/docs/appearance/google-images) |
+| `max-image-preview:large` | [Google, robots meta tag](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag) |
+| Discover asks for images at least 1,200 pixels wide | [Google, Discover](https://developers.google.com/search/docs/appearance/google-discover) |
+| `fetchpriority` for the largest image | [web.dev, fetch priority](https://web.dev/articles/fetch-priority) |
+| Empty alt for decoration | [W3C, decorative images](https://www.w3.org/WAI/tutorials/images/decorative/) |

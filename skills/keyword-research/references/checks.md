@@ -11,6 +11,7 @@ Tick these as the map grows, not at the end. A fault found in the seed costs a m
 - Search Console techniques
 - Spreadsheet techniques
 - Hard grouping cases
+- Where the tool facts come from
 
 ## A. Seed and scope
 - [ ] **A1 The seed names what is sold.** Fault. It names the industry ("coffee") or the brand. Fix. Name the thing a buyer would type.
@@ -147,7 +148,7 @@ Keep the line in the notes column. It becomes the first paragraph of the brief.
 - **Trust the direction, not the decimal.** Average position moves when you gain new, low rankings. A page that starts to appear for more searches can look worse.
 
 ## Spreadsheet techniques
-In Google Sheets, with the keyword in A2.
+In Google Sheets, with the keyword in A2. In the last formula `group` and `question` stand for your own columns, such as `B:B` and `C:C`.
 
 ```
 =LOWER(TRIM(REGEXREPLACE(A2,"\s+"," ")))                       clean copy
@@ -174,3 +175,13 @@ The sorted key finds "boots walking mens" and "mens walking boots" in one step. 
 | "X" in two spellings of one language | Two pages | Country results | One, unless you run a site per country |
 
 "Usual" is where to start. The live results decide.
+
+## Where the tool facts come from
+Read on 26 December 2026.
+
+| Fact | Source |
+|---|---|
+| 1,000 rows on screen, rare queries hidden | [Search Console Help, about the data](https://support.google.com/webmasters/answer/96568) and [Google, performance data deep dive](https://developers.google.com/search/blog/2022/10/performance-data-deep-dive) |
+| Average of the topmost position | [Search Console Help, performance report](https://support.google.com/webmasters/answer/7576553) |
+| Close variants in average monthly searches | [Google Ads Help, Keyword Planner metrics](https://support.google.com/google-ads/answer/3022575) |
+| Sheets reads patterns in RE2 form | [Google Docs Editors Help, REGEXMATCH](https://support.google.com/docs/answer/3098292) |

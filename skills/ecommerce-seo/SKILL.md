@@ -32,7 +32,7 @@ The product database and the maker's documents for specifications. The live page
 | Marketplace with sellers | Many near copies of one product. One page per product with offers on it |
 | Subscriptions or made to order | Explain and compare. Price "from" must be true |
 
-Platform notes. **Shopify** repeats products under collection paths and makes tag pages. **WooCommerce** makes attribute, tag and filter archives, and thin shop pages. **Magento** can turn every layered filter into a URL. **BigCommerce** and hosted builders differ in how far templates can be changed, so check what is possible before you recommend it.
+Platform notes. On **Shopify** the same product can answer at a second address under a collection, and Shopify's own developer guide warns about it. Older themes also filter by tag. **WooCommerce** gives categories, tags and attributes their own addresses. **Magento** (Adobe Commerce) has layered navigation, so test whether each filter choice makes a URL. **BigCommerce** and hosted builders differ in how far templates can be changed. On every platform open three live examples before you write the finding.
 
 ## Before you start (restate in five lines)
 1. Store URL and platform.
@@ -205,11 +205,11 @@ The filter decision table for a shoe shop with 40 categories and five filters. I
 | Filter | Do people search for it? | Decision | URL | Reason |
 |---|---|---|---|---|
 | Gender (men, women, kids) | Yes, "mens running shoes" | Indexable, built as real subcategories | `/running-shoes/men/` | Clear demand and a stable set of products |
-| Brand | Yes, "nike running shoes" | Indexable, one page per brand within a category | `/running-shoes/nike/` | Clear demand. Own title, heading and intro |
+| Brand | Yes, "stridewell running shoes" | Indexable, one page per brand within a category | `/running-shoes/stridewell/` | Clear demand. Own title, heading and intro |
 | Colour | Rarely, "black running shoes" has demand, "teal" has none | Indexable for the five colours with demand, noindex for the rest | `/running-shoes/black/` | Decide per value, not per filter |
 | Size | No | Noindex, follow | `?size=9` | Nobody searches by size and stock changes daily |
 | Sort order and price range | No | Blocked in robots.txt | `?sort=`, `?price=` | Pure waste. Thousands of URLs with the same products |
-| Two or more filters together | No | Noindex, follow, canonical to itself | `?color=black&size=9` | Combinations multiply without end |
+| Two or more filters together | No | Noindex, follow, canonical to itself | `?color=black&size=9` | Combinations multiply without end. If crawling them loads the server, block the pattern in robots.txt instead, which Google names first |
 
 One finding from the same store, as it goes in the table.
 
@@ -218,16 +218,16 @@ One finding from the same store, as it goes in the table.
 | Discontinued products return 200 with "no longer available" | 1,140 URLs, for example `/p/trail-runner-1/`, 310 of them with links from other sites | 301 the 310 with links to the successor or the category. Return 410 for the rest and remove them from the sitemap | 1,140 | High |
 
 ## Illustration
-Variants, shown with two famous products.
+Variants, shown with two products from made up makers.
 
-- **LEGO sets.** Each set has its own number, picture and contents, and a buyer can search by that number. Every set is a product with its own page.
-- **Levi's 501 jeans.** A buyer can search for the model and perhaps for a colour. A search for one waist and leg size is unlikely, and a keyword tool will show whether that is true. One page for the model, perhaps a page for a colour with real demand, and sizes as options.
+- **Blockwell building sets.** Each set has its own number, picture and contents, and a buyer can search by that number. Every set is a product with its own page.
+- **Fenwick 12 jeans.** A buyer can search for the model and perhaps for a colour. A search for one waist and leg size is unlikely, and a keyword tool will show whether that is true. One page for the model, perhaps a page for a colour with real demand, and sizes as options.
 
 The same platform setting for both would be wrong for one of them. The searches decide.
 
 ## Practical notes
-- Shopify's robots.txt and theme can be edited, but its sitemap cannot. Unwanted pages leave the sitemap when they are hidden or marked noindex by the platform's own field.
-- Merchant accounts can reject items when the price in the feed is hours behind the page. Update by structured data or API if prices move often.
+- Shopify's robots.txt and theme code can be edited. Its sitemap is made by the platform. Setting the `seo.hidden` metafield to 1 takes a page, post or product out of the sitemap, out of search engines and out of the shop's own search.
+- Google Merchant Center compares the feed price with the landing page and checkout, and disapproves items that do not match. Its automatic updates only patch small gaps, so refresh the feed as often as prices move.
 - Descriptions generated in bulk tend to repeat one shape. Sort them by first sentence to see it.
 - Reviews earned on an old URL can be lost in a merge. Ask the review app to move them.
 

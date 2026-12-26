@@ -13,6 +13,7 @@
 - How to decide on a filter value
 - How to test stock rules
 - Text patterns for the tail
+- Where the platform and search facts come from
 
 ## Which groups weigh most
 | Store | First | Then |
@@ -159,3 +160,18 @@ Use real attributes only, and leave a sentence out when its field is empty.
 Fits [models]. In the box [contents].
 ```
 Read twenty results side by side. If more than a few open with the same five words, vary the first sentence by type of product. Pages with nothing beyond the name stay plain. Do not fill them with adjectives.
+
+## Where the platform and search facts come from
+Read on 26 December 2026.
+
+| Fact | Source |
+|---|---|
+| Same product at a collection address | [Shopify, `within` filter](https://shopify.dev/docs/api/liquid/filters/within) |
+| Hiding a page or product | [Shopify Help](https://help.shopify.com/en/manual/promoting-marketing/seo/hide-a-page-from-search-engines) |
+| robots.txt can be edited | [Shopify Help](https://help.shopify.com/en/manual/promoting-marketing/seo/editing-robots-txt) |
+| Sitemap is automatic | [Shopify Help](https://help.shopify.com/en/manual/promoting-marketing/seo/find-site-map) |
+| Category, tag and attribute addresses | [WooCommerce permalinks](https://woocommerce.com/document/permalinks/) |
+| Layered navigation | [Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/navigation/navigation-layered) |
+| Filters and robots.txt | [Google, faceted navigation](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation) |
+| Page two is not canonical to page one | [Google, pagination](https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading) |
+| Price must match page and checkout | [Merchant Center Help, price](https://support.google.com/merchants/answer/6324371) |
