@@ -50,6 +50,9 @@ If a set already exists, go to step 9 and work backwards.
 2. Who keeps the data fresh? Default. Nobody, so only slow changing data is used.
 3. How many weak pages does the site have already? Default. Read from the index report.
 
+## Checks along the way
+`references/checks.md` holds 76 lines in twelve groups, each with the fault and the fix, and a table of which groups fit which job. Most come before the first page is built. It also shows how to clean the value list, run the swap test, turn plain data into something useful, read a batch that is not indexed, and shrink a set that failed.
+
 ## The method
 
 ### Step 1. Prove the pattern
@@ -150,6 +153,17 @@ Removing means a redirect to the hub if there are links or visits, otherwise 410
 | No demand, or results do not differ by value | Do not build. One strong page |
 | Only the name changes | Do not build. Say the risk once and offer another pattern |
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| Rivals rank with thin sets | Note how long they have been there and what else holds them up. Do not take it as proof that it is safe |
+| The bar lets only 20 values through | Build 20. It is a good set |
+| The data is good and the owner cannot keep it fresh | Use only the fields that change slowly, and date them |
+| The set works and sales wants more values | Same bar, next batch. No value enters by request |
+| Text differs, facts do not | One page |
+| Half of a live set earns nothing | Compare the halves first. Improve if the data exists, else shrink |
+| Demand is seen for a value with no data | A line on the hub, and a note for whoever collects data |
+
 ## Places a quick pass misses
 - Values that mean the same thing, such as "cafe" and "coffee shop". Merge them.
 - Values with no real buyers, kept because the list had them.
@@ -182,6 +196,7 @@ Save as `seo/pseo-<pattern>-<date>.md`, with the values in `seo/pseo-values.csv`
 - No value competes with an existing page.
 - Data sources, licences and an owner for updates are named.
 - The first batch, the gate and the stop button were approved.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 
 ## Rules that matter
 - The dataset is the product. Public data everyone has needs something added before it earns a page.
