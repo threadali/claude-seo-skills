@@ -74,7 +74,7 @@ Every part has hard fails (any one fails it) and checks scored 0, 1 or 2. A part
 
 A part the page does not have is "not needed", unless the brief asked for it.
 
-A title over 60 characters is likely to be cut in the results, so it scores 0 or 1 on length, never 2. A meta description under about 70 characters scores 0.
+Google sets no length limit and cuts a title to fit the width of the screen. About 60 characters is this skill's working value, and you can change it. A title over it scores 0 or 1 on length, never 2. A meta description under about 70 characters scores 0.
 
 ### Step 4. Check the evidence
 List every checkable claim. Numbers, dates, names, comparisons, "first", "best", quotes, anything about law or health, and every "we".
@@ -225,13 +225,13 @@ Evidence list.
 Verdict. Return with fixes. Rewrite the opening (30 minutes, writer), restate the percentage as a count (5 minutes), prove or remove the test claim (service manager), then regrade the intro and the evidence only.
 
 ## Illustration
-Why "true" is not enough, using a sentence about a building everyone knows.
+Why "true" is not enough, using a sentence about a made up lighthouse.
 
 | Draft line | Grade | Why |
 |---|---|---|
-| "The Eiffel Tower is one of the most famous landmarks." | 0 for adds something | True, and nobody needed it |
-| "The Eiffel Tower is about 300 metres tall." | Fail on evidence | Height with or without the antennas differs, and there is no source |
-| "The Eiffel Tower is [height] metres tall to the tip, according to its operator's site, checked in [month]." | 2 once filled in | States what is measured, by whom and when |
+| "Gull Point Lighthouse is one of the most loved sights on the coast." | 0 for adds something | True, and nobody needed it |
+| "Gull Point Lighthouse is about 40 metres tall." | Fail on evidence | Height with or without the lamp room differs, and there is no source |
+| "Gull Point Lighthouse is [height] metres tall to the top of the lamp room, according to its operator's site, checked in [month]." | 2 once filled in | States what is measured, by whom and when |
 
 ## Practical notes
 - Tools that claim to spot AI writing are not evidence. Grade the sentence, not the author.

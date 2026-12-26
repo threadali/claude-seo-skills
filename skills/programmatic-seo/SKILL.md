@@ -11,7 +11,7 @@ Many pages from one template work when each page holds facts the others do not a
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
-Search engines treat large sets of near identical pages made mainly to rank as scaled content abuse. The cost can be the whole site's visibility, not only the page set. If the plan cannot pass the quality bar below, say so plainly once. The person decides.
+Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call it scaled content abuse when many pages are made mainly to rank and give little or no value, however they are produced (checked 26 December 2026). A site that breaks the policies can rank lower or drop out of results. If the plan cannot pass the quality bar below, say so plainly once. The person decides.
 
 ## Ground rules
 - **Never invent data** to pass the bar. A missing field stays missing, or the page is not built.
@@ -229,7 +229,7 @@ Quality bar. A page exists only when it has the pay rules and a customer count o
 | Later | Any industry that reaches the bar | Same gate. Pages with no impressions after 90 days are improved or removed |
 
 ## Illustration
-Zapier, which joins apps to each other, is a handy example. No page was read for this. The pattern is one app joined to another. Such a page is worth having when the connection really exists and the visitor can see what it does and switch it on. Take that away and "connect A with B" would be two logos and a sentence. So ask of your own pattern. What can a visitor do on this page that they cannot do on its neighbour?
+Take a made up service, Hookline, that joins apps to each other. The pattern is one page for each pair of apps. Such a page is worth having when the connection really exists and the visitor can see what it does and switch it on. Take that away and "connect A with B" would be two logos and a sentence. So ask of your own pattern. What can a visitor do on this page that they cannot do on its neighbour?
 
 ## Practical notes
 - "Crawled, currently not indexed" across a new set is the clearest early warning. Do not answer it with more pages.

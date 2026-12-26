@@ -197,16 +197,16 @@ Went from working to failing. The Discourse forum now asks for a login. It is ma
 The eight kept items go to `topic-research` for screening and scoring.
 
 ## Illustration
-Queries for a shop that sells Nintendo Switch accessories, to show how the word lists in step 1 combine.
+Queries for a shop that sells accessories for a made up games console, the Pocketstar Orbit, to show how the word lists in step 1 combine.
 
 | Need | Query | Where |
 |---|---|---|
-| Problem | "switch joy-con drift fix" | Autocomplete, Q and A sites |
-| Choice | "switch pro controller alternative" | Autocomplete, video titles |
-| Moment | "nintendo switch announcement" | News feeds, last week |
-| Wrong meaning to exclude | "light switch", "network switch" | Add "nintendo" or "joy-con" to every query |
+| Problem | "orbit controller drift fix" | Autocomplete, Q and A sites |
+| Choice | "orbit pro controller alternative" | Autocomplete, video titles |
+| Moment | "pocketstar orbit announcement" | News feeds, last week |
+| Wrong meaning to exclude | "moon orbit", "orbit sprinkler" | Add "pocketstar" or "controller" to every query |
 
-"Switch" alone would return electricians and network engineers. One extra word saves most of the screening.
+"Orbit" alone would return astronomers and gardeners. One extra word saves most of the screening.
 
 ## Practical notes
 - Unofficial routes break without notice. Have two for anything you depend on.

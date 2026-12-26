@@ -209,12 +209,12 @@ The refresh brief that follows from the first row.
 | Measure | Position and clicks for "solar battery cost" on the product page, 28 days before against 28 days after, starting two weeks after the change is indexed |
 
 ## Illustration
-Three kinds of ageing, shown on iPhone articles a phone repair shop might own. No traffic data is claimed.
+Three kinds of ageing, shown on articles a made up phone repair shop might own. No traffic data is claimed.
 
 | Article | Ages how | Refresh |
 |---|---|---|
-| "Best iPhone to buy" | Within a year, when new models come out | Rebuild yearly at the same URL, with no year in the slug |
-| "How to change the ringtone on an iPhone" | When the settings menu changes | Check each system update, replace the steps and pictures |
+| "Best refurbished phone to buy" | Within a year, when new models come out | Rebuild yearly at the same URL, with no year in the slug |
+| "How to change the ringtone on your phone" | When the settings menu changes | Check each system update, replace the steps and pictures |
 | "Why phone batteries wear out" | Slowly | Leave alone. Check sources once a year |
 
 One refresh calendar for all three would waste work on the last and come too late for the first.
@@ -222,7 +222,7 @@ One refresh calendar for all three would waste work on the last and come too lat
 ## Practical notes
 - Average position gets worse when a page starts ranking for more queries. Look at the main query alone before calling it decay.
 - Compare windows with the same weekdays and holidays.
-- The newest two or three days in Search Console are incomplete.
+- The newest data in Search Console is preliminary and can still change. End the window three days ago.
 - A new title can cause a short wobble. Do not undo it in week one.
 - A merge shows its value at the surviving URL plus the old one, so add them together.
 

@@ -1,6 +1,6 @@
 # Query recipes
 
-Replace <topic>, <site>, <unix>. All read-only, no key needed. Always check robots.txt for page fetches and keep to one request a second.
+Replace <topic>, <site>, <unix>. All read-only, no key needed. Every address here answered without a key on 26 December 2026, and the `ddgs` calls match that package's README on the same day. Always check robots.txt for page fetches and keep to one request a second.
 
 ## DuckDuckGo
 Python, with the `ddgs` package installed in the project's own environment.

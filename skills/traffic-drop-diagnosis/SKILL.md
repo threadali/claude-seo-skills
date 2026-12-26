@@ -166,7 +166,7 @@ These are rough ranges from common experience, not promises.
 - Hacked pages, seen as thousands of odd URLs or foreign words in the query list.
 
 ## Rules that matter
-- Do not rewrite or delete pages in the first week after an update. Wait for the rollout to end, then compare full weeks before with full weeks after.
+- Do not rewrite or delete pages in the first week after an update. Wait for the rollout to end and one full week more, as Google advises for core updates, then compare that week with a week before the rollout began.
 - Brand clicks falling is a business signal, not an SEO fault.
 - Never compare a month with a holiday to one without.
 
@@ -226,13 +226,13 @@ The five biggest losers carry 99 percent of the lost clicks. The loss is concent
 How to read it. The blog held, so this is not a site wide update. Two money pages lost rank on the day their template changed, which makes the redesign the first suspect, so compare the old and new versions of those two pages for removed copy, headings and internal links. The tax credit page is gone because its URL changed to a 2026 version with no redirect, which is a one line fix. The winter article lost demand, not rank, so it needs no work.
 
 ## Illustration
-Two everyday brands show why the season check comes before anything else. No data was read.
+Two made up shops show why the season check comes before anything else. No data was read.
 
 - A shop that sells **Christmas** decorations can expect to lose most of its search clicks every January. Position holds, impressions fall. Compared with December it is a disaster, compared with last January it is normal.
-- A retailer of **Olympic Games** souvenirs can expect demand to rise and vanish on a cycle of years, so even last year is the wrong comparison. Use the trend of demand itself, and judge the site by position.
+- A retailer of souvenirs for a sports event held every four years can expect demand to rise and vanish on a cycle of years, so even last year is the wrong comparison. Use the trend of demand itself, and judge the site by position.
 
 ## Practical notes
-- Search Console days may not follow your own clock, so a release late in the evening can appear on another day. Allow a day either side.
+- Search Console counts days in Pacific Time (only the 24 hour view uses your own), so a release can appear on another day. Allow a day either side.
 - The page table and the query table do not add up to the same total, because rare queries are hidden.
 - A long update can overlap with your release. Compare a template that did not change to separate them.
 - After a removal or block, impressions fall in days for pages crawled often and in weeks for deep ones. A slow fall can still have a sudden cause.

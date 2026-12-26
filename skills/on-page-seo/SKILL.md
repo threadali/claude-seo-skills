@@ -243,14 +243,14 @@ Verdict. The page can rank (200, indexable, self canonical). It is the right typ
 Measure position, clicks and click rate for "solar battery cost", 28 days before against 28 days starting a week after the change.
 
 ## Illustration
-Two pages on Wikipedia and Allrecipes show why page type comes first. For a search such as "history of pizza" people want an article, and an encyclopaedia page fits. For "pizza dough recipe" they want ingredients, steps and times, so a recipe page fits and the best essay on dough would not. If your page is an essay and the results are recipes, the first row of the sheet is "wrong type", and no title change comes before it. Check live results before saying this about a real page.
+Two searches about pizza show why page type comes first. For a search such as "history of pizza" people want an article, and an encyclopaedia page fits. For "pizza dough recipe" they want ingredients, steps and times, so a recipe page fits and the best essay on dough would not. If your page is an essay and the results are recipes, the first row of the sheet is "wrong type", and no title change comes before it. Check live results before saying this about a real page.
 
 ## Practical notes
-- Google may show a title other than yours, often built from the H1 or from anchors. Making the title and H1 agree is the usual cure.
-- A search engine may show its own description, so spend your time on titles first.
+- Google may show a title other than yours, built from the main heading, other large text or anchors. Making the title and H1 agree is the usual cure.
+- Google builds most snippets from the page text and uses the description when it fits better, so spend your time on titles first.
 - A low click rate on a search for another company's name is normal. Leave it out of the sums.
 - Changing the title, body and URL on one day makes it impossible to learn which one mattered. Never include the URL.
-- Do not add an FAQ block for a rich result. Keep it only if it answers real questions.
+- Do not add an FAQ block for a rich result. Google stopped showing that one in May 2026. Keep the block only if it answers real questions.
 
 ## Hand over to
 `content-brief` when the page needs a rebuild (give it the gap table). `seo-article-writing` for new sections. `content-qa` before the new text goes live. `internal-linking` with the links in list. `schema-markup`, `image-seo` and `eeat-audit` for those rows. `content-refresh` to choose which page comes next.

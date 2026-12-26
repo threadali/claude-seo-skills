@@ -7,7 +7,7 @@
 | Main search near the front, in normal words | Missing, or repeated twice | Once, early |
 | One specific promise | "Everything you need to know" | A number, a date, a reader or an outcome the page delivers |
 | Unique on the site | Same as a sibling page | Name what differs |
-| Ideally 50 to 60 characters | Over about 60 is often cut | Drop the brand or filler first |
+| Ideally 50 to 60 characters. A working value, since Google names no limit and cuts to the screen width | The part that matters sits at the end and is cut | Move it to the front, then drop the brand or filler |
 | Agrees with the H1 | Two different subjects | Match the meaning, not the exact words |
 | Year only if the content is of that year | New year on old text | Update the page or drop the year |
 
