@@ -231,7 +231,7 @@ Angles for a camping shop briefing "how to clean a cast iron skillet", with Lodg
 
 ## Practical notes
 - Writers follow examples more than rules. One written sample paragraph saves a round of edits.
-- Length barely affects whether a page is quoted by AI answers. Do not pad.
+- Do not raise the word range in the hope of being quoted by AI answers. Add a section only when a reader needs it.
 - Give the writer the raw links behind the evidence, not your summary of them.
 - A brief over about four pages does not get read. Move the research to the end.
 

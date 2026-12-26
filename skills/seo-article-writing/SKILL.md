@@ -212,13 +212,13 @@ Links. 2 of 2 planned links placed with their anchors.
 ```
 
 ## Illustration
-One section opening about a product everyone knows, Post-it Notes, for the heading "Why do sticky notes fall off?" No figure is used because none was sourced.
+One section opening about a product everyone knows, Post-it Notes, for the heading "Why do sticky notes fall off?" It shows tone only. Nothing here about the glue has been sourced, so the ready version gives a test the reader can run and marks the gap.
 
 | Version | Text | Problem |
 |---|---|---|
 | Machine tone | "Sticky notes are a staple of modern offices. However, there are various factors that can impact their adhesion." | Says nothing, twice |
-| Correct but flat | "Adhesion can be affected by surface texture, dust and removal technique." | True, and hard to picture |
-| Ready | "Dust is the usual reason. The glue on a sticky note is made to let go, so a thin layer of dust on the wall is enough to beat it. Wipe the spot, then peel the note from the side instead of from the bottom so it does not curl." | Answers first, one cause, one thing to do |
+| Correct but flat | "Adhesion can be affected by surface texture, dust and removal technique." | Hard to picture, and no source |
+| Ready | "Test the wall before you blame the note. Wipe one spot, let it dry, and put a fresh note there and another on the wall as it was. If only the first one stays, clean the wall. [NEEDS PROOF: why a clean wall holds better, from the maker]" | Starts with an action, gives the reader a test, and marks the claim nobody has proved |
 
 ## Practical notes
 - A draft written section by section repeats itself. Do one full read only for repeats.
