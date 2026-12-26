@@ -1,0 +1,9 @@
+keyword,group_id,intent,question,stage,page_type,volume,source,checked
+solar panel cost,G1,commercial,what does a system cost,evaluating,pricing page,9900,tool,live
+how much do solar panels cost,G1,commercial,what does a system cost,evaluating,pricing page,4400,tool,live
+solar panel price,G6,commercial,what does a system cost,evaluating,pricing page,3600,tool,assumed
+solar panel dimensions,G5,informational,how big is one panel,learning,guide,1600,tool,live
+do solar panels work in a power cut,G7,informational,does it work in a power cut,checking,guide,signal: 9 sales calls,calls,live
+solar panel warranty claim,G8,,how do I claim,after purchase,support page,not counted,support tickets,assumed
+solar panel cleaning,G9,informational,how to clean panels,after purchase,guide,lots,autocomplete,live
+solar panel dimensions,G9,informational,how to clean panels,after purchase,guide,1600,tool,live
