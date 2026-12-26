@@ -55,6 +55,9 @@ The owner for goals, margins and people. Search Console for search. Analytics or
 2. How many hours a week, from whom? Default. Five for writing, two for development.
 3. Is anything off limits, or already promised to someone? Default. Nothing.
 
+## Checks along the way
+`references/checks.md` holds the lines to tick in eleven groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to get a goal out of an owner who has none, how to test the constraint on five searches, how to count the hours that really exist, how to value a lead, how to rank tasks, how to say no in writing, and how to rescue a plan at day 45.
+
 ## The method
 
 ### Step 1. Turn the business goal into a search goal
@@ -181,6 +184,7 @@ For a proposal, use parts 1, 5, 6 and 7 on two pages.
 - Hours in the roadmap fit the people for every week.
 - The forecast is a range with its working shown.
 - Requests that did not make it are answered.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - The person agreed before work started.
 
 ## Example
