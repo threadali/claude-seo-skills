@@ -79,6 +79,9 @@ Rule of thumb. Aim for at least 10 sources each in social, community, forum, com
 
 Full queries with examples are in `references/recipes.md`.
 
+## Checks along the way
+`references/checks.md` holds the lines to tick in thirteen groups, one for each kind of source, with the fault and the fix, and a table of which groups fit which job. It also shows how to find where your readers talk, how to write queries that bring problems, how to mend a query that returns junk, what to do when no route is allowed, how to get topics out of the client's own team, and a weekly round in under an hour.
+
 ## The method
 
 ### Step 1. Make the queries
@@ -117,6 +120,17 @@ Remove tracking from links, merge the same story from several places and count h
 
 ### Step 7. Log and hand over
 Write the health log, then pass the items to `topic-research` as `seo/candidates-<date>.csv` with title, link, source, sources, date, age_hours, points, comments, main_topic, topic_share, competitor, views, usual_views and usual_items. Leave a cell empty when the number is unknown.
+
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The best place needs a login | Do not log in. Ask the owner to paste the week's top ten |
+| robots.txt allows it and the terms are unclear | Treat it as unclear. Say the risk once and wait for a yes |
+| A source gives a lot and nothing is kept | Change the query twice, then drop it |
+| A small forum has two good items a month | Keep it, and read it monthly |
+| The free route breaks often | Put a second route beside it, or tell the owner what a paid one would add |
+| The client wants fifty sources | Start with six. Add one when a kind is missing |
+| Search snippets are all you can get | Use them for titles and links only, marked "title only" |
 
 ## Source health log (so a crashing source is noticed)
 For every source record per run the items found, items kept, outcome (fetched, skipped with reason, blocked, error) and date. Show a status of working, partly, or not working from the last runs, and a 30 day success and failure count. Report sources that went from working to failing.
@@ -158,6 +172,7 @@ Tables, with a two line summary on top (what was read, what could not be).
 - Every source has an outcome in the log, including the failures.
 - Limits on speed and requests were kept.
 - No login, proxy or personal data was used.
+- Every group in `references/checks.md` that fits the run is ticked, or named as not checked with a reason.
 - The person confirmed the source list.
 
 ## Example
