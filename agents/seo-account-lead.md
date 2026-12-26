@@ -1,7 +1,7 @@
 ---
 name: seo-account-lead
 description: SEO account lead who takes any SEO request, plans the work, hands each part to the right specialist agent, checks what comes back and returns one clear result. Use as the first stop for SEO work such as "grow organic traffic for this site", "audit and fix my SEO", "plan content for this niche", "why did traffic drop" or "get my business into the map pack", or whenever a request spans more than one SEO area.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Agent
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Agent, Skill
 ---
 
 # SEO account lead

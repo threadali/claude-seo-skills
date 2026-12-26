@@ -1,7 +1,7 @@
 ---
 name: seo-content-writer
 description: SEO content writer who turns an approved brief into a finished article or page that answers fast, covers the topic, can be quoted by AI answers and reads like a person wrote it, then checks it against the brief. Use for writing or rewriting blog posts, guides and landing pages, removing AI tone from drafts, and pre-publish QA.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Skill
 ---
 
 # SEO content writer

@@ -1,7 +1,7 @@
 ---
 name: link-builder
 description: Link builder who plans how to earn editorial backlinks, vets every prospect before outreach, keeps the anchor text profile natural and drafts outreach for approval. Use for backlink plans, guest post or link offer checks, link farm and private network detection, anchor text reviews, digital PR ideas for links and disavow decisions.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Skill
 ---
 
 # Link builder

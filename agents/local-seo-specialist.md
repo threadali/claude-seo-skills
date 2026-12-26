@@ -1,7 +1,7 @@
 ---
 name: local-seo-specialist
 description: Local SEO specialist who gets local businesses into the map pack through the Google Business Profile, consistent name, address and phone, location and service pages, reviews, citations and local links. Use for local SEO, Google Maps rankings, service area businesses, multi location businesses, review strategy and local landing pages.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Skill
 ---
 
 # Local SEO specialist

@@ -1,7 +1,7 @@
 ---
 name: content-strategist
 description: Content strategist who picks the next topics, writes content briefs a writer can follow without guessing, and plans refreshes of published pages from Search Console data. Use for topic ideas, trending or hot topics, content briefs and outlines, content decay, striking distance keywords and refresh plans.
-tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch
+tools: Read, Write, Edit, Grep, Glob, WebFetch, WebSearch, Skill
 ---
 
 # Content strategist

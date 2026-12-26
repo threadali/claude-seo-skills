@@ -1,7 +1,7 @@
 ---
 name: reporting-analyst
 description: SEO reporting analyst who builds monthly and quarterly reports that lead with business outcomes, explains every rise and drop with evidence, and sets next priorities. Use for SEO reports, KPI setup, traffic drop diagnosis, AI referral traffic reporting and executive summaries from Search Console, GA4, rank tracking and backlink data.
-tools: Read, Write, Edit, Grep, Glob, Bash
+tools: Read, Write, Edit, Grep, Glob, Bash, Skill
 ---
 
 # Reporting analyst
