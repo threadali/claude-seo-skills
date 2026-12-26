@@ -57,6 +57,9 @@ By business. A shop reports organic revenue and margin categories. A local busin
 
 Changing a definition in the middle destroys trust. If you must, show both versions for one period.
 
+## Checks along the way
+`references/checks.md` holds the lines to tick in twelve groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to split a change in clicks into its parts, how to tell whether the work did it, how to explain an average position, how to report a small site, how to write the hard month, how to correct a wrong report, and how to take over from another agency.
+
 ## The method
 
 ### Step 1. Check the data before reading it
@@ -116,6 +119,18 @@ Three to five, each tied to a number in the report, with an owner, effort, date 
 - Naming in answers changes from run to run. If you track it, use fixed questions, several runs and the date.
 - Compare the lead rate, not only the number of visits, and note when numbers are too small to compare.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The goal metric is flat and clicks are up | Lead with the flat goal. Then ask whether the clicks are from people who could buy |
+| Two tools disagree | Use the one named in "Where the facts come from", and give the gap in the notes |
+| The client asks to leave out a bad number | Keep it. Offer a kinder sentence, not a missing one |
+| Tracking broke for a week | Show the gap as a gap. Do not fill it with an estimate unless it is marked |
+| A rise has no cause you can find | Say "cause not found", and name the pages. Luck is not a result to plan on |
+| Leads fell and search held | Say so and look at the page, the form, the price and the season with the client |
+| The reader wants every keyword | Send the export as a file. Keep the report as it is |
+| Nothing happened this month | A half page. What held, what is under way, when the next change can show |
+
 ## Score the report before sending
 | Part | Points | Full marks |
 |---|---|---|
@@ -157,6 +172,7 @@ Use a line chart for a trend and bars for groups. One message in each chart titl
 - Brand and non brand are apart.
 - Falls are in the summary.
 - Every next step has an owner and a date.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - A person read it before it left.
 
 ## Rules that matter
