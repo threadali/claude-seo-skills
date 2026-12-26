@@ -45,6 +45,9 @@ A crawl with rendering for the links that exist. The topical map for parents. Se
 | Clicks by page | Strong sources | skipped: sources chosen by subject only |
 | Backlinks by page | Pages with outside authority | skipped |
 
+## Checks along the way
+`references/checks.md` holds 75 lines in eleven groups, each with the fault and the fix. Tick A to C for an audit, D to F while you plan, G to J for the templates and the kind of site, K after the edit. It also shows how to choose source pages, how to write the sentence, at which level to repair a fault, and what to do on a new page's first day.
+
 ## The method
 
 ### Step 1. Take targets from the live site only
@@ -133,6 +136,18 @@ Take off points in proportion to the share that fails. The pass line is 80. An o
 - Articles that link to a rival or a marketplace where the shop has its own page.
 - PDF files and help pages with links from other sites and no link onward.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The strongest page has nothing to do with the target | Do not force it. Link it to the hub in between |
+| A page has thirty links in its text | Cut to those a reader would use. Say which and why, and ask first |
+| The owner wants a keyword block in the footer | Offer a good hub page and one footer link to it |
+| Two pages both deserve the anchor | They may be one page. Compare their queries before you share anchors out |
+| An orphan earns clicks | Link to it today. Then ask why the site forgot it |
+| An orphan earns nothing | Ask who needs it. Link it, or send it to `topical-map` for a fate |
+| Templates cannot be changed | Do the ten best links by hand, and list the template faults for later |
+| A plugin suggests hundreds of links | Take it as a list of mentions. Pick by the reader's next step |
+
 ## Output
 Tables, saved as `seo/internal-links-<date>.csv`, with a short bullet summary on top (score, orphans, the five links to add first).
 1. Anchor list. Target URL, its anchor, its rank.
@@ -153,6 +168,7 @@ Where a sentence has to change, give the new sentence in full.
 - Nothing links to a redirect, an error or a noindex page.
 - Every new link was seen on the live page.
 - The person approved each edit.
+- Every line in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
 
 Look again monthly on an active site, quarterly on a quiet one, and after every migration.
 
