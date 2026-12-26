@@ -47,6 +47,9 @@ Search Console for clicks and queries. Analytics for what visits lead to. The li
 
 Use the year on year window for anything seasonal, and 16 months of weekly clicks to see whether a fall is a slide or a step.
 
+## Checks along the way
+`references/checks.md` holds 71 lines in eleven groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to save the old version, how to map queries to sections (the quickest way to fill "do not touch"), how to find stale facts across a site, and how to clean up an old blog.
+
 ## The method
 
 ### Step 1. Find the problems
@@ -131,6 +134,18 @@ The before window is the 28 days that triggered the brief. The after window is t
 | Neutral | Within normal weekly swings | Wait another 28 days, then look at links |
 | Lost | Worse than the group | Compare with the saved old version and restore what was cut |
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The page fell and everything in it is right | Leave the text. Look at links, demand and what now sits above it |
+| The owner wants a new date on all posts | Say no with the reason, and offer ten real updates |
+| The page earns clicks for something you do not sell | Keep it cheap. Facts and one useful link |
+| Two causes fit | Fix the one that is a plain fault first (a wrong price, a lost link), measure, then the other |
+| The writer wants to rewrite it all | Show the query map. Rewrite what earns nothing |
+| A strong page needs a new fact and it is measured now | Correct the fact. Note the day, and carry on measuring |
+| No new source can be found | Date the old figure in the sentence or cut it |
+| The refresh lost | Put the old part back before you try a third idea |
+
 ## Places a quick pass misses
 - Screenshots of old software, and prices inside images.
 - The year in a slug, a file name, the meta description or structured data.
@@ -154,6 +169,7 @@ Expected effect is written in words or as a range from the site's own click rate
 - Every brief has a "do not touch" line and both windows.
 - Old versions were saved before editing.
 - Changed text went through `content-qa`.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - Results were written back to the list as won, neutral or lost.
 
 ## Rules that matter
