@@ -35,6 +35,20 @@ The live page for what is there. Search Console for which searches it already me
 | Product or category page | Shop results | Buyer facts first, see `ecommerce-seo` |
 | Service page in one town | Map results on top | Add `local-seo` |
 
+**What changes by page type.** The page type decides which lines of `references/checks.md` carry the most weight, and what "answer first" means.
+
+| Page type | The first screen must hold | Look hardest at |
+|---|---|---|
+| Article or guide | The one line answer | Coverage, something of its own, sources |
+| How to | The result, time and tools | Step order, warnings, what goes wrong |
+| Comparison or best list | The pick for each kind of reader | How it was tested, weaknesses, price dates |
+| Category | The products | Text above the grid, names buyers use, filters |
+| Product | Name, price, stock, main picture | Own description, facts in text, reviews that are true |
+| Service or landing | What, for whom, where, how to start | Proof, price, would it fit a rival |
+| Town or area page | The service and the place | Real local detail, copies between towns |
+| Home | What the business is | Whether it steals searches from sub pages |
+| Software feature | The job it does | Words people search, real screens |
+
 ## Questions worth asking
 1. Which search should this page win? Default. Propose one from its queries and mark it "suggested, not confirmed".
 2. What should the reader do here? Default. The main button on the page.
@@ -47,6 +61,11 @@ The live page for what is there. Search Console for which searches it already me
 | Rendered HTML of this page | Every element as bots see it | skipped: visible text only |
 | Live results, read or pasted | Page type, features, rivals | skipped: results not read, confidence low |
 | Backlinks to the URL | How much is not about content | skipped |
+
+## How to use the check list
+`references/checks.md` holds 104 lines in twelve groups, each with the fault and the fix. Run groups A and B first. If either fails, stop and report that, because polishing the title of a page of the wrong type wastes everyone's day. Then run C to K, then only the lines of L that match the page type.
+
+Read before you tick. The script lists elements and missing words, and it cannot tell whether a section answers its heading. Open every tab and accordion, read the text, and copy the exact words into the sheet. One change can clear several lines, so merge them into one row.
 
 ## The method
 
@@ -134,6 +153,25 @@ Blockers, then intent and page type, then the must add list, then title and open
 - Internal links that use the main search as anchor and point to another page.
 - The comments, related posts and boilerplate that make up most of the page's text.
 - The page seen on a phone, where the answer may start three screens down.
+- Reused blocks (delivery notes, banners, author boxes) that still carry last year's offer on every page.
+- A table or price inside a picture, which nobody updated when the text was.
+- Carousel slides after the first, and the text on them.
+- The sharing title and picture, which often belong to an older version.
+- Button and form words, error messages and the thank you page.
+- The breadcrumb, which may name a category the page left long ago.
+- Reader comments that ask the question the page fails to answer. That is a free list of missing sections.
+
+## Decisions that come up on most pages
+| Situation | Do this |
+|---|---|
+| The page ranks for a better search than the one asked for | Say so with the numbers, and offer to change the target |
+| Rivals cover a point that is wrong | Do not add it. Correct it in one line with a source |
+| A must add row needs a fact nobody can supply | Leave it open in the questions list. Do not write around it |
+| Two of your pages each win half the queries | Keep both only if the questions differ. Otherwise merge into the one with more links |
+| The owner loves a section that earns nothing | Move it down first. Remove it only after a second look at the queries |
+| The gap is links, not content | Write three small fixes and say plainly that `link-building` is the real work |
+| Position is good and clicks are low | Look at the features above the result before blaming the title |
+| Only one change is allowed | Choose the first failing row in step 8's order |
 
 ## Output
 Save as `seo/onpage-<slug>-<date>.md`. The verdict and notes are short bullets. The change sheet and the gap table are tables.
@@ -147,9 +185,20 @@ Save as `seo/onpage-<slug>-<date>.md`. The verdict and notes are short bullets. 
 4. Gap table. Subtopic, us, ranking pages, action.
 5. Text ready to paste for the title, description, H1 and opening. For a title offer two or three choices and say which you would pick.
 6. What to measure.
-7. Not checked, then limits.
+7. Lines not checked and why, then limits.
+
+**How a row is written.** Current holds the exact text, copied. Proposed holds the finished text, not advice. Reason names a page, a query or a check id.
+
+```
+Weak    Title | Our Batteries | Make it more descriptive | Best practice | High
+Good    Title | Our Batteries (13 characters) | Solar Battery Cost in 2026 with Installed Prices by Size (56 characters)
+        | C2 and C3. Query "solar battery cost" has 7,300 impressions, and all five ranking titles say cost | High | 5 minutes
+```
+
+**A short version for the owner** goes on top when they will not read the sheet. Five bullets. What the page is trying to win, why it does not, the three changes that matter, what you need from them, when to look again.
 
 ## The sheet is done when
+- Every line of groups A to K, and the lines of L for this page type, is marked pass, fail, not needed or not checked.
 - The main search is confirmed or marked as a proposal.
 - Every reason points to a ranking page, a query or a fault on the page, never to "best practice".
 - Each proposed line is written out in full and its length counted.
