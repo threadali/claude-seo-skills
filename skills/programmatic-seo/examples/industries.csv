@@ -1,0 +1,7 @@
+industry,intro,pay_rules,customers,common_mistake,overtime_note,screenshot
+construction,Payroll for construction,"Prevailing wage, travel time",58,Wrong rate on public jobs,Daily overtime in some states,dash.png
+restaurants,Payroll for restaurants,"Tip credit, split shifts",112,Tips left out of overtime,Rate includes tips in part,dash.png
+salons,Payroll for salons,"Commission, booth rent",23,Renters treated as staff,Commission changes the rate,dash.png
+florists,Payroll for florists,,4,,,dash.png
+bakeries,Payroll for bakeries,,,,,dash.png
+museums,Payroll for museums,,,,,dash.png
