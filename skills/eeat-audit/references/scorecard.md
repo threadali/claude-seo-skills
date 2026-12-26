@@ -43,10 +43,28 @@ Mark each signal present, weak or missing, and paste what you saw. "Strict" mark
 
 ## Grading
 
-| Grade | Meaning |
-|---|---|
-| Strong | No trust breaker. Every strict signal present on a strict topic. Clear first hand proof |
-| Fair | No trust breaker. Some strict signals weak. Proof is thin |
-| Poor | One or more trust breakers, or a strict topic with no qualified author or reviewer |
+Points, caps and bands are in step 9 of the skill. Count present as 1, weak as a half and missing as 0, then take the share within each part. Leave out signals that do not apply, such as shop policies on a blog, and say which.
 
-A site graded poor fixes the trust breakers before any other content or link work.
+## What an author page needs
+
+1. Full name and a real photo.
+2. What they do now, and for whom.
+3. Training, licence or years of practice that matter for this subject, with a link to the register where there is one.
+4. One or two things they have done that a reader can check.
+5. What they write or review here, and what they do not.
+6. Links to profiles they control.
+7. Their articles on this site.
+8. A way to report an error.
+
+## What "reviewed by" must mean
+
+The reviewer read the whole page, on a date, against current sources, and approved the wording. Keep a record of it. If they checked only one section, say which. Do not carry the label over to a new version they have not seen.
+
+## What proof of testing looks like
+
+| Claim | Proof a reader can judge |
+|---|---|
+| "We tested ten desks" | The ten names, dates, how measured, a table, photos of each |
+| "Used for six months" | Photos with wear, what broke, what changed |
+| "Our customers save time" | How many were asked, the question, the date |
+| "Recommended by experts" | Names, and whether they were paid |
