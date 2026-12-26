@@ -48,6 +48,9 @@ The old live site and its crawl for what exists. Search Console and analytics fo
 2. Can the date avoid your busy season? Default. Recommend a quiet month, early in a week.
 3. Does the new platform allow 301 rules in bulk, and how many? Default. Checked in its documentation before the map is built.
 
+## Checks along the way
+`references/checks.md` is the tick list for the whole project, 86 lines in twelve groups with the fault and the fix, and a table of which groups fit which move. Lines marked "stop" hold the launch. It also shows how to join the address lists, match old to new, write pattern rules safely, test redirects before the switch and run the launch call.
+
 ## The method
 
 ### Step 1. Shrink the change
@@ -163,6 +166,18 @@ Set triggers now. For example, "more than a tenth of A pages down by half after 
 
 Launch at 90 or more with zero blockers. Under 75, recommend moving the date.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The platform cannot keep old addresses | Accept it, map every one, and change nothing else in that round |
+| The date is fixed and a stop line is open | Launch without that section, or keep the old pages for it behind the same host |
+| 40,000 old addresses, few with clicks | Rules for the mass, single rows for all with clicks, leads or links |
+| Orders work and rankings fall on day three | Fix forward. Check group J, and do not go back for a normal dip |
+| Orders fail | Go back inside the time limit |
+| The owner wants new texts at launch | Offer B and C pages only. A pages follow after week four |
+| The old site has poor pages with links | Move them, then improve. Do not drop them in the move |
+| Nobody knows who holds the domain | Stop the project until it is found |
+
 ## Places a quick pass misses
 - Old campaign pages, print pages, feeds and PDF files with links.
 - Both slash styles, upper case and `index.html` versions of old addresses.
@@ -196,6 +211,7 @@ Save the plan as `seo/migration-<domain>.md`, the map as `seo/redirect-map.csv` 
 - New pages are indexed and old ones are leaving.
 - Clicks of A pages are inside the agreed range at week 12, or each exception is explained.
 - The old domain and redirects are paid for and have an owner.
+- Every group in `references/checks.md` that fits the move is ticked with a name and a date, or named as not checked with a reason.
 
 ## Rules that matter
 - Redirects stay for at least a year, ideally for good.
