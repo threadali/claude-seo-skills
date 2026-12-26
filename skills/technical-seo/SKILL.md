@@ -32,6 +32,17 @@ In this order. URL Inspection live test, raw response with headers, rendered HTM
 | "Google picked another URL" | Step 5 | Which signals point at the other URL |
 | "We changed domain or platform" | `site-migration` | That skill owns it |
 
+**What changes by site type.** Read the site type from what it sells and how its URLs are made, then run the groups of `references/checks.md` in this order.
+
+| Site type | Look here first | Typical fault |
+|---|---|---|
+| Small service or local | Access, host versions, noindex | A staging or "discourage search engines" switch left on |
+| Shop | Filters, product addresses, sitemaps | One product on several addresses, filters open to crawling |
+| Publisher | Copies, deep archives, pagination | Old posts reachable only through an endless archive |
+| Software and docs | Rendering, app host, docs versions | An empty shell in the raw HTML, old docs outranking new ones |
+| Listings, jobs, property | Expired items, empty searches | "0 results" and "no longer available" pages that return 200 |
+| Several languages | Country redirects, canonicals, hreflang | Every language canonical to the English page |
+
 **What changes by platform.** WordPress has a sitewide switch that asks search engines to stay away, and archives for tags, authors and dates. Shopify writes canonicals and the sitemap itself, so most work is in links, filters and theme code. A custom or headless build needs the rendering step before any other. The settings and code for each are in `references/fixes.md`.
 
 ## Questions worth asking
@@ -47,6 +58,15 @@ In this order. URL Inspection live test, raw response with headers, rendered HTM
 | Rendered HTML | Tags and text added by scripts | skipped: raw HTML only |
 | Crawl export | Every URL and its signals | skipped: N URLs tested by hand |
 | Server logs, ideally 30 days | True bot visits | skipped: no logs |
+
+## How to use the check list
+`references/checks.md` holds the full list, 109 lines in eleven groups, each with what to look for, the fault and the fix. The steps below say in which order to think. The list makes sure nothing is skipped.
+
+1. Pick the groups for the site type. Mark the others "not needed" with a reason, never leave them blank.
+2. Work one URL per template first. Fetch it once raw and once rendered, then tick every line that this pair can answer. That is quicker than one line at a time across the site.
+3. Read the response yourself. The script and any crawler only point at a suspect URL. Open it before you write the finding.
+4. When a line fails, ask three things. Is it one URL or the template, since when, and which setting makes it.
+5. Group failed lines that share one cause into one finding. A broken site address setting can fail C1, D5, E9 and B9 together, and it is one fix.
 
 ## The method
 
@@ -141,6 +161,14 @@ From 30 days of verified bot hits count the share spent on 200 canonical pages, 
 - Geo or language redirects that send every bot to one country, because most Google crawling comes from the United States.
 - A CDN that serves an old robots.txt or an old noindex after the fix.
 - Links that exist only in the mobile menu, or only in the desktop one.
+- A canonical or noindex that sits in the body, because a stray tag closed the head early.
+- `Link:` headers, which can carry a canonical or hreflang that nobody sees in the HTML.
+- Rules in three places at once (CMS plugin, server file, CDN). Ask for all three before you call a redirect missing.
+- A page cache that stored a 404, a noindex or a cookie wall and hands it to everyone. Test with a random parameter added, then without.
+- Feeds, `/wp-json/`, print and AMP addresses that nobody lists.
+- A service worker in your own browser that shows an old copy. Test in a private window or with curl.
+- The hosting company's preview address, open and complete.
+- Scheduled jobs that take the site down at the same hour every night, when nobody is looking.
 
 ## Decisions
 | Goal | Do this |
@@ -167,6 +195,22 @@ Order by reach and safety.
 
 Copy and paste rules for Apache, nginx, WordPress and Shopify, with a test for each, are in `references/fixes.md`.
 
+**Finding the source of a bad tag or header.** Go from the outside in and stop at the first place that changes the result.
+1. Request the page through the CDN, then straight from the origin server. If only the first is wrong, the CDN or its cache is the source.
+2. Compare a cached page with the same page plus a random parameter. If only the first is wrong, purge the cache.
+3. Compare raw HTML with rendered HTML. If only the second is wrong, a script or the tag manager adds it.
+4. Compare two pages of the same template. If only one is wrong, it is the page's own setting.
+5. If all are wrong, turn off SEO plugins one at a time on staging, then look at the theme's head file.
+
+**Rolling out an index rule safely.**
+1. Write the rule and the list of URLs it should touch, with the count.
+2. Apply it on staging. Test three URLs it should catch and three it should not.
+3. Release at a quiet hour with someone who can undo it.
+4. Test the same six URLs live, after purging the cache.
+5. Recrawl the template. The count touched should match the count planned. If it is higher, undo first and look for the reason after.
+
+**When the fix cannot be made at the source.** Some platforms do not let you change robots.txt, headers or canonicals. In order of preference, change what the page links to, then use the sitemap to show the right URLs, then a rule in the CDN. Injecting tags with a tag manager is the last choice, because it works only after rendering and is easy to forget. Write it down as a stopgap.
+
 ## Severity
 | Level | Test |
 |---|---|
@@ -183,14 +227,34 @@ Save as `seo/technical-<domain>-<date>.md`. The report is written in short bulle
 3. The action table below, best first.
 4. URLs to recrawl.
 5. The date to recheck the indexing report, two to four weeks out.
-6. Not checked, then limits.
+6. Lines not checked, with the reason for each, then limits.
+
+Every finding has the same shape, so a developer can act without a call.
+
+```
+Title      what is wrong in plain words, with the check id
+Severity   blocker, major or minor
+Where      one example URL, the pattern, and N of M tested
+Found      the exact line, header or status, copied, with date and time
+So what    one sentence on what the search engine or the visitor gets
+Cause      the setting or template, or "not found yet, suspected ..."
+Fix        the exact change, who can make it, minutes, hours or days
+Test       the command or page to load, and the result to expect
+Undo       how to go back
+```
+
+**For the owner, not the developer,** add a half page on top. What is broken in one sentence without jargon, what it costs them today, the three jobs in order, what you need from them. Keep status codes and tag names out of that half page.
+
+**Style.** Say each thing once, in the finding where it belongs. Quote, do not paraphrase. Say what works too, in one line, so nobody "fixes" it.
 
 | URL or pattern | Count | Found | Why it matters | Fix | Severity | Effort | Test after the fix |
 |---|---|---|---|---|---|---|---|
 
 ## Done means
 - Every large reason in the index report has a cause proven on real URLs, or is marked as correct behaviour.
+- Every line of the groups chosen for this site type is marked pass, fail, not needed or not checked.
 - Every template was compared raw against rendered.
+- Every fail has a copied line or header, a time and a sample size.
 - No URL carries two conflicting signals after the fix.
 - A made up URL returns 404 and the four host versions end at one.
 - Each fix was tested on the live site after the cache was cleared, and the test result is in the report.
