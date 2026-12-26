@@ -62,6 +62,9 @@ The bar follows the topic, not the site. A recipe blog that gives dosing advice 
 | Backlinks and mentions | Authority | skipped: first two result pages read by hand |
 | CMS history | Whether dates are true | skipped: compared with archived copies |
 
+## Checks along the way
+`references/checks.md` holds 80 lines in thirteen groups, each with the fault and the honest fix, and marks the ones that strict topics need. Use it to decide between present, weak and missing in the scorecard. It also shows how to test a claim in five minutes, how to check a person fairly, how to get proof out of a team, and how to set up a review that means something.
+
 ## The method
 
 ### Step 1. Pick the sample
@@ -149,6 +152,18 @@ Trust first, because nothing else counts without it. Then experience, expertise 
 | Old dates | Check the content, then date it | Changing the date |
 | Hidden commission | A plain line above the first link | A page linked from the footer |
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The author wants to stay unnamed for a good reason | Accept it. Name an editor who answers for the page, and say why |
+| The writer has practice and no diploma | Show the practice. On a strict topic add a qualified reviewer |
+| Good content, no signals | Quick win. The people and proof exist, so show them |
+| Good signals, poor content | Say so plainly. A better author box will not help |
+| The expert is also the seller | Fine, when told beside the name |
+| A credential cannot be found | "Not verified", ask, and never guess at a reason |
+| The site mixes strict and light topics | Strict pages first. If nobody can review them, propose to retire them |
+| A page is wrong and harmful | Tell the owner the same day. Do not hold it for the report |
+
 ## Places a quick pass misses
 - Author pages that exist but are linked from nowhere.
 - Bios written for one site and pasted on five.
@@ -177,6 +192,7 @@ Save as `seo/eeat-<domain>-<date>.md`. The verdict and page notes are short bull
 - Company facts agree everywhere, or each difference is listed.
 - The brand and every author were looked up outside the site.
 - No proposed fix asks anyone to claim something untrue.
+- Every group in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
 - The report says that this is a judgement and not a ranking score.
 
 ## Rules that matter
