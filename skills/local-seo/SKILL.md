@@ -55,6 +55,9 @@ The owner and official papers for name, address, phone and hours. The live profi
 | Search Console filtered to town and service words | What the site already earns | skipped |
 | Call tracking or a diary of calls | Real leads | skipped: profile calls only |
 
+## Checks along the way
+`references/checks.md` holds 75 lines in eleven groups, each with the fault and the fix, and a table of what weighs most for this kind of business. It also shows how to check rankings by hand from fixed points, how to find old listings, which five questions fill a place page, and how to compare with the top three.
+
 ## The method
 
 ### Step 1. Baseline
@@ -150,6 +153,18 @@ Each month. Four posts for offers, events or news, new photos, services checked,
 
 The pass line is 75. A false name or address caps the score at 40, because the profile may be suspended.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The owner wants pages for twenty towns | Ask for a real job in each. Publish those with one, list the rest on the service page |
+| A rival has a false name and ranks | Suggest the edit with a photo of the sign. Do not follow. Tell the owner why |
+| The profile sits at the owner's home | Hide the address and set the area, even if it costs positions near home |
+| Two practitioners, one address, one category | The practice leads. The others use their own closest true category |
+| The firm moved | Change the profile first, then maps, then the rest. Keep the old place page for a while with the new address on it |
+| A bad review is false | Reply calmly once, report it with proof, and go on asking everyone |
+| The agency before used a tracking number everywhere | Find out who owns the number before you change anything. Losing it loses calls |
+| The owner wants to rank in the next city | Honest pages, links there and adverts, or a real staffed place. No rented desk |
+
 ## Places a quick pass misses
 - Duplicate profiles from a former owner, address or practitioner.
 - Edits made by the public or by Google and accepted without anyone noticing. Check the profile monthly.
@@ -181,6 +196,7 @@ Save as `seo/local-<business>-<date>.md`. Findings are short bullets. The tables
 - Every page for a place passes the area page test.
 - A named person asks for reviews and a named person replies.
 - The baseline has fixed points and a date to repeat.
+- Every group in `references/checks.md` that fits the business is ticked, or named as not checked with a reason.
 - The owner heard what the address can and cannot win.
 
 ## Script
