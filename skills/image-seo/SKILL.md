@@ -43,6 +43,9 @@ The image itself, opened large. Then the page text around it, the product data, 
 2. Who uploads images, and through which system? Default. Rules written for any CMS.
 3. Do you own or license these photos? Default. Listed as "not checked".
 
+## Checks along the way
+`references/checks.md` holds the lines to tick in twelve groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to look at 500 images in an afternoon, how to write alt text for charts, maps and screenshots, how to find the image that loads last, how to spot a made or borrowed picture, what to photograph next, and an upload rule to hand to the team.
+
 ## The method
 
 ### Step 1. List the images
@@ -144,6 +147,18 @@ Put the image beside the text it illustrates, under a heading on the same subjec
 ### Step 9. Hand over the sheet and the template
 Fix the template before single images. One change to the image component can fix ten thousand photos. Then write a short upload rule for the people who add images. Name, size, alt, view.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| Thousands of images with no alt text | Template pattern first, then best sellers by hand. Say how many were looked at |
+| Good old files with bad names | Leave the names. Fix alt text, size and loading |
+| The designer wants the main picture as a background | Ask for an `<img>` styled to fill the space, so it keeps an address, an alt text and priority |
+| A lighter file looks slightly worse | Show both at real size on a phone. If nobody can point at the difference, take the lighter one |
+| Only the supplier's photo exists | Use it, and add one photo of your own that shows scale or use |
+| A nice photo shows the wrong model | Out today, even if the page has none for a week |
+| The page is slow and the images are fine | Say so and hand over. Do not squeeze them further |
+| An image might need a longer description | Put the content in the page, keep the alt short |
+
 ## Score the images
 | Part | Points | Full marks |
 |---|---|---|
@@ -188,6 +203,7 @@ Save as `seo/images-<slug>-<date>.csv`. The sheet is a table. The summary and te
 - The main image was tested on a phone, loads first and does not make the page jump.
 - No image shows a wrong product, an old price or another company's mark.
 - The template was fixed and a new upload was checked.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - Renamed files have redirects.
 
 ## Rules that matter
