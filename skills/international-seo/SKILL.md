@@ -44,6 +44,9 @@ The live tags on each version for hreflang. Search Console filtered by country f
 2. Who can approve the local text? Default. Nobody yet, so text stays a draft.
 3. Can the platform give each version its own URLs? Default. Checked on the live site.
 
+## Checks along the way
+`references/checks.md` holds the lines to tick in twelve groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to check a version you cannot read, how to find the words people use in another language, how to test ten sets by hand, how to brief a translator, how to make two versions in one language truly different, and how to close a version.
+
 ## The method
 
 ### Step 1. Decide what you target
@@ -155,6 +158,18 @@ Clicks by country against the version that received them. The key number is the 
 | Local page much weaker | Links and content | Improve it |
 | Search is in the other language | Read the query | Nothing. That is right |
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| Two countries, one language, same offer | One version, unless you can fill three of the six local differences in the checks file |
+| The owner wants country domains for prestige | Say what each will cost in links and upkeep. Subfolders unless each market has its own team |
+| Some pages exist in one market only | They stay out of the sets. No stand in page |
+| Machine text is already live on thousands of pages | Keep what gets visits and have a native edit it. Ask before the rest is taken out of the index |
+| The local page is right and the English one still shows | Read the search first. If it was typed in English, leave it |
+| No native reader can be found | Do not launch that language. Offer one page with contact in English, and say so on it |
+| Prices differ by market and the owner wants that hidden | Do not hide it by locking visitors in. Say on the page which country the price is for |
+| Tags cannot be placed in the head | Use the sitemap, for all pages, and nothing in the head |
+
 ## Score the setup
 | Part | Points | Full marks |
 |---|---|---|
@@ -195,6 +210,7 @@ Save as `seo/international-<domain>-<date>.md`, with the version map as `seo/ver
 - Main searches were checked in local results, not translated.
 - A native reader approved the money pages, by name.
 - A visitor and a crawler can reach every version from anywhere.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - Each market has its own numbers and a date to look again.
 
 ## Rules that matter
