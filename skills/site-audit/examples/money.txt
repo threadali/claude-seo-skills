@@ -1,0 +1,3 @@
+https://shop.example/mens-running-shoes/
+https://shop.example/sale/
+https://shop.example/gift-cards/

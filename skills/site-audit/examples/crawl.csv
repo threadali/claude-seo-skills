@@ -1,0 +1,13 @@
+Address,Status Code,Indexability,Meta Robots 1,Title 1,Meta Description 1,H1-1,Word Count,Canonical Link Element 1,Unique Inlinks,Crawl Depth
+https://shop.example/,200,Indexable,,Shop Example running store,Running shoes and kit,Run further,420,https://shop.example/,48,0
+https://shop.example/mens-running-shoes/,200,Indexable,,Mens running shoes,Shop mens running shoes,Mens running shoes,180,https://shop.example/mens-running-shoes/,31,1
+https://shop.example/running-shoes-men/,200,Indexable,,Mens running shoes,,Running shoes for men,95,https://shop.example/running-shoes-men/,1,4
+https://shop.example/mens-running-shoes/?sort=price,200,Non-Indexable,"noindex, follow",Mens running shoes,Shop mens running shoes,Mens running shoes,180,https://shop.example/mens-running-shoes/,12,2
+https://shop.example/trail-shoes/,200,Indexable,,Trail running shoes,Grip for mud and rock,Trail running shoes,510,https://shop.example/trail-shoes/,9,1
+https://shop.example/product/fell-runner-blue/,200,Indexable,,Fell Runner shoe,Light fell shoe,Fell Runner,140,https://shop.example/product/fell-runner-blue/,2,3
+https://shop.example/product/fell-runner-red/,200,Indexable,,Fell Runner shoe,Light fell shoe,Fell Runner,140,https://shop.example/product/fell-runner-red/,2,3
+https://shop.example/product/old-road-shoe/,404,Non-Indexable,,,,,,,6,2
+https://shop.example/sale,301,Non-Indexable,,,,,,,22,1
+https://shop.example/sale/,200,Indexable,,Running shoe sale,Current offers,Sale,260,https://shop.example/sale,22,1
+https://shop.example/blog/how-to-lace-shoes/,200,Indexable,,How to lace running shoes,Six lacing methods,How to lace running shoes,980,https://shop.example/blog/how-to-lace-shoes/,4,2
+https://shop.example/cart/,200,Non-Indexable,noindex,Your cart,,Your cart,20,,48,1

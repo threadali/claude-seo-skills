@@ -1,0 +1,7 @@
+https://shop.example/
+https://shop.example/mens-running-shoes/
+https://shop.example/running-shoes-men/
+https://shop.example/trail-shoes/
+https://shop.example/product/old-road-shoe/
+https://shop.example/sale
+https://shop.example/gift-cards/
