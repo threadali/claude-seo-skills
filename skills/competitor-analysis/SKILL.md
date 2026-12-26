@@ -44,6 +44,9 @@ Live results for who competes. Their public pages and sitemaps for what they hav
 2. Country and city? Default. Main market.
 3. Is there a rival you must not be compared with in public? Default. None. The report is internal.
 
+## Checks along the way
+`references/checks.md` holds the lines to tick in eleven groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to read a rival site in twenty minutes, how to build a keyword gap with no tool, how to find the one reason a page wins, how to tell a real gap from a false one, and how to go around a rival you cannot beat.
+
 ## The method
 
 ### Step 1. Take the competitor set from the results
@@ -131,6 +134,18 @@ For each gap one thing the business can prove that none of them shows. Its own d
 | Brand searches | Rare | People search for it by name |
 | Several sites swap places | Yes | One has held first for years |
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The client's rival hardly appears in search | Keep them in the table, say in how many searches they appeared, and spend the time on the sites that do |
+| A giant holds the first place everywhere | Take it out of the deep work. Look at who ranks fifth to tenth |
+| Two tools disagree about a rival | Use one for the whole comparison and call it an estimate |
+| A rival does well with a tactic that breaks the rules | Report what is seen, with the risk said once. Do not plan to copy it |
+| The best gap has nothing you can add | Park it, and name the proof that would bring it back |
+| The client wants a page "like theirs" | Ask which need their page meets, then plan your own answer to it |
+| You match the best page and still sit below it | Compare links to the two pages and the pages around them before you rewrite |
+| Only two or three results pages could be read | Give the set as "first look" and name no moves yet |
+
 ## Places a quick pass misses
 - Subdomains and second domains owned by one rival. Add them together.
 - Pages that rank but are hidden from the menu, such as landing pages in the sitemap.
@@ -156,6 +171,7 @@ Save as `seo/competitors-<date>.md`, with the raw results in `seo/serp-results-<
 - Every row about a rival has a URL and a date.
 - No number lacks its tool, or it says "not counted".
 - Each move names what the business can add, with an owner.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - At least one thing we already win is listed.
 
 ## Rules that matter
