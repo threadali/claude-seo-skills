@@ -132,7 +132,7 @@ One no means the date moves or the owner accepts it in writing.
 1. Remove the staging password, any sitewide noindex and any robots.txt block. This comes first because one forgotten switch can take the whole site out.
 2. Make the redirects live and test a sample from every section, plus the top fifty pages.
 3. Crawl the new site. No internal link should point at a redirected or old URL.
-4. Submit the new XML sitemap. Keep the old sitemap submitted for a few weeks so the old URLs are recrawled and their redirects are seen.
+4. Submit the new XML sitemap. Google says the old one can go at this point. Keeping it for a few weeks is optional, and gives you a simple count of old URLs still in the index.
 5. For a domain change, verify both domains in Search Console and use its change of address tool.
 6. Confirm analytics and conversion tracking record visits on the new site.
 7. Update the links you control. Business profiles, social profiles, ads, email templates, and the strongest external links by asking the site owners.
@@ -214,9 +214,9 @@ Save the plan as `seo/migration-<domain>.md`, the map as `seo/redirect-map.csv` 
 - Every group in `references/checks.md` that fits the move is ticked with a name and a date, or named as not checked with a reason.
 
 ## Rules that matter
-- Redirects stay for at least a year, ideally for good.
+- Redirects stay for at least a year, ideally for good. Google's guide names one year as the general minimum.
 - A dip of a few weeks is normal while pages are recrawled. A drop still growing after four weeks is a fault to find.
-- Do not remove the old sitemap too soon. It helps crawlers find the redirects.
+- Tell visitors and crawlers the same thing. Redirect, canonical, hreflang and sitemap all name the new address.
 - Do not fix rankings by rewriting pages in week one. Check redirects first.
 
 ## Script
@@ -250,10 +250,10 @@ A map goes to launch only with zero blockers. Here the sizing guide was never re
 Twitter became X, and its web address moved from twitter.com to x.com. Think of all the articles, profiles and printed pages that were written with twitter.com in them. For a move like that the redirects are not a job for launch week. They are part of the product for as long as people click old links. A small firm that renames itself faces the same, with one difference. Nobody will hear about its new name on the news, so redirects, profiles and a line saying "formerly" matter even more.
 
 ## Practical notes
-- The change of address tool is for domain and subdomain moves. It is not for https or for new paths on one domain. It works for a limited time, so keep the redirects far longer.
+- The change of address tool is for domain and subdomain moves. It is not for https, for www against the bare name, or for new paths on one domain. File it for every subdomain that moves, www included, because it moves only the host you name. Its signals run for 180 days, so keep the redirects far longer and pay for the old domain for at least a year. Checked 26 December 2026.
 - Browsers remember 301s. Test in a private window.
 - Hosted builders often have limits on patterns in redirects. Test ten odd addresses early.
-- Large sites move better in sections, with one folder first as a trial.
+- Google advises small and medium sites to move all URLs at once. A large site can move in sections, with one folder first as a trial.
 - Clicks split over two properties after a domain move. Add them together before you report a fall.
 - Friday launches fail on Saturday, when nobody is there.
 

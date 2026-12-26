@@ -13,14 +13,22 @@ import re
 import sys
 from collections import defaultdict
 
-CODE = re.compile(r"^[a-z]{2,3}(-[a-z]{4})?(-[a-z]{2}|-\d{3})?$", re.I)
+# Google reads a two letter language (ISO 639-1), an optional script, and an
+# optional two letter region (ISO 3166-1 Alpha 2). Codes such as es-419 are not supported.
+CODE = re.compile(r"^[a-z]{2}(-[a-z]{4})?(-[a-z]{2})?$", re.I)
 # Values people write by habit that are not valid, with the right one.
 WRONG = {
-    "en-uk": "en-gb", "uk": "en-gb (uk alone means Ukrainian)", "en-eu": "en (there is no code for Europe)",
-    "es-la": "es-419", "en-en": "en", "jp": "ja", "ja-jp-jp": "ja-jp", "cz": "cs", "dk": "da",
-    "se": "sv (se alone means Northern Sami)", "gr": "el", "kr": "ko", "cn": "zh-cn", "zh-ch": "zh-cn",
-    "no-no": "nb-no or no", "en-us-us": "en-us", "ua": "uk", "si": "sl (si alone means Sinhala)",
+    "en-uk": "en-gb", "en-eu": "en (there is no code for Europe)",
+    "es-419": "es, or one code per country (Google does not support 419)",
+    "en-en": "en", "jp": "ja", "ja-jp-jp": "ja-jp", "cz": "cs", "dk": "da",
+    "gr": "el", "cn": "zh-cn or zh-hans", "en-us-us": "en-us", "ua": "uk",
     "en_gb": "en-gb", "en_us": "en-us", "pt_br": "pt-br",
+}
+# Real codes that are often written when another one is meant.
+DOUBT = {
+    "uk": "Ukrainian. For the United Kingdom use en-gb", "se": "Northern Sami. For Swedish use sv",
+    "si": "Sinhala. For Slovenian use sl", "kr": "Kanuri. For Korean use ko",
+    "es-la": "Spanish in Laos. For Latin America use es", "zh-ch": "Chinese in Switzerland. For China use zh-cn or zh-hans",
 }
 
 
@@ -41,6 +49,8 @@ def main():
                 continue
             if code in WRONG:
                 findings.append(("Blocker", page, "hreflang %s is not valid. Use %s" % (code, WRONG[code])))
+            elif code in DOUBT:
+                findings.append(("Minor", page, "hreflang %s means %s" % (code, DOUBT[code])))
             elif not CODE.match(code):
                 findings.append(("Blocker", page, "hreflang %s is not a language code with an optional region" % code))
             if not href.startswith(("http://", "https://")):

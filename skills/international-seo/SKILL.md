@@ -69,7 +69,7 @@ Check demand first. Look at impressions by country in Search Console, then at lo
 For most businesses the answer is subfolders. Choose country domains only when each market has its own budget, team and links, or when law or custom demands it. Whatever you choose, use one pattern for every market.
 
 ### Step 3. Give every version its own URL
-No versions switched by cookie, IP address, browser language or script on one URL. A crawler visits from wherever it runs and may send no language preference, so it could see only one version. Translate the slug where the script allows it, and keep one naming rule.
+No versions switched by cookie, IP address, browser language or script on one URL. Googlebot usually visits from the United States and sends no language preference, so it could see only one version. Translate the slug where the script allows it, and keep one naming rule.
 
 ### Step 4. Localise, do not only translate
 Run `keyword-research` again in each language. Do not translate the list. Then go through the page.
@@ -101,12 +101,12 @@ Run `keyword-research` again in each language. Do not translate the list. Then g
 <link rel="alternate" hreflang="x-default" href="https://example.com/pricing/" />
 ```
 - The language code comes first and is required. The region code is optional and comes second. A region alone is invalid.
-- Use the two letter language code and the two letter country code. The United Kingdom is `gb`, not `uk`. There is no code for a continent, so `en-eu` is invalid.
-- Every page in the set carries the full set, itself included.
+- Use the two letter language code and the two letter country code. The United Kingdom is `gb`, not `uk`. There is no code for a continent, so `en-eu` has no effect, and Google does not support `es-419` for Latin America. Use plain `es` there, or one code for each country.
+- Every page in the set carries the full set, itself included. If a full set is too hard to keep, Google still reads the pairs that point at each other, so link each version both ways with the main one first.
 - Links are returned. If the English page points to the German page, the German page points back, or both links are ignored.
 - `x-default` names the page for everyone the set does not cover, often a language chooser or the global version.
 - Use full URLs with the protocol, pointing at the final address, never at a redirect.
-- A page's canonical points to itself. A canonical that points to another language version tells search engines to drop this one, which cancels the hreflang.
+- A page's canonical points to itself. Google asks for a canonical in the same language. One that points to another language version asks search engines to show that one in place of this one, which works against the hreflang.
 
 Choose one place and use it for every page.
 
@@ -125,12 +125,12 @@ python scripts/check_hreflang.py hreflang.csv
 
 | Fault | Effect | Fix |
 |---|---|---|
-| Invalid code (`en-uk`, `eu`, `at` alone) | Tag ignored | `en-gb`, a language, `de-at` |
+| Invalid code (`en-uk`, `eu`, `at` alone, `es-419`) | The wrong part or the whole tag is ignored | `en-gb`, a language, `de-at`, `es` |
 | No return link | Pair ignored | Same full set on both |
 | Target redirects, 404, noindex | Pair ignored | Final live address |
 | Canonical to another language | This version drops out | Self canonical |
 | No self reference | Set incomplete | Add it |
-| Relative address, or http | May be misread | Full https address |
+| Relative address | Not allowed, the full address is required | Full https address |
 | Two sets that disagree | Unclear | Keep one |
 
 Test ten page groups by hand, across templates and in both directions.
@@ -217,7 +217,7 @@ Save as `seo/international-<domain>-<date>.md`, with the version map as `seo/ver
 - Hreflang does not raise rankings. It swaps which version is shown.
 - Two versions in one language with nearly the same text need real local differences, or one will be folded into the other.
 - Do not create a market folder with nothing local in it.
-- Set the `content-language` signal and the `lang` attribute as well, so that every signal names the same language. Do not rely on hreflang alone for every search engine.
+- Make the visible text plainly one language, menus included. Google reads the language from the text and not from `lang` or the URL. Set `lang` all the same, for screen readers and other tools.
 
 ## Script
 `scripts/check_hreflang.py` checks an export of hreflang tags (page, hreflang value, href). It finds invalid codes such as `en-uk`, pages that do not point to themselves, links that are not returned, pages that do not list every version and a missing `x-default`. It needs Python 3 and nothing else.
@@ -255,7 +255,7 @@ All three are English. Translation software would leave them alone, and two of t
 ## Practical notes
 - Old guides may name a country targeting setting in Search Console. If you cannot find it in the account, do not plan around it.
 - Changes to hreflang need all pages in the set recrawled. Allow several weeks.
-- `zh-hans` and `zh-hant` are valid and name the script. They suit Chinese better than a guess at country.
+- `zh-hans` and `zh-hant` are valid and name the script. They suit Chinese better than a guess at country. A region can follow, as in `zh-hans-us`.
 - To view local results, set the country in the search address or use a testing tool, and turn off personal results. A translated search from home is not the same.
 - Test country rules with a real connection from that country. A changed browser language is not enough.
 

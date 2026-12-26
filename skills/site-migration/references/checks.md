@@ -14,6 +14,7 @@
 - How to test redirects before the switch
 - How to talk about a cut that design wants
 - How to run the launch call
+- Where the search engine facts come from
 
 ## Which groups by kind of move
 | Move | Full | Light |
@@ -105,7 +106,7 @@
 - [ ] **I2 Redirects are live.** Fault. Any A page fails. Fix. Within the hour.
 - [ ] **I3 https on every host.** Fault. A warning on `www` or the old domain. Fix. The old domain needs a certificate as well.
 - [ ] **I4 New crawl.** Fault. Links to old or staging hosts. Fix. Replace.
-- [ ] **I5 New sitemap sent, old one kept.** Fault. Old one gone. Fix. Put it back for some weeks.
+- [ ] **I5 New sitemap sent.** Fault. Only the old one is known. Fix. Submit the new one. The old one may stay for some weeks as a counter, but Google does not need it.
 - [ ] **I6 Buy, book, send.** Fault. Any fails. Fix. The owner decides on the way back.
 - [ ] **I7 Caches were cleared.** Fault. Old pages at some visitors. Fix. CDN too.
 - [ ] **I8 Links under your control.** Profile, social pages, adverts, mail footers. Fault. Old address. Fix. That day.
@@ -170,3 +171,12 @@ Bring three things. The section, the queries it earns, and the clicks. Then offe
 
 ## How to run the launch call
 One person reads the list aloud, one does, one checks. Each line gets a time. Faults go in one table with "now", "today" or "this week". Nobody mends anything that is not in the table. After an hour decide in one sentence. We stay, or we go back. Then meet again at the end of the day and on the next morning.
+
+## Where the search engine facts come from
+Read on 26 December 2026.
+
+| Fact | Source |
+|---|---|
+| Redirects for a year or more, sitemap, chains, all at once or in sections, a few weeks of movement | [Google, site move with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) |
+| What the change of address tool covers, 180 days | [Search Console Help, change of address](https://support.google.com/webmasters/answer/9370220) |
+| Many old URLs sent to the home page | the same site move guide, under irrelevant redirects |

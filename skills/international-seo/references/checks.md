@@ -15,6 +15,7 @@ SKILL.md holds the choices, the tag rules and the score. This file holds the lin
 - How to make two versions in one language truly different
 - How to close or merge a version
 - Questions for the owner, by market
+- Where the search engine facts come from
 
 ## Which groups to run
 | Job | Groups |
@@ -198,3 +199,13 @@ Closing takes a clear yes from the owner. Save a copy of the pages and their num
 5. Who reads our texts before they go live?
 6. Who is our local rival?
 7. What did the last unhappy customer from here complain about?
+
+## Where the search engine facts come from
+Read on 26 December 2026.
+
+| Fact | Source |
+|---|---|
+| Codes, return links, full set, script codes, `x-default`, three places for the tags, no `es-419` | [Google, localized versions](https://developers.google.com/search/docs/specialty/international/localized-versions) |
+| Structures compared, no forced redirects, language read from the text | [Google, multi regional sites](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites) |
+| Where Googlebot visits from | [Google, locale adaptive pages](https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages) |
+| Canonical in the same language | [Google, canonical URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) |
