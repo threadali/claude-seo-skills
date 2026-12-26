@@ -48,7 +48,18 @@ It gives word count, title and meta length, heading order, stock phrases, vague 
 ### Step 2. Read it once as the reader
 Before any scoring, read from top to bottom without stopping and write four lines. What the page told me. Where I got bored. What I still do not know. What I did not believe. These four lines often hold the real verdict.
 
-### Step 3. Grade each part
+### Step 3. Run the line checks, then grade each part
+Work through `references/line-checks.md` first. It holds 92 lines in thirteen groups, from the brief to the leftovers, each with the fault and the fix, and marks which ones are hard fails. Group M has the lines for each type of content. Read in this order, because one kind of reading hides another.
+
+1. **Against the brief,** with the brief open. Group A.
+2. **For meaning,** headings and first sentences only. Groups B and C.
+3. **For proof,** one claim at a time. Groups D and F, together with step 4.
+4. **For numbers,** digits only. Group E.
+5. **For language,** aloud. Group G.
+6. **For parts and the page.** Groups H to K, then L last, on the version that will be published.
+
+Then score.
+
 Every part has hard fails (any one fails it) and checks scored 0, 1 or 2. A part passes with no hard fail, no check at 0, and a total at or above its pass mark. What earns 2, 1 and 0 on each check is written out in `references/graders.md`.
 
 | Part | Checks | Hard fails | Pass |
@@ -133,8 +144,38 @@ After two returns for the same fault, the brief is wrong, not the writer. Reopen
 - Brief notes left in the draft, and `[NEEDS PROOF]` marks that survived.
 - Units, spelling and prices for another country.
 
+- A list numbered one to seven under a heading that says nine.
+- The sentence after a cut claim, which still leans on it.
+- A comparison where one side is priced per month and the other per year.
+- Text in the CMS that is not in the document, such as the excerpt, the category and the sharing text.
+- The last third of the draft. Writers and graders are both tired by then, so grade it first on the second pass.
+
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The draft is well written and one key claim has no proof | Return. Style never pays for proof |
+| The draft breaks the brief and is better for it | Return with "change the brief", and let the person decide |
+| The source is behind a paywall | Ask for a copy of the page. Not seen means not checked |
+| Two good sources disagree | Give both with dates in the text, or leave the point out |
+| The writer says "everyone knows this" | Then a source is easy to find. Ask for it |
+| Every part is at its pass mark and only style points at 1 are left | Publish ready, with the list attached. Do not hold a sound page for taste |
+| The owner wants it live today with a failed claim | Offer the version with that claim removed. It is often a two minute edit |
+| You cannot tell whether a line is copied | Quote it, show the closest match, and ask the writer where it came from |
+
 ## How to write a fix
 Say where, what is wrong and the new text. "Line 7. Generic opener. Replace with the answer from field 19 of the brief." Never "improve the intro". Order fixes by hard fails, failed claims, checks at 0, then checks at 1. Mark each with its effort, minutes or hours, and who can do it.
+
+```
+Weak   The evidence section needs work.
+Good   D4, line 41. "Heat pumps cut bills by a third." The source covers homes that
+       replaced electric heating only. Replace with "In homes that heated with
+       electricity before, the study found bills about a third lower [link, year]."
+       5 minutes, writer.
+```
+
+The figure above is illustrative. When a fault appears more than three times, write it once, give two examples and the line numbers of the rest. A writer who gets forty notes fixes the easy ones, so put the three that decide the verdict on top.
+
+**Regrade.** Read the changed parts and the sentences next to them, run the script again, and repeat groups E and L on the whole draft, because edits create new clashes. Keep the old scores beside the new ones.
 
 ## Output
 Save as `seo/qa-<slug>-<date>.md`. The score sheets are tables. The verdict and notes are short bullets.
@@ -143,9 +184,12 @@ Save as `seo/qa-<slug>-<date>.md`. The score sheets are tables. The verdict and 
 3. Evidence list. Claim, proof, result.
 4. Comparison with ranking pages, or "not compared" and why.
 5. Fix list in order, with effort.
-6. Limits.
+6. Lines not checked, then limits.
+
+The writer gets items 1, 2 and 5. The person who approves gets item 1, open proof with names and dates, and any claim that carries legal or safety risk.
 
 ## QA is done when
+- Every line check that fits this type of content is marked, and no line marked HF has failed.
 - Every part on the page has a score, and every score under 2 has a quoted line and a fix.
 - Every claim is matched or failed, and every source link was opened.
 - The comparison was made or marked as not made.
