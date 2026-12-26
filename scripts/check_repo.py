@@ -101,6 +101,7 @@ for name in skills:
 # Run every script on the sample data that ships with it. Exit code 1 means the
 # script found blockers in the sample, which is what the samples are for.
 SMOKE = {
+    "competitor-analysis/scripts/serp_share.py": ["examples/results.csv", "--me", "myshop.example"],
     "on-page-seo/scripts/page_elements.py": ["examples/page.html", "--query", "correct standing desk height", "--compare", "examples/rival-1.html", "examples/rival-2.html"],
     "content-qa/scripts/check_draft.py": ["examples/draft.md", "--query", "how long do solar panels last"],
     "topical-map/scripts/check_map.py": ["examples/topical-map.csv"],
