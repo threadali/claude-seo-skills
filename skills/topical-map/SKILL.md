@@ -222,15 +222,15 @@ Left out. "DIY solar battery" (the business does not sell parts) and "solar batt
 Three of the six rows are fixes to pages that exist, and they are phase 1. That is normal.
 
 ## Illustration
-How the border and pillar tests work, using a shop that sells LEGO sets second hand. The shop is made up. LEGO is used because everyone knows it.
+How the border and pillar tests work, using a made up shop that sells second hand film cameras. The verdicts are assumed, since no results were read.
 
 | Group | Ring | Fate | Why |
 |---|---|---|---|
-| used lego sets | Core | New pillar | It is what the shop sells |
-| how to clean used lego | Near | New, supporting | A buyer needs it, and the shop does it every day and can show it |
-| how to check a used set is complete | Near | New, supporting | The shop can add its own checklist |
-| lego set number lookup | Near | Section | Same reader, and official lookups already rank |
-| history of the lego company | Outside | Leave out | No purchase near it, and an encyclopaedia answers it better |
+| used film cameras | Core | New pillar | It is what the shop sells |
+| how to clean an old camera | Near | New, supporting | A buyer needs it, and the shop does it every day and can show it |
+| how to test a used camera before buying | Near | New, supporting | The shop can add its own checklist |
+| camera serial number lookup | Near | Section | Same reader, and collectors' lookups are likely to rank already |
+| history of photography | Outside | Leave out | No purchase near it, and an encyclopaedia answers it better |
 
 ## Practical notes
 - A count of articles "a niche needs" is not a real number. The map is long enough when the core ring is covered.

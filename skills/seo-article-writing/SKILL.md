@@ -212,7 +212,7 @@ Links. 2 of 2 planned links placed with their anchors.
 ```
 
 ## Illustration
-One section opening about a product everyone knows, Post-it Notes, for the heading "Why do sticky notes fall off?" It shows tone only. Nothing here about the glue has been sourced, so the ready version gives a test the reader can run and marks the gap.
+One section opening for a made up maker of sticky notes, under the heading "Why do sticky notes fall off?" It shows tone only. Nothing here about the glue has been sourced, so the ready version gives a test the reader can run and marks the gap.
 
 | Version | Text | Problem |
 |---|---|---|

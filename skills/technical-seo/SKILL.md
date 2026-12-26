@@ -296,7 +296,7 @@ The finding as it goes into the report.
 | `/running-shoes/?color=` and `&size=` | noindex together with a canonical to the category | The two tags ask for different things. The canonical asks for the page to be folded into the category, and the noindex removes it from search | Nobody searches for blue in size 9 as a page, so keep the noindex, make the canonical point to the URL itself and leave the filter out of the sitemap | Blocker |
 
 ## Illustration
-Amazon is a familiar case of filters at scale. A single category can be narrowed by brand, price, rating, size and seller, so the possible combinations run far past the number of products. The lesson for a smaller shop is the decision in step 6, applied to a made up shoe store. "Waterproof hiking boots" is something people type, so it earns a clean page with its own text. "Waterproof hiking boots, size 9, under 80, sorted by rating" is a useful view for one visitor and should never be a link a crawler can follow. Nothing here describes how Amazon sets its own rules.
+Filters grow faster than products. Take a made up shoe store with 300 boots. Ten brands, six price bands, five ratings and twelve sizes already allow 3,600 combinations, before anyone sorts the list. The decision in step 6 keeps that in hand. "Waterproof hiking boots" is something people type, so it earns a clean page with its own text. "Waterproof hiking boots, size 9, under 80, sorted by rating" is a useful view for one visitor and should never be a link a crawler can follow.
 
 ## Practical notes
 - The URL Inspection API allows 2,000 checks a day for each property. Plan a sample of every template within it.

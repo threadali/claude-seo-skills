@@ -207,7 +207,7 @@ Could not read. One forum that needs a login.
 Limits. Matching is word based. View counts were available for video only. No log of past posts was supplied, so the list is unchecked against what was already published.
 
 ## Illustration
-One event, three brands. Imagine WhatsApp has a long outage today. It is an illustration and not news.
+One event, three brands. Imagine a big chat app has a long outage today. It is an illustration and not news.
 
 | Brand | Verdict | Reason |
 |---|---|---|

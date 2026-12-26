@@ -220,7 +220,7 @@ One file, `seo/brief-<slug>.md`, in the fixed numbered fields of `references/bri
 A filled brief for "how long do solar batteries last" is in `references/example-brief.md`. Three things in it are worth copying. The answer is written before the article is (field 19). Each claim names its proof and whether you already hold it (field 14). The two sections no ranking page has are marked "ours only" in the structure (field 11).
 
 ## Illustration
-Angles for a camping shop briefing "how to clean a cast iron skillet", with Lodge as the pan everyone knows. No results were read for this, so the obvious angle is marked as assumed.
+Angles for a camping shop briefing "how to clean a cast iron skillet", for a pan it stocks from a made up maker, Ironbark. No results were read for this, so the obvious angle is marked as assumed.
 
 | Angle | Adds | Proof it needs | Verdict |
 |---|---|---|---|

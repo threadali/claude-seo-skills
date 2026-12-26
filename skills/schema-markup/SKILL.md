@@ -229,12 +229,12 @@ The corrected offer.
 The parse error in block 2 was a comma after the last property. One stray comma removes the whole block, so parse errors are always fixed first.
 
 ## Illustration
-Entities for a shop that sells LEGO sets, to show who is who. The shop is made up.
+Entities for a shop that sells building sets from another maker, to show who is who. The shop and the maker, Blockwell, are made up.
 
 | Thing | Type | Why |
 |---|---|---|
 | The shop | `OnlineStore`, with `@id` `https://bricks.example/#organization` | It is the seller |
-| The LEGO Group | `Brand` named "LEGO" inside each Product | It makes the sets. The shop must not claim to be it |
+| Blockwell | `Brand` named "Blockwell" inside each Product | It makes the sets. The shop must not claim to be it |
 | One set | `Product` with the set number as `mpn` | The number is printed on the box, so it is visible and true |
 | The price | `Offer` with `seller` pointing to the shop's `@id` | This shop's price, not the maker's |
 

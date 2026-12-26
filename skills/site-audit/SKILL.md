@@ -262,10 +262,10 @@ The top of the action list.
 Limits. Layers 5 and 6 were not checked (`skipped: no backlink export`, `skipped: no field data`). The crawl did not render scripts. Crawl from the 2nd, Search Console for the 28 days before it.
 
 ## Illustration
-How the type table changes an audit, using two brands everyone knows. No audit was run and nothing here is a finding.
+How the type table changes an audit, using two made up sites.
 
-- **IKEA** sells online in many countries, so it is a shop and a multi country site at once. The audit would start with filters on large categories, products sold in one market but not another, and whether each country version points at itself. Store pages add a local layer.
-- **Wikipedia** has no money pages at all. The same method would weight internal links, duplicate subjects and redirects, and skip conversion checks. Marking it down for missing Product data would be a tool warning, not a finding.
+- **Oakrow Furniture** sells online in nine countries, so it is a shop and a multi country site at once. The audit starts with filters on large categories, products sold in one market but not another, and whether each country version points at itself. Its showroom pages add a local layer.
+- **The Pond Life Encyclopaedia** is run by volunteers and has no money pages at all. The same method weights internal links, duplicate subjects and redirects, and skips conversion checks. Marking it down for missing Product data would be a tool warning, not a finding.
 
 ## Practical notes
 - The Search Console screen exports at most 1,000 rows per table. For more, filter by folder and export each part, or use the API.

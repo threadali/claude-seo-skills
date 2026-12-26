@@ -247,7 +247,7 @@ Rows 14. Blockers 6. Major 3. Minor 1.
 A map goes to launch only with zero blockers. Here the sizing guide was never rebuilt on the new site, so either build it or pick a real target before the day.
 
 ## Illustration
-Twitter became X, and its web address moved from twitter.com to x.com. Think of all the articles, profiles and printed pages that were written with twitter.com in them. For a move like that the redirects are not a job for launch week. They are part of the product for as long as people click old links. A small firm that renames itself faces the same, with one difference. Nobody will hear about its new name on the news, so redirects, profiles and a line saying "formerly" matter even more.
+Picture a made up firm, Harrow Lane Kitchens, that becomes Northlight Kitchens and moves to a new domain. Its old address sits in magazine articles, on supplier pages, on vans and in ten years of quotes sent as PDF. For a move like that the redirects are not a job for launch week. They are part of the business for as long as people use the old links. Nobody will hear about the new name on the news, so redirects, profiles and a line saying "formerly Harrow Lane Kitchens" do the telling.
 
 ## Practical notes
 - The change of address tool is for domain and subdomain moves. It is not for https, for www against the bare name, or for new paths on one domain. File it for every subdomain that moves, www included, because it moves only the host you name. Its signals run for 180 days, so keep the redirects far longer and pay for the old domain for at least a year. Checked 26 December 2026.

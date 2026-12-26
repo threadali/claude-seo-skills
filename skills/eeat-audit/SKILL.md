@@ -217,10 +217,10 @@ A personal finance blog, one article sampled, strict bar because the subject is 
 Verdict. Strict bar, and trust is the weakest part. The reader cannot tell who is behind the advice, the numbers are out of date and the commission is hidden. Fix ownership, disclosure and the wrong tax limits this week, before any work on authority.
 
 ## Illustration
-Two well known sites earn trust in different ways, and neither depends on an author box alone.
+Two made up sites earn trust in different ways, and neither depends on an author box alone.
 
-- **Wikipedia** articles have no named author, which would fail a simple checklist. Trust comes from sources beside each claim, a public history of every edit and open discussion of disputes.
-- **Mayo Clinic** publishes health information under the name of a hospital people know. Trust starts with who is speaking.
+- **The Pond Life Encyclopaedia** has no named author on its articles, which would fail a simple checklist. Trust comes from sources beside each claim, a public history of every edit and open discussion of disputes.
+- **St Brannoc's Hospital** publishes health information under the name of a hospital its patients know. Trust starts with who is speaking.
 
 A supplement shop has neither the open record nor the hospital, so it needs a named, qualified reviewer, first sources and a clear owner. Copying the look of either site would not give it their reasons to be believed.
 

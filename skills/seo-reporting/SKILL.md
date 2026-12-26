@@ -205,7 +205,7 @@ Summary. Organic quote requests rose from 96 to 118, up 23 percent, and this is 
 Notes. 28 days ending on the last Sunday of the month against the 28 days before. Clicks from Search Console, quote requests from analytics, organic only. Brand means searches with the company name.
 
 ## Illustration
-Two ways to report the same made up month for an ice cream maker. Ben & Jerry's is a name people know, so picture a brand like it. All numbers are illustrative.
+Two ways to report the same month for a made up ice cream maker, Three Cows. All numbers are illustrative.
 
 - **Misleading.** "Organic traffic grew 40 percent from May to June." True, and mostly the weather.
 - **Useful.** "Organic traffic grew 40 percent from May to June, as it does each year. Against last June it grew 6 percent. Recipe pages brought all of that. Shop finder visits, which is the goal, were flat."

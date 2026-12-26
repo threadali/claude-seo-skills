@@ -212,12 +212,12 @@ Left for later. New articles (coverage is not the problem) and outreach for link
 Range. The 60 category searches hold 88,000 impressions a month at an average position of 9. The site's own click rate is 4.1 percent in positions 3 to 5 and 1.2 percent where these searches sit now, so the full gain is 88,000 x 2.9 percent, about 2,550 clicks a month. Low 850 (a third of the pages move), likely 1,700 (two thirds), high 2,550 (nearly all). At 0.8 orders per 100 visits that is 7, 14 or 20 more orders a month, against a gap of 50. This plan alone does not reach 120 orders. Say so, and plan the second 90 days around coverage of comparison searches.
 
 ## Illustration
-Saying no, shown with a small bicycle shop that wants to "beat Amazon". Amazon is used only because everyone knows it.
+Saying no, shown with a made up bicycle shop that wants to "beat the giant online stores".
 
 | Option | Verdict | Reason |
 |---|---|---|
 | Rank for "bike" and "bike helmet" | Not now | Broad searches held by very large sites, and the visitor may live anywhere |
-| Pages for repairs, fittings and servicing in its own town | Lever 1 | It sells them, the giant does not, and buyers are near |
+| Pages for repairs, fittings and servicing in its own town | Lever 1 | It sells them, an online store cannot, and buyers are near |
 | Fitting guides with its own photos and measurements | Lever 2 | The shop measures riders every day and can prove it |
 | Sixty general cycling articles | Not now | No hours, and nothing the shop would add |
 

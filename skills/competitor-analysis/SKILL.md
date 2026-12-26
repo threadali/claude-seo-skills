@@ -204,7 +204,7 @@ The real competition for most searches is a review site and a forum, not the two
 Three moves. Build the height calculator (the rival's is the only one and earns its links). Publish a wobble test with measurements nobody else has. Add reviews and a buying guide to the category pages to match the retailer.
 
 ## Illustration
-Coca-Cola and Pepsi are the textbook business rivals. In search they are not each other's main problem. Someone searching for "coca cola" wants Coca-Cola, and someone searching for "how much sugar is in a can of cola" is likely to meet health bodies, publishers and nutrition tables. A drinks company studying only its famous rival would miss the sites that actually answer its customers' questions. Check the live results before naming them.
+Two made up drinks firms, Redbarn Cola and Kestrel Cola, fight for the same shelf. In search they are not each other's main problem. Someone who types "redbarn cola" wants Redbarn, and someone who types "how much sugar is in a can of cola" is likely to meet health bodies, publishers and nutrition tables. If Redbarn studies only Kestrel, it misses the sites that answer its customers' questions. Check the live results before naming them.
 
 ## Practical notes
 - Turn off personal results and set the country. A signed in browser flatters sites you visit.
