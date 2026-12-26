@@ -200,7 +200,7 @@ Ask "why did my organic traffic drop" and give it two Search Console exports. Th
 
 ### How were the skills tested?
 
-Every skill has a test case with pass marks in its `evals` folder and a file of five requests that should load it and three that should not. All 200 trigger phrases route to the right skill in a description only routing test. The skills were made deeper after that test and the test cases have not been scored again since. Every script was run on the sample data that ships with it. `python scripts/check_repo.py` checks the whole repo.
+Every skill has a test case with pass marks in its `evals` folder and a file of five requests that should load it and three that should not. In the latest description only routing test (26 December 2026) 199 of the 200 trigger phrases went to the right skill. The skills were made deeper after the test cases were last scored, and those have not been scored again since. Every script was run on the sample data that ships with it. `python scripts/check_repo.py` checks the whole repo.
 
 ### Will it change or publish anything on my site?
 
