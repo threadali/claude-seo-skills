@@ -46,6 +46,9 @@ The live site for what exists. Search Console for what already earns impressions
 | Backlink export | Which pages must not be lost | skipped: check links before any merge |
 | Call and support notes | Signals with no volume | skipped |
 
+## Checks along the way
+`references/checks.md` holds 74 lines in twelve groups that follow the steps, each with the fault and the fix. Tick A and B before you draw borders, C to F while you give fates, G to J while you build the tree, K and L last. It also has the form for the border line, how to run a merge without losing anything, five ways to find gaps, and how to run the review.
+
 ## The method
 
 ### Step 1. Take the inventory
@@ -156,6 +159,18 @@ Fix every fault. Then go through the map row by row. The person marks each one y
 - Winners. A page that works needs a "keep" row, or a later merge may damage it.
 - The end of the journey. Setup, care, faults, returns.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The owner wants a subject far outside the border | Show which core rows it would push back. If they still want it, one row, marked "owner's choice" |
+| Two pages clash and both earn money | Keep both for now. Give each its own query in title, heading and anchors, and look again in eight weeks |
+| A big rival owns the main query | Keep the pillar if it is what is sold. Expect the narrower rows to earn first and say so |
+| Many questions, no volume anywhere | Build the branch from signals, start with three rows, and let impressions decide on the rest |
+| An old page ranks for something you do not sell | Keep it, add one honest link, and do not build a branch on it |
+| The team can only do two pages a month | Two good fixes. Cut the map to what fits in a year and list the rest as gaps |
+| A category page and a guide both fit as pillar | The page where the sale happens, unless the results show only guides |
+| The numbers from two tools differ widely | Use one tool for the order, and say which |
+
 ## Output
 The map is a table, saved as `seo/topical-map-<date>.csv` with one row per page.
 
@@ -182,6 +197,7 @@ The summary above it is short bullets. The one line border of the subject. Pages
 - Each merge names the survivor and what moves into it.
 - Phase 1 holds fixes, unless the site is new.
 - Missing volume says "not counted".
+- Every line in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
 
 Look at the map again every quarter. Move rows by what Search Console shows, and add the queries that new pages attract without answering.
 
