@@ -229,11 +229,11 @@ Quality bar. A page exists only when it has the pay rules and a customer count o
 | Later | Any industry that reaches the bar | Same gate. Pages with no impressions after 90 days are improved or removed |
 
 ## Illustration
-Zapier's integration pages are the example most often named. The pattern is one app joined to another. What makes such a page worth having is that the connection really exists, with its own triggers and actions that a visitor can switch on there. Take that away and "connect A with B" would be two logos and a sentence. So ask of your own pattern. What can a visitor do on this page that they cannot do on its neighbour?
+Zapier, which joins apps to each other, is a handy example. No page was read for this. The pattern is one app joined to another. Such a page is worth having when the connection really exists and the visitor can see what it does and switch it on. Take that away and "connect A with B" would be two logos and a sentence. So ask of your own pattern. What can a visitor do on this page that they cannot do on its neighbour?
 
 ## Practical notes
 - "Crawled, currently not indexed" across a new set is the clearest early warning. Do not answer it with more pages.
-- Indexing of a set often rises, then falls some weeks later. Judge the batch at week four and again at week eight.
+- Indexing of a set can rise, then fall some weeks later. Judge the batch at week four and again at week eight.
 - Text generated for each row tends to share one skeleton. Sort all openings in a sheet and read down the column.
 - Good sets earn links to the hub, so make the hub worth citing.
 - Keep the generator able to rebuild every page. Fixes by hand get lost at the next run.

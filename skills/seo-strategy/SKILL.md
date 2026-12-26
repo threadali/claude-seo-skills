@@ -7,7 +7,7 @@ metadata:
 
 # SEO strategy
 
-A strategy is a choice of what to do first and what to leave alone. Most SEO plans fail by doing a little of everything. This one finds the single thing holding the site back, puts the first 90 days on it, and says in advance how you will know it worked.
+A strategy is a choice of what to do first and what to leave alone. A plan that does a little of everything is easy to write and hard to see working. This one finds the single thing holding the site back, puts the first 90 days on it, and says in advance how you will know it worked.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
@@ -87,7 +87,7 @@ One of the four holds the site back more than the others. Name it with evidence,
 | Quality | Has the pages, but they lose | Many searches in positions 5 to 30, impressions without clicks, thin or dated pages, two pages on one search | `on-page-seo`, `content-refresh`, `eeat-audit`, `internal-linking` |
 | Authority | Has good pages on a site nobody vouches for | Pages match or beat the ranking ones but sit below them, far fewer referring domains than every competitor, a new domain | `link-building`, original data, `local-seo` for local trust |
 
-Check them in this order. Access comes first because nothing else counts on a page that is not indexed. Authority comes last because it is the slowest and dearest to move, and many sites blame it when the real fault is quality.
+Check them in this order. Access comes first because nothing else counts on a page that is not indexed. Authority comes last because it is the slowest and dearest to move, and it is easy to blame when the real fault is quality.
 
 Score each from 0 (no sign) to 3 (clear in the data), then use the order above to break ties.
 
@@ -225,9 +225,9 @@ The constraint here is coverage. The shop has no page for the services people ne
 
 ## Practical notes
 - Owners remember one number. Put the range in the first sentence so that is the one they remember.
-- Developer time is nearly always the scarce part. Put those tasks in week 1, not week 6.
+- Developer time is often the scarce part. Put those tasks in week 1, not week 6.
 - A plan in a task tool gets done. A plan in a document gets admired.
-- Forecasts from tool volumes run high because they count searches that never click.
+- Forecasts from tool volumes can run high, since not every search ends in a click.
 
 ## Hand over to
 Each lever names its skill. `technical-seo`, `keyword-research`, `topical-map`, `on-page-seo`, `content-refresh`, `internal-linking`, `link-building`. `site-audit` and `competitor-analysis` supply the baseline. `seo-reporting` tracks the KPI table each month. Give each one the strategy file and its own rows.

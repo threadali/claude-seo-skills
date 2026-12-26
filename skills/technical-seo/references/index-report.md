@@ -36,4 +36,4 @@ Statuses as they appear in the Search Console page indexing report. Check three 
 | Submitted pages are fine, all the trouble is in "all known pages" | Mostly normal. Look for waste URLs only |
 
 ## After the fix
-Press validate once per reason. Validation can take weeks and stops at the first URL that still fails. The indexed count for the template's own sitemap file is the clearer measure.
+Press validate once per reason. Validation can take weeks and may end early when a URL still fails. The indexed count for the template's own sitemap file is the clearer measure.

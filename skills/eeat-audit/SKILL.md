@@ -225,10 +225,10 @@ Two well known sites earn trust in different ways, and neither depends on an aut
 A supplement shop has neither the open record nor the hospital, so it needs a named, qualified reviewer, first sources and a clear owner. Copying the look of either site would not give it their reasons to be believed.
 
 ## Practical notes
-- The search engine's rater guidelines are public. They describe what good looks like. Raters do not change the rank of a single page.
+- The search engine's rater guidelines are public. Read them for what good looks like, not as a list of ranking factors.
 - Register searches fail on maiden names and spellings. Ask before you write "not found".
 - An honest "written by our support team from 300 real tickets" beats an invented expert.
-- Changes here show slowly, often after a broad update, so measure trust fixes by completion and not by rankings in week two.
+- Changes here tend to show slowly, so measure trust fixes by completion and not by rankings in week two.
 
 ## Hand over to
 `content-refresh` with pages whose facts are old. `content-brief` with the evidence gaps. `schema-markup` for Person and Organization data. `link-building` for authority through original data. `local-seo` for reviews of a local business. `content-qa` keeps new drafts to the same bar.

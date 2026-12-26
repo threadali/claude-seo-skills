@@ -73,7 +73,7 @@ Rule of thumb. Aim for at least 10 sources each in social, community, forum, com
 - **Wikipedia.** The Wikimedia REST search and 30 day page views (official API paths).
 - **YouTube.** The channel's public feed (`https://www.youtube.com/feeds/videos.xml?channel_id=<id>`), view counts, and comments read through an approved read-only route.
 - **Competitors.** Their sitemap sorted by last modified, their blog feed, and their top posts by views. An item is "proven" only when its views are above 1.5 times that competitor's median.
-- **Reddit.** Reddit's own addresses are blocked by robots.txt for plain fetching. Use an official or approved read-only route, the owner's pasted posts or links, or DuckDuckGo with `site:reddit.com` for titles only. Say which route you used.
+- **Reddit.** Do not fetch Reddit's pages with a script. Read its robots.txt and terms first. Use an official or approved read-only route, the owner's pasted posts or links, or DuckDuckGo with `site:reddit.com` for titles only. Say which route you used.
 - **X, LinkedIn, Quora, Facebook, TikTok, Instagram.** Read only after the owner has accepted the risk for that platform in writing, one public page per request, and stop at any login wall. Otherwise use the owner's pasted posts.
 - **Review sites.** Public review pages through search results. Sort by low ratings for pains and by 5 star for the jobs people hire the product for.
 
@@ -213,7 +213,7 @@ Queries for a shop that sells Nintendo Switch accessories, to show how the word 
 - Autocomplete differs by country and language, so set both.
 - Reposts carry the date of the repost. Open the original.
 - Counts on a new thread rise for a day. Note the hour you read them.
-- Some feeds show only the last ten items, so a weekly read misses some.
+- Some feeds show only the newest items, so a weekly read can miss some.
 
 ## Hand over to
 `topic-research` with the candidates and the main topics. `keyword-research` with autocomplete and question lists. `competitor-analysis` for a full look at rivals.

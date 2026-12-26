@@ -101,7 +101,7 @@ Bots do not click, scroll or accept cookies. Anything that needs one of those is
 - Listed in robots.txt and submitted in Search Console.
 - Only 200, canonical, indexable URLs. Up to 50,000 URLs and 50 MB uncompressed in each file.
 - One file per template (products, categories, articles), so the report shows the index rate per template.
-- `lastmod` is the date of a real change. Google ignores `priority` and `changefreq`.
+- `lastmod` is the date of a real change. Spend no time on `priority` and `changefreq`.
 - Compare submitted with indexed for each file. Ideally over about 90 percent for money templates. A low rate in one file tells you which template has the problem. Treat this as a signal, not a law.
 
 ### Step 5. Put every URL in one bucket
@@ -136,7 +136,7 @@ Canonical is a hint that Google can ignore. noindex is obeyed once read. A block
 - Temporary moves use 302 or 307. One older than about six months is probably permanent.
 - Request a made up URL. It must return 404. A 200 or a jump to the home page creates soft 404s.
 - Test five discontinued products, five deleted posts and the empty state of a category.
-- 5xx and 429 responses slow Google's crawling down. Find the hour and the cause before anything else.
+- Repeated 5xx and 429 responses can slow crawling down. Find the hour and the cause before anything else.
 - For planned downtime serve 503 for hours, not days.
 
 ### Step 8. Check the host
@@ -149,7 +149,7 @@ From 30 days of verified bot hits count the share spent on 200 canonical pages, 
 
 ### Step 10. Bots, pings and recrawl
 - Report which AI crawlers robots.txt and the firewall allow. Search bots and training bots have different names, so the owner can allow one and refuse the other.
-- Set up IndexNow on publish, update and delete for Bing and the other engines that use it. Google does not.
+- Set up IndexNow on publish, update and delete for Bing and the other engines that use it. Do not count on it for Google.
 - After a fix, request indexing for up to about ten key URLs by hand, resubmit the sitemap, and press validate in the report. Then wait.
 
 ## Places a quick pass misses
@@ -158,7 +158,7 @@ From 30 days of verified bot hits count the share spent on 200 canonical pages, 
 - A second canonical added by a plugin or tag manager.
 - robots.txt on subdomains and on the file host for images and scripts. Each host has its own.
 - Pages that return 200 with an error message in the text.
-- Geo or language redirects that send every bot to one country, because most Google crawling comes from the United States.
+- Geo or language redirects that send every bot to the version of the country it crawls from, so the others are never seen.
 - A CDN that serves an old robots.txt or an old noindex after the fix.
 - Links that exist only in the mobile menu, or only in the desktop one.
 - A canonical or noindex that sits in the body, because a stray tag closed the head early.
@@ -263,7 +263,7 @@ Undo       how to go back
 - Do not sell crawl budget work to a fifty page site.
 - Keep each HTML file and each resource under 2 MB, with the main content and key tags early in the file. Google documents a fetch limit per file, so check its current value for very large pages.
 - Links must be plain `<a href>` elements.
-- "Crawled, currently not indexed" is most often about the page's worth or a duplicate, not about a technical switch.
+- For "Crawled, currently not indexed" look at the page's worth and at duplicates before you look for a technical switch.
 
 ## Script
 `scripts/check_page.py` checks one URL from the raw HTML. It follows the redirects one hop at a time, reads robots.txt, the `X-Robots-Tag` header, the meta robots tag, the canonical, the title, the H1 count and hreflang, and flags signals that disagree. It needs Python 3 and nothing else. With `--html` it reads a saved file and does not touch the network, which lets you check a rendered copy saved from the browser.
@@ -298,11 +298,11 @@ The finding as it goes into the report.
 Amazon is a familiar case of filters at scale. A single category can be narrowed by brand, price, rating, size and seller, so the possible combinations run far past the number of products. The lesson for a smaller shop is the decision in step 6, applied to a made up shoe store. "Waterproof hiking boots" is something people type, so it earns a clean page with its own text. "Waterproof hiking boots, size 9, under 80, sorted by rating" is a useful view for one visitor and should never be a link a crawler can follow. Nothing here describes how Amazon sets its own rules.
 
 ## Practical notes
-- The URL Inspection API allows 2,000 checks a day per property, which is enough to sample every template.
-- Google caches robots.txt for up to about 24 hours. Test the live file, then allow a day.
-- The removals tool hides a URL for about six months. It does not delete anything, so pair it with a noindex, a 404 or a login.
-- Google ignores `Crawl-delay`, and has not used `rel="next"` and `rel="prev"` for indexing since 2019.
-- A noindex page that stays that way for a long time gets crawled less, so links on it should not be the only path to other pages.
+- The URL Inspection API has a daily limit for each property. Look up the current one, then plan a sample of every template within it.
+- A search engine may work from a stored copy of robots.txt for a while. Test the live file, then allow a day.
+- The removals tool hides a URL for a limited time. It does not delete anything, so pair it with a noindex, a 404 or a login.
+- Do not rely on `Crawl-delay` to slow a search bot, or on `rel="next"` and `rel="prev"` to join a list. Use server capacity for the first and plain links for the second.
+- A page that stays noindex may be crawled less over time, so links on it should not be the only path to other pages.
 - Report counts lag by several days. Compare dates before saying a fix did not work.
 
 ## Hand over to

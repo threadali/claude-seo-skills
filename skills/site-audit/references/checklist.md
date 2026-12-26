@@ -105,7 +105,7 @@ Mark each line pass, fail or not checked. A fail becomes a finding with a URL an
 | Tap targets | Easy to hit, with space around them | Links touching each other | Add padding |
 | Path to the goal | Few steps, no surprises | A forced account, hidden costs | Report it as a business finding |
 
-The metric limits are the ones published on web.dev for Core Web Vitals, with INP in place of FID since March 2024. Check them there before a formal report.
+The metric limits are the ones published on web.dev for Core Web Vitals, with INP as the measure of response. Check them there before a formal report.
 
 ## 7. AI answer readiness
 

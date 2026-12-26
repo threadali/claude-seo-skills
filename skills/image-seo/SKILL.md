@@ -7,7 +7,7 @@ metadata:
 
 # Image SEO
 
-Images earn traffic in two ways. They rank in image search, and they decide how fast the page loads and how it looks in results. Both come from the same handful of settings, and most sites get them wrong on every upload because nobody owns them.
+Images earn traffic in two ways. They rank in image search, and they decide how fast the page loads and how it looks in results. Both come from the same handful of settings, and they go wrong on every upload when nobody owns them.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
@@ -244,11 +244,11 @@ Alt text depends on the page, not only on the picture. Take one photo of the Eif
 | Camera shop, low light lens | "Night photo of the Eiffel Tower with sharp lights and little grain" | The quality is the point |
 | Decoration behind a newsletter form | Empty | It adds nothing |
 
-Permission is a separate question. The lighting display at night is claimed as protected work, so check the rules before commercial use.
+Permission is a separate question. Buildings, artworks and light displays can be protected, so check the rules for the place before commercial use.
 
 ## Practical notes
 - Automated alt text is a fair first draft for simple photos and poor on products. It will not know the model name.
-- AVIF is usually smaller than WebP but slower to make. Either is a large step from old JPEG files.
+- Compare AVIF and WebP on five of your own photos before you choose. Look at weight, at the picture at full size, and at how long the files take to make.
 - Quality around 75 to 85 is a sensible place to start for photos. Judge by eye at full size.
 - Many CMS tools already create sizes. Check what is served before you build another system.
 - Image results change slowly, so allow weeks.

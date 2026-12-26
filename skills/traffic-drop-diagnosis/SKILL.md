@@ -55,7 +55,7 @@ Search Console first, because it measures search itself. Then the site's release
 | Down | Down by a like amount | Real |
 | Flat | Down | Tracking. Tag removed, consent banner, channel rule, script error. Stop and fix measurement |
 | Down | Flat | Check property (www, http, subfolder), filters and dates. Then look at whether another channel is mislabelled |
-| Impressions down sharply, clicks flat | Flat | A change in how impressions are counted. In September 2025 many sites saw this when result pages of 100 stopped being available to tools |
+| Impressions down sharply, clicks flat | Flat | A change in how impressions are counted, or in what rank tools and bots load. Look for a note from the engine or the tool on that date |
 
 ### Step 2. Find the day
 Plot daily clicks for 16 months. Mark the first day under the normal range for that weekday. Then name the shape.
@@ -228,11 +228,11 @@ How to read it. The blog held, so this is not a site wide update. Two money page
 ## Illustration
 Two everyday brands show why the season check comes before anything else. No data was read.
 
-- A shop that sells **Christmas** decorations loses most of its search clicks every January. Position holds, impressions fall. Compared with December it is a disaster, compared with last January it is normal.
-- A retailer of **Olympic Games** souvenirs sees demand rise and vanish on a cycle of years, so even last year is the wrong comparison. Use the trend of demand itself, and judge the site by position.
+- A shop that sells **Christmas** decorations can expect to lose most of its search clicks every January. Position holds, impressions fall. Compared with December it is a disaster, compared with last January it is normal.
+- A retailer of **Olympic Games** souvenirs can expect demand to rise and vanish on a cycle of years, so even last year is the wrong comparison. Use the trend of demand itself, and judge the site by position.
 
 ## Practical notes
-- Search Console days run on Pacific time, so a release late in the evening elsewhere can appear on the day before.
+- Search Console days may not follow your own clock, so a release late in the evening can appear on another day. Allow a day either side.
 - The page table and the query table do not add up to the same total, because rare queries are hidden.
 - A long update can overlap with your release. Compare a template that did not change to separate them.
 - After a removal or block, impressions fall in days for pages crawled often and in weeks for deep ones. A slow fall can still have a sudden cause.

@@ -230,14 +230,14 @@ Example Dental Care
 Track monthly. Calls and direction requests from the profile, review count and average, position in the map results for five searches checked from the town centre.
 
 ## Illustration
-Starbucks shows two ideas that a small chain can use. Every branch is a place of its own on the map, with its own hours, photos and reviews, because someone searching for coffee wants the one nearby. And the name on the map is simply Starbucks, not "Starbucks Best Coffee Latte Open Late". If one of the best known names in the trade does not need extra words, neither does a corner café. The café's advantage is what a chain cannot say, such as who bakes, where the beans come from and which school fair it supports.
+Look up Starbucks on the map in any large city for two ideas that a small chain can use. Every branch is a place of its own on the map, with its own hours, photos and reviews, because someone searching for coffee wants the one nearby. And the name on the map is simply Starbucks, not "Starbucks Best Coffee Latte Open Late". If one of the best known names in the trade does not need extra words, neither does a corner café. The café's advantage is what a chain cannot say, such as who bakes, where the beans come from and which school fair it supports.
 
 ## Practical notes
-- Rankings change from street to street. A single check from your own desk proves nothing.
-- Video verification is common. Have the sign, the inside, the tools or van and a paper with the address ready to film in one go.
-- Several edits in one day can trigger a review of the profile. Space out important ones.
-- The profile's own chat and free website features were closed by Google in 2024. Older guides still mention them.
-- A new review can take days to show, and some are filtered. Do not ask the customer to post it again.
+- Rankings can change from street to street. A single check from your own desk proves nothing.
+- Be ready to verify by video. Have the sign, the inside, the tools or van and a paper with the address ready to film in one go.
+- Space out important edits. Several in one day may bring a review of the profile.
+- Older guides name profile features that may be gone, such as chat or a free website. Look in the live profile before you plan around one.
+- A new review may take days to show, and some may never appear. Do not ask the customer to post it again.
 - Add campaign tags to the profile's site link, or its visits are mixed with other organic traffic. Point it at a page whose canonical is clean.
 
 ## Hand over to

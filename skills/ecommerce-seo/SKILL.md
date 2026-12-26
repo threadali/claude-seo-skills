@@ -197,7 +197,7 @@ Save as `seo/store-<domain>-<date>.md`. Findings are short bullets with the URL 
 - Paginated category pages stay indexable with a self canonical, and every product is reachable through plain links.
 - Never mark up a rating that is not visible on the page.
 - Do not create a category only to hold a keyword.
-- Blocking filter URLs that are already indexed freezes them there. Let the noindex or canonical be read first.
+- Blocking filter URLs that are already indexed can leave them there. Let the noindex or canonical be read first.
 
 ## Example
 The filter decision table for a shoe shop with 40 categories and five filters. Illustrative data.
@@ -220,8 +220,8 @@ One finding from the same store, as it goes in the table.
 ## Illustration
 Variants, shown with two famous products.
 
-- **LEGO sets.** Each set has its own number, picture and contents, and people search by that number. Every set is a product with its own page.
-- **Levi's 501 jeans.** People search for the model and sometimes for a colour. Almost nobody searches for one waist and leg size. One page for the model, perhaps a page for a colour with real demand, and sizes as options.
+- **LEGO sets.** Each set has its own number, picture and contents, and a buyer can search by that number. Every set is a product with its own page.
+- **Levi's 501 jeans.** A buyer can search for the model and perhaps for a colour. A search for one waist and leg size is unlikely, and a keyword tool will show whether that is true. One page for the model, perhaps a page for a colour with real demand, and sizes as options.
 
 The same platform setting for both would be wrong for one of them. The searches decide.
 

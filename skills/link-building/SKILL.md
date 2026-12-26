@@ -122,7 +122,7 @@ Each quarter compare new domains, lost domains, positions of target pages and vi
 ## Disavow or leave
 | Situation | Do |
 |---|---|
-| Odd links you did not make | Leave. Search engines ignore most of them |
+| Odd links you did not make | Leave. Note the date and the count, and look again next quarter |
 | A tool calls links "toxic" | Read ten. Normally leave |
 | Manual action for unnatural links | Remove what you can, record it, disavow the rest, ask for a review |
 | You bought links for years, no action yet | Stop. Remove what you can. Consider a disavow of the clear ones |
@@ -172,7 +172,7 @@ Save tables as `seo/links-<date>.csv` and drafts as `seo/outreach-<date>.md`. Th
 
 ## Rules that matter
 - Never accept a site on its score alone.
-- Value by placement. In the body text, then an author line, then a curated list. Sidebar, footer and sitewide links are close to worthless. Comment links count for nothing.
+- Value by placement. In the body text, then an author line, then a curated list. Give sidebar, footer and sitewide links little value in your count, and comment links none.
 - Some nofollow links are natural. Do not chase a perfect profile.
 - A burst of links is fine when there is news behind it, and odd when there is none.
 
@@ -204,10 +204,10 @@ If you ever cover filing deadlines, we keep a state by state table you are welco
 ```
 
 ## Illustration
-The Michelin Guide is the classic linkable asset, a century before the web. A tyre maker published something drivers and diners wanted, and people talked about the guide and not about rubber. The lesson is the match. The guide gave drivers a reason to travel, and travel wears tyres. A small firm can use the same test. What would our customers use every month, even if they never bought from us, that also leads towards what we sell?
+The Michelin Guide shows what a linkable asset can be. A tyre maker puts its name on a guide to restaurants, and people talk about the guide and not about rubber. The lesson is the match. People who drive to a good meal use tyres. A small firm can use the same test. What would our customers use every month, even if they never bought from us, that also leads towards what we sell?
 
 ## Practical notes
-- Reply rates are low even for good pitches. Judge a campaign by links from sites you respect, not by messages sent.
+- Expect few replies, even to good pitches. Judge a campaign by links from sites you respect, not by messages sent.
 - The strongest first line names a fault or gap in their page that you can prove, kindly put.
 - Send data stories early in the week and ahead of the date that makes them timely.
 - Editors remember a sender who wastes their time. Ten careful messages beat two hundred.

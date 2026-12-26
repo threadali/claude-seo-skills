@@ -92,7 +92,7 @@ Brand against non brand. Topic groups. Page types. Buying against learning searc
 | Worse | Same | Down | Rank loss. Go to `traffic-drop-diagnosis` if it is large |
 | Same | Down | Down | Less demand or season |
 
-Impressions up with clicks flat or down is common now that AI answers close more searches. Say it before the client notices it, show the queries where it happens, and point to leads. Say "likely" unless you looked at the live results.
+Impressions up with clicks flat or down can mean that an AI answer or another feature closes the search. Say it before the client notices it, show the queries where it happens, and point to leads. Say "likely" unless you looked at the live results.
 
 ### Step 5. Tie each change to an event
 Keep a log with dates. Work released, search updates from the engine's own status page, site releases, price changes, campaigns, tracking changes. Mark them on the charts. An event in the same week is a suspect, not proof.
@@ -114,8 +114,8 @@ Three to five, each tied to a number in the report, with an owner, effort, date 
 
 ## Reporting visits from AI assistants
 - Count sessions whose referrer is a named assistant. List the names in the notes.
-- Many visits arrive with no referrer, so the count is a minimum.
-- Clicks from AI summaries on the results page are inside normal organic clicks and cannot be split out.
+- Some visits arrive with no referrer, so treat the count as a minimum.
+- Do not claim a number for clicks from AI summaries on the results page unless the report you use shows them apart.
 - Naming in answers changes from run to run. If you track it, use fixed questions, several runs and the date.
 - Compare the lead rate, not only the number of visits, and note when numbers are too small to compare.
 
@@ -215,7 +215,7 @@ The second version is shorter on glory, and it tells the reader where to work ne
 ## Practical notes
 - Freeze the export files with the report. Numbers in Search Console and analytics can shift slightly later.
 - Build the report around a template, and write the summary last.
-- Send the summary in the message itself. Many clients never open the file.
+- Send the summary in the message itself. The file may never be opened.
 - If the news is bad, call before you send.
 - Analytics modelling and consent settings change totals. Note the setting beside the number.
 

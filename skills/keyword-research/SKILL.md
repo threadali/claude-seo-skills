@@ -270,8 +270,8 @@ All four could sit under "Nike" in a tool export. They are four intents and at m
 
 ## Practical notes
 - Search Console hides rare queries, and its screen exports 1,000 rows. Filter by folder or by a word to see more.
-- The Ads planner groups close variants, so singular and plural can show the same number. That is one number, not two.
-- Planner ranges without ad spend are wide. Use them to rank ideas, not to forecast.
+- The Ads planner may group close variants, so singular and plural can show the same number. That is one number, not two.
+- Planner numbers may come as wide ranges, most of all without ad spend. Use them to rank ideas, not to forecast.
 - Autocomplete changes with place and past searches. Use a private window and set the country.
 - Position in Search Console is an average over places and devices. Position 8 may be 3 on mobile and 13 on desktop.
 

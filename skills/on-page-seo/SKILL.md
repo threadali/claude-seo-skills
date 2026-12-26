@@ -247,10 +247,10 @@ Two pages on Wikipedia and Allrecipes show why page type comes first. For a sear
 
 ## Practical notes
 - Google may show a title other than yours, often built from the H1 or from anchors. Making the title and H1 agree is the usual cure.
-- Descriptions are rewritten often, so spend your time on titles first.
+- A search engine may show its own description, so spend your time on titles first.
 - A low click rate on a search for another company's name is normal. Leave it out of the sums.
 - Changing the title, body and URL on one day makes it impossible to learn which one mattered. Never include the URL.
-- An FAQ block no longer earns a rich result for most sites. Keep it only if it answers real questions.
+- Do not add an FAQ block for a rich result. Keep it only if it answers real questions.
 
 ## Hand over to
 `content-brief` when the page needs a rebuild (give it the gap table). `seo-article-writing` for new sections. `content-qa` before the new text goes live. `internal-linking` with the links in list. `schema-markup`, `image-seo` and `eeat-audit` for those rows. `content-refresh` to choose which page comes next.

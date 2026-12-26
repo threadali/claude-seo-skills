@@ -7,7 +7,7 @@ metadata:
 
 # Site migration
 
-A migration is the riskiest routine job in SEO. Done well, search engines swap old addresses for new ones and little changes. Done badly, years of rankings go in a week. Almost every bad one fails the same way. Old URLs that were never listed, so they were never redirected.
+A migration is the riskiest routine job in SEO. Done well, search engines swap old addresses for new ones and little changes. Done badly, years of rankings can go in a week. The first failure to guard against is old URLs that were never listed, so they were never redirected.
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
@@ -129,7 +129,7 @@ Two days before, answer each with yes.
 One no means the date moves or the owner accepts it in writing.
 
 ### Step 8. Launch
-1. Remove the staging password, any sitewide noindex and any robots.txt block. Forgetting this is the most common cause of a collapse.
+1. Remove the staging password, any sitewide noindex and any robots.txt block. This comes first because one forgotten switch can take the whole site out.
 2. Make the redirects live and test a sample from every section, plus the top fifty pages.
 3. Crawl the new site. No internal link should point at a redirected or old URL.
 4. Submit the new XML sitemap. Keep the old sitemap submitted for a few weeks so the old URLs are recrawled and their redirects are seen.
@@ -247,10 +247,10 @@ Rows 14. Blockers 6. Major 3. Minor 1.
 A map goes to launch only with zero blockers. Here the sizing guide was never rebuilt on the new site, so either build it or pick a real target before the day.
 
 ## Illustration
-Twitter became X in 2023, and its web address moved from twitter.com to x.com. Years of links in articles, profiles and printed pages still say twitter.com. For a move like that the redirects are not a job for launch week. They are part of the product for as long as people click old links. A small firm that renames itself faces the same, with one difference. Nobody will hear about its new name on the news, so redirects, profiles and a line saying "formerly" matter even more.
+Twitter became X, and its web address moved from twitter.com to x.com. Think of all the articles, profiles and printed pages that were written with twitter.com in them. For a move like that the redirects are not a job for launch week. They are part of the product for as long as people click old links. A small firm that renames itself faces the same, with one difference. Nobody will hear about its new name on the news, so redirects, profiles and a line saying "formerly" matter even more.
 
 ## Practical notes
-- The change of address tool is for domain and subdomain moves. It is not for https or for new paths on one domain. It works for about 180 days, so keep the redirects far longer.
+- The change of address tool is for domain and subdomain moves. It is not for https or for new paths on one domain. It works for a limited time, so keep the redirects far longer.
 - Browsers remember 301s. Test in a private window.
 - Hosted builders often have limits on patterns in redirects. Test ten odd addresses early.
 - Large sites move better in sections, with one folder first as a trial.

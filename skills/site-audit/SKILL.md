@@ -272,7 +272,7 @@ How the type table changes an audit, using two brands everyone knows. No audit w
 - Rare queries are hidden for privacy, so the query table never adds up to the page total. That gap is normal.
 - The `site:` search shows a rough sample. Use it to find strays, never to count indexed pages.
 - "Submitted" in the page indexing filter means in a sitemap. Look at submitted pages alone first, because the owner asked for those.
-- Performance data is dated in Pacific time and the latest two or three days are incomplete.
+- Performance data may not follow your own clock, and the latest two or three days are incomplete.
 - A crawl that stops at a few pages usually means links built by scripts, a firewall rule or a country redirect. Turn rendering on and check one page by hand before calling the site small.
 - Firewalls may answer a crawler with 403 while real visitors get 200. Confirm in a browser before reporting an error.
 

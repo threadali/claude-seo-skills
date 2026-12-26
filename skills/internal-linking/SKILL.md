@@ -212,12 +212,12 @@ The link plan that follows from it.
 | /blog/cleaning-solar-panels/ | /solar-batteries/ | solar batteries | Replace "solar panels" | The anchor named the wrong page |
 
 ## Illustration
-Wikipedia is the best known internal linking there is. Three habits are worth copying. Links sit in the sentence where the subject comes up. The anchor is the name of the thing, so you know where you will land. A subject is normally linked once near its first mention, not every time. One habit is not worth copying for a business. An encyclopaedia sends readers anywhere they are curious, while a shop should send them towards the page that helps them decide.
+Open any long Wikipedia article and look at its links. Three habits are worth copying. Links sit in the sentence where the subject comes up. The anchor is the name of the thing, so you know where you will land. A subject is normally linked once near its first mention, not every time. One habit is not worth copying for a business. An encyclopaedia sends readers anywhere they are curious, while a shop should send them towards the page that helps them decide.
 
 ## Practical notes
 - When one page links to the same target twice, do not count on both anchors being used. Make the first one good.
 - A sitewide link counts as thousands of links in a crawl and is still one decision. Judge it once.
-- `nofollow` on internal links does not save strength for other pages. Remove the link or leave it alone.
+- Do not use `nofollow` on internal links to steer strength to other pages. Remove the link or leave it alone.
 - Search Console's links report shows internal link counts by target. It is a quick check that a money page is near the top.
 - Results take a recrawl of the source pages, so strong pages that are crawled often show the effect first.
 

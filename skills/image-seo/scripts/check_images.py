@@ -6,7 +6,7 @@ Usage
     python check_images.py page.html
 
 It reads <img> tags in the file. Images set as CSS backgrounds are not seen,
-which is also how search engines treat them.
+so look for those by eye.
 """
 import os
 import re

@@ -53,7 +53,7 @@ A business nobody can visit is not a LocalBusiness. A brand that makes a thing a
 ## The method
 
 ### Step 1. List what exists
-Save one rendered page per template and run the script. Also note blocks printed by the theme, the SEO plugin, the review app and the tag manager. Two sources that describe one product is the most common fault in shops.
+Save one rendered page per template and run the script. Also note blocks printed by the theme, the SEO plugin, the review app and the tag manager. In shops look first for two sources that describe one product.
 
 ```
 python scripts/check_jsonld.py page.html
@@ -135,12 +135,12 @@ Check the matching report in Search Console after one, two and four weeks. Valid
 | Markup can only be added by a tag manager | Accept it for breadcrumbs and Organization. For price and stock ask for the template |
 
 ## Rich results that changed
-Rules move, so check Google's search documentation on the day.
-- **FAQ.** Since August 2023 Google has limited it to well known government and health sites. Keep `FAQPage` only when the questions are visible and useful.
-- **HowTo.** Retired in 2023.
-- **Sitelinks search box.** Retired in November 2024. The markup does no harm.
-- **Several rarer types** were dropped in 2025. If an old guide promises one, confirm it still exists.
-- **Reviews of your own business** on your own site have not been eligible for stars since 2019.
+Rules move, and older guides still promise results that may be gone. Until Google's search documentation shows otherwise on the day you check, promise nothing for these.
+- **FAQ.** Do not expect a rich result for an ordinary site. Keep `FAQPage` only when the questions are visible and useful.
+- **HowTo.** Treat it as retired. Do not add it for a rich result.
+- **Sitelinks search box.** Treat it as retired. No need to rush to remove old markup.
+- **Rarer types.** If an old guide promises one, confirm it still exists.
+- **Reviews of your own business** on your own site. Do not mark them up in the hope of stars.
 
 ## Score the markup
 | Part | Points | Full marks |
