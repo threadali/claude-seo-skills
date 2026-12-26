@@ -2,7 +2,7 @@
 name: topical-map
 description: Plan every page a site needs to be the go to source on a subject, as a topical map of pillar and supporting pages with what already exists, what to build, what to merge, parents, links and a publish order. Use when asked for a topical map, topic clusters, a content plan or content strategy, a hub and spoke or pillar page structure, site architecture for content, how to build topical authority, what to write first, or how many articles a niche needs. For the whole plan across technical work, content and links use seo-strategy.
 metadata:
-  version: 2.0.0
+  version: 3.0.0
 ---
 
 # Topical map
@@ -11,49 +11,182 @@ A topical map is the list of pages a site needs to own a subject, built from wha
 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
+## Ground rules
+- **Inventory before ideas.** No new row is written until every live page on the subject has a fate.
+- **Never invent** a volume, a URL, a customer or something the business "can add". An empty cell is honest.
+- **Nothing is deleted by the map.** A merge or removal is a proposal. Ask for a clear yes, list the clicks and links the page has, and keep a copy.
+- **A map approves subjects, not articles.** Each page still gets its own brief and its own yes.
+- **Learn the territory from competitors, never copy their structure.** The plan comes from your demand list.
+
+## Where the facts come from
+The live site for what exists. Search Console for what already earns impressions. The keyword map for demand. The owner for what is sold, what is true and what can be proven. When the site and the owner disagree about what is sold, ask before planning a page for it.
+
+## Start with the case
+| Case | First rows of the map | Typical shape |
+|---|---|---|
+| New site, under ten pages | Money pages, then one pillar with its questions | One subject finished before a second starts |
+| Site with 20 to 200 articles | Fates for every article | More improves and merges than new pages |
+| Large old blog | Sort by clicks and links first, then read | Merge heavily, retire what serves nobody |
+| Online shop | Categories as pillars | Guides that support a category, never compete with it |
+| Local business | Service pages as pillars | Few articles, true local detail |
+| Software | Use cases, comparisons, integrations | Feature pages as pillars, docs left alone |
+| Publisher | Section hubs | Evergreen guides under each hub, news outside the map |
+
+## Questions worth asking
+1. Which two or three things do you most want to sell more of? Default. The pages nearest the top of the menu.
+2. What can you show that nobody else can (own data, tests, cases, tools, experts)? Default. Leave "what we can add" empty and mark the row "waits for proof".
+3. How many pages can you publish well in a month? Default. Four, including improvements.
+
 ## Inputs
-- What the business sells, to whom, and what it can prove (its own data, tools, tests, customer results).
-- The site's live pages, from the sitemap or a crawl.
-- Search Console queries if the person has them. Queries with impressions and no good page are the best leads a site has.
-- The keyword groups from `keyword-research`, if they exist. If not, build the groups first or mark the map as a first draft.
+| Input | What it adds | If missing, write |
+|---|---|---|
+| Sitemap or crawl | The inventory | skipped: no crawl, menu and footer pages only |
+| Search Console by page and query | Fates based on facts | skipped: no access, fates based on reading |
+| `seo/keyword-map-<date>.csv` | Demand and groups | skipped: groups drafted here, map is a first draft |
+| Backlink export | Which pages must not be lost | skipped: check links before any merge |
+| Call and support notes | Signals with no volume | skipped |
 
 ## The method
-1. **Inventory first.** List every live page on the subject with the queries it already gets. Mark pages that compete for the same query, thin pages and pages that rank on page two (positions 4 to 20). These are the first rows of the map.
-2. **Collect demand from four places.** Keyword groups with volume. Queries in Search Console with impressions and few clicks. Questions with no volume but a real signal (support tickets, sales calls, forum threads, video comments), each with the signal written next to it. Questions that come up when people break the main search into smaller ones. Never drop a question for having no volume. Mark its demand "signal" instead.
-3. **Give each group a fate.** One of four, with a reason.
-   - Improve an existing page (it is already the right page, it just falls short).
-   - Add as a section of a planned or existing page (same reader, same stage, fits in one page).
-   - Build a new page.
-   - Leave out (no fit with what the business sells, or nothing the business can add).
-4. **Split or keep together.** Make two pages when the intent differs, when the reader or buying stage differs, or when one angle alone needs more than about 1,500 words. Keep one page when the reader and stage are the same and the whole fits in about 2,500 words.
-5. **Check the results before you commit.** For each new page, look at what ranks today. If three or more of the top five results are the same for two groups, they are one page. If the results are forums, tools or vendors rather than articles, plan that kind of page instead.
-6. **Pillars and supporting pages.** Pillars are the pages closest to what the business sells and the questions with the most demand. Supporting pages answer narrower questions and send readers and links up to a pillar. Every row gets one parent. A row with no parent is a planning error.
-7. **Note what we can add.** For every new pillar, at least one thing the ranking pages lack that the business can prove (its own data, a test, product knowledge, a real case). A page with nothing to add waits until it has something.
-8. **Plan links now.** Supporting page up to its pillar, pillar down to each supporting page, and one link across to the closest sibling. Use only URLs that exist or are on this map. Give each target one anchor and use it everywhere.
-9. **Order the work** (below).
 
-## Publish order
-1. Fixes to existing pages. Merge competing pages, improve page two pages, fill thin pages. These move fastest.
-2. Pillars closest to what the business sells, highest demand first.
-3. Supporting pages for pillars that are live and getting impressions.
-4. The rest, only after most pillars show impressions.
-Never publish many supporting pages before the pillars they support. Depth beats width.
+### Step 1. Take the inventory
+List every live page on the subject. For each record URL, title, type, main query, clicks, impressions, position, words, links in, last real update and what it is for. Then mark it.
 
-## Output format
-One row per page. ID, fate (improve, merge, new, section), pillar or supporting, parent, working title, URL (existing or planned), main query, other queries, intent, reader and stage, demand (volume, `signal: ...`, or "not counted"), what we can add, links out with anchors, phase, status. Under the table, two short lists. Questions with no row yet (gaps). Groups left out, with the reason.
+| Mark | Test |
+|---|---|
+| Works | Gets clicks for the right search and serves the reader |
+| Page two | Main query sits at about 4 to 20 with impressions |
+| Clash | Shares its main query and intent with another page |
+| Thin | Cannot finish the reader's task as it stands |
+| Off subject | Nothing to do with what is sold |
+| Silent | No impressions in 12 months and no links |
 
-## Gate before briefs
-- Every live page on the subject appears in the map, with a fate.
+Read the page before marking it thin or silent. A short page can be right, and a silent page may only be missing a link.
+
+### Step 2. Collect demand from four places
+1. Keyword groups with volume.
+2. Queries in Search Console with impressions and few clicks.
+3. Questions with a real signal and no volume (support tickets, sales calls, forum threads), each with the signal written next to it.
+4. The smaller questions inside the main one. Ask what a person must know before they can decide, and what goes wrong afterwards.
+
+Never drop a question for having no volume. Mark its demand "signal" or "not counted".
+
+### Step 3. Test the borders of the subject
+Write one line that says what the site is the source for. Then sort groups into three rings.
+- **Core.** What is sold and the problems it solves. Covered fully.
+- **Near.** What a buyer needs to understand. Covered where the business has something to say.
+- **Outside.** Interesting, unrelated to a purchase or the expertise. Left out, with the reason.
+
+If more than about a third of the map is in the near ring while core groups are open, the map is drifting.
+
+### Step 4. Give each group a fate
+| Fate | Choose when |
+|---|---|
+| Keep | The page works. Protect it and link to it |
+| Improve | The right page exists and falls short |
+| Merge | Two or more pages share query and intent. The survivor has the most links and clicks, or the better URL if they are equal |
+| Section | Same reader, same stage, and it fits inside a planned or existing page |
+| New | Real demand or signal, no page, and the business can add something |
+| Leave out | No fit, or nothing to add |
+| Retire | No clicks, no links, no use to a customer, no better home. Ask first |
+
+### Step 5. Split or keep together
+Make two pages when the intent differs, when the reader or buying stage differs, or when one angle alone needs more than about 1,500 words. Keep one page when reader and stage are the same and the whole fits in roughly 2,500 words.
+
+Then check the results. If three or more of the top five are the same for two groups, they are one page. If the results are forums, tools or vendors rather than articles, plan that kind of page or leave it out.
+
+### Step 6. Choose pillars and give every row one parent
+A pillar passes at least three of these four tests.
+1. It is what the business sells, or the main question before buying it.
+2. It has the most demand in its branch.
+3. At least four narrower questions hang under it.
+4. The business can show something on it that the ranking pages lack.
+
+A category or service page can be the pillar. It does not have to be a long guide. Supporting pages answer narrower questions and send readers up. A row with no parent is a planning error, and so is a pillar with one child.
+
+Three levels are enough for most sites. Home, pillar, supporting page.
+
+### Step 7. Write what we can add
+For every new pillar name one thing the ranking pages lack that the business can prove. Say what it is, who holds it and by when.
+
+| Weak | Strong enough |
+|---|---|
+| "Our expertise" | Fault codes from the last 200 repair tickets |
+| "In depth guide" | A price table from real quotes, with the date |
+| "High quality photos" | The same part photographed new and after five years |
+
+A page with nothing to add waits until it has something.
+
+### Step 8. Plan the links
+- Supporting page up to its pillar, in the body, near the top.
+- Pillar down to each supporting page, from the matching section.
+- One link across to the closest sibling, when the reader would want it next.
+- Pages that already have links from other sites pass help to the pages that need it. Mark them.
+- One anchor per target, used everywhere. No target shares another's anchor.
+- Only URLs that exist or are rows on this map.
+
+### Step 9. Score and order
+| Factor | Points | Full marks |
+|---|---|---|
+| Fit with what is sold | 35 | Leads straight to a sale |
+| Position today | 25 | Existing page at 4 to 20 with impressions |
+| Demand | 20 | Top quarter of this map, or a strong signal |
+| Proof in hand | 10 | Ready now |
+| Effort | 10 | Under a day |
+
+Then place rows into phases. The score orders rows inside a phase, never across.
+1. **Fixes to existing pages.** Merges, page two pages, thin pages that sell. These normally move first.
+2. **Pillars** closest to what is sold.
+3. **Supporting pages** for pillars that are live and getting impressions.
+4. **The rest,** once most pillars show impressions.
+
+Never publish many supporting pages before the pillar they support. Finish one branch before opening the next. Match the number of rows per month to what the person said they can do well.
+
+### Step 10. Run the check, then review with the person
+```
+python scripts/check_map.py topical-map.csv
+```
+Fix every fault. Then go through the map row by row. The person marks each one yes, later or no.
+
+## Places a quick pass misses
+- Pages outside the blog folder such as old landing pages, PDF files, help articles and tag pages that rank.
+- A product page and a guide that want the same search.
+- Pages in draft that somebody already paid for.
+- Questions answered only in an FAQ or a sales deck.
+- Subjects the business is known for offline and never wrote about.
+- Winners. A page that works needs a "keep" row, or a later merge may damage it.
+- The end of the journey. Setup, care, faults, returns.
+
+## Output
+The map is a table, saved as `seo/topical-map-<date>.csv` with one row per page.
+
+| Column | Holds |
+|---|---|
+| id, parent | `P1`, `P1.2`. Pillars have `home` as parent |
+| fate, type | A fate from step 4. Pillar or supporting |
+| title, url, url_status | Working title. `exists` or `planned` |
+| main_query, other_queries, intent | From the keyword map |
+| reader, stage | Who, and where they are |
+| demand | Number, `signal: ...` or `not counted` |
+| we_can_add | What, who holds it |
+| links_to, anchor | Ids this row links to. The anchor others use for this row |
+| phase, score, status | 1 to 4, points, yes or later or no |
+
+The summary above it is short bullets. The one line border of the subject. Pages found and their fates in numbers. The first ten jobs in order. **Gaps,** questions with no row yet. **Left out,** with reasons. What needs a yes, mainly merges and retirements. Then the `skipped` lines and limits.
+
+## The map is done when
+- Every live page on the subject appears, with a fate.
 - No two rows answer the same query for the same reader.
-- Every row has one parent. Every supporting page links up to a pillar.
-- Every new pillar names at least one thing the business can add.
-- No URL in the link plan is guessed. It exists or it is a row on this map.
+- Every row has one parent and every supporting page links up to its pillar.
+- Every new pillar names something the business can add, with an owner.
+- No URL is guessed. It exists or it is a planned row on this map.
+- Each merge names the survivor and what moves into it.
+- Phase 1 holds fixes, unless the site is new.
+- Missing volume says "not counted".
 
-## Rules that matter
-- Learn the territory from competitors, never copy their structure. The plan comes from your demand list.
-- One approval per page. A map approves topics, not a batch of finished articles.
-- Missing volume stays "not counted" and is never guessed.
-- The map is a set of suggestions the person confirms or parks row by row.
+Look at the map again every quarter. Move rows by what Search Console shows, and add the queries that new pages attract without answering.
+
+## Script
+`scripts/check_map.py` needs Python 3 and nothing else. It finds rows with no parent, parents that do not exist, loops, two rows with one main query, supporting pages with no link to their pillar, shared anchors, new pillars with nothing to add, and supporting pages planned before their pillar. Try it on `examples/topical-map.csv`, which has faults on purpose.
 
 ## Example
 Six rows from a map for a solar installer whose site already has eleven pages on the subject. Illustrative data, with the columns cut to fit.
@@ -72,5 +205,25 @@ Left out. "DIY solar battery" (the business does not sell parts) and "solar batt
 
 Three of the six rows are fixes to pages that exist, and they are phase 1. That is normal.
 
-## Related skills
-`keyword-research` before, `content-brief` and `internal-linking` after, `content-refresh` for the improve rows.
+## Illustration
+How the border and pillar tests work, using a shop that sells LEGO sets second hand. The shop is made up. LEGO is used because everyone knows it.
+
+| Group | Ring | Fate | Why |
+|---|---|---|---|
+| used lego sets | Core | New pillar | It is what the shop sells |
+| how to clean used lego | Near | New, supporting | A buyer needs it, and the shop does it every day and can show it |
+| how to check a used set is complete | Near | New, supporting | The shop can add its own checklist |
+| lego set number lookup | Near | Section | Same reader, and official lookups already rank |
+| history of the lego company | Outside | Leave out | No purchase near it, and an encyclopaedia answers it better |
+
+## Practical notes
+- A count of articles "a niche needs" is not a real number. The map is long enough when the core ring is covered.
+- When you merge, move the useful paragraphs first, then redirect, then update internal links the same day. A redirect alone throws the text away.
+- Do not change a URL that ranks only to make folders look tidy. The parent is set by links and breadcrumbs, not by the path.
+- Two pages can share words and still both be right. Check pages trading places in Search Console before calling a clash.
+
+## Hand over to
+`content-brief` with one approved row. `content-refresh` with the improve rows. `internal-linking` with `links_to` and `anchor`. `technical-seo` with the list of merges for the redirects. `keyword-research` first if the groups do not exist yet. `seo-strategy` when the plan must cover more than content.
+
+## Limits
+Say how many pages were read and how many only listed, where demand came from, and whether results pages were checked live.

@@ -1,0 +1,7 @@
+id,parent,fate,type,title,url,main_query,demand,we_can_add,links_to,anchor,phase
+P1,home,improve,pillar,Solar battery cost and sizes,/solar-batteries/,solar battery cost,9800 impressions,Invoices from our installs,P1.2 P1.3,solar battery cost,1
+P1.1,P1,merge,,Battery prices 2023,/blog/battery-prices-2023/,solar battery cost,same as P1,,,,1
+P1.2,P1,improve,supporting,Is a solar battery worth it,/blog/is-a-solar-battery-worth-it/,is a solar battery worth it,2500 impressions,Payback from customer bills,P1,is a solar battery worth it,1
+P1.3,P1,new,supporting,How long do solar batteries last,/blog/solar-battery-lifespan/,solar battery lifespan,signal: 9 of 30 sales calls,Capacity readings,P1.1,solar battery lifespan,3
+P2,home,new,pillar,Solar panel cost by system size,/solar-panel-cost/,solar panel cost,9900,,P2.1,solar panel cost,2
+P2.1,P2,new,supporting,Cost per panel,/blog/cost-per-panel/,solar panel cost,,,P2,solar panel cost,1
