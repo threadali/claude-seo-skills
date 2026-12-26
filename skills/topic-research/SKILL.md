@@ -62,6 +62,9 @@ The item itself, opened and read, not only its title. Its date and counts from t
 | Keyword tool | Volume | volume not counted |
 | Log of past posts and rejections | No repeats | skipped: list unchecked against past posts |
 
+## Checks along the way
+`references/checks.md` holds the lines to tick in twelve groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to open up a main topic, how to turn a complaint into a topic, how to trace a story to its first source, how to find an angle when all have been used, when to join or split topics, how to handle bad news, and how to keep a log that teaches you something.
+
 ## The method
 
 ### Step 1. Gather
@@ -140,6 +143,18 @@ Each kept topic has title, link, main topic, theme, reader, reason, proof line, 
 | Weeks | Proven | This week or next |
 | Years | Problem | When it fits the plan |
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The score is high and you would not read it | Trust the reading. Move it down and write why |
+| The owner loves a topic that fails a test | Say which test and what would fix it. Then it is their call, marked "owner's choice" |
+| Nothing is hot today | Say so, and offer the best problem. Do not stretch a weak story |
+| A rival published the same yesterday | Go on only with proof they do not have |
+| Strong topic, no proof in hand | Park it, and name the proof and who could get it |
+| Two readers would want different pieces | Two rows, or choose the reader closer to a purchase |
+| Only titles could be read | Rank them apart as "unread". None of them goes first |
+| The list comes out under five | Give the five or fewer. Widen the sources, not the rules |
+
 ## Places a quick pass misses
 - Replies hold a better topic than the post.
 - A small thread where the same complaint is made by five people.
@@ -164,6 +179,7 @@ Under it. Counts (read, kept, dropped by reason), the dropped list with one reas
 - Every dropped item has one reason.
 - Unknown numbers say "not counted".
 - The list was compared with published pages, or marked unchecked.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - The person confirmed, parked or refused each row.
 
 ## Rules that matter
