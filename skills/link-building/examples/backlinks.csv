@@ -1,0 +1,11 @@
+source,anchor,target,rel
+https://smallbizdaily.example/tools/,Acme Books,https://acme.example/,followed
+https://www.taxblog.example/deadlines/,filing deadlines by state,https://acme.example/deadlines/,followed
+https://chamber.example/members/,https://acme.example,https://acme.example/,nofollow
+https://news.example/2026/study/,Acme Books survey,https://acme.example/survey/,followed
+https://dirlist.example/a/,best accounting software,https://acme.example/,followed
+https://dirlist.example/b/,best accounting software,https://acme.example/,followed
+https://postfarm.example/guest/,best accounting software,https://acme.example/,followed
+https://blogpile.example/x/,best accounting software,https://acme.example/,followed
+https://forum.example/t/12/,here,https://acme.example/deadlines/,nofollow
+https://partner.example/,,https://acme.example/,followed

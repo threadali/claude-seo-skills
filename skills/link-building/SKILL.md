@@ -2,7 +2,7 @@
 name: link-building
 description: Plan link building that earns editorial links and vet every link prospect before outreach, with an anchor text plan, linkable asset ideas, outreach drafts and a link tracker. Use when asked how to get or build backlinks, to plan a link building campaign, whether to buy backlinks, how to reply when someone offers a paid link, a sponsored post or a guest post for a fee, whether a site is worth a link, to review a backlink profile or anchor text, spot link farms or private blog networks, decide on a disavow, write outreach emails for links, or plan digital PR for links.
 metadata:
-  version: 1.2.0
+  version: 2.0.0
 ---
 
 # Link building
@@ -11,20 +11,53 @@ Earn links, do not rent them. One link from a real, read, on topic site beats ma
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
-## The method
-1. **Set targets and the gap.** The pages that need links, their referring domains, and the referring domains of the top three competitors for the same searches. The difference is the goal.
-2. **Plan anchors first** (table below) so no single anchor builds up as links land.
-3. **Make something worth linking to.** Original data or a survey, a free tool or calculator, a definitive guide, or a news angle backed by data. Without an asset, outreach turns into begging or buying.
-4. **Find prospects**, three to five times the goal, because checking removes many.
-5. **Check each prospect** with `references/vetting.md`. Any automatic fail removes it, whatever its score.
-6. **Sort by approach.** Journalists for data stories, asset pitches, editorial relationships, resource page additions, updates to existing articles.
-7. **Find the right person.** The author, editor or journalist for that beat, never a general inbox.
-8. **Write one to one** for top prospects. One follow up, two at most, each adding something new. Draft only. The person sends.
-9. **Check the live link.** In the body text, the agreed anchor, followed if earned or marked sponsored if paid, indexed within a few weeks.
-10. **Track and review quarterly.** Referring domains, target page rankings, and which links survive algorithm updates.
+## Ground rules
+- **Drafts only.** The person sends every message, from their own name and address. No fake personas, no fake "I was reading your blog".
+- **Never invent** data, quotes, clients, awards or a personal story to win a link.
+- **Paid means marked.** A link paid for with money, goods or favours carries `rel="sponsored"` or `nofollow`. A paid followed link breaks search engine policy for both sites. Say it once, plainly, and let the client decide.
+- **Automatic fails are final.** A site that fails one is out, whatever its score.
+- **Ask first before** any spend, any disavow file, any removal request sent in the client's name, and any campaign over about 50 messages.
+- **Respect a no.** One follow up, two at most, then stop. Follow the law on unsolicited email in the recipient's country.
 
-## Anchor plan for the whole profile
-| Anchor type | Share |
+## Where the facts come from
+The live page and the live search results for whether a site is real. A named link tool for numbers. The Internet Archive for history. Search Console's links report for your own profile. Tool scores are estimates and not ranking factors. When a high score and a dead looking site disagree, believe the site.
+
+## Start with the case
+| Case | Go to |
+|---|---|
+| "A site offered us a link" | Step 5, then the reply |
+| "We need more links" | The full method |
+| "Is our profile safe" | Step 2 and the disavow table |
+| "Someone sold us links before" | Step 2, then stop buying, then the disavow table |
+| New site | Links you are owed, profiles, partners. Outreach later |
+| Local business | Local clubs, suppliers, press. See `local-seo` |
+| Shop | Makers' "where to buy" pages, product reviews, buying guides |
+| Software | Integration partners, templates, tools, original data |
+
+## Questions worth asking
+1. Which pages need links? Default. Pages that match the winners and still sit below them.
+2. What do you have that others would cite (data, tool, expert, story)? Default. Propose three assets.
+3. Is paid placement allowed? Default. No.
+
+## Data and what it adds
+| Source | What it adds | If missing, write |
+|---|---|---|
+| Backlink export, you and three rivals | The gap, anchors, lost links | skipped: no link tool, gap not counted |
+| Search Console links report | Your links as Google shows them | skipped |
+| List of partners, suppliers, members, events | Links you are nearly owed | Ask the owner |
+| Mentions of the brand without a link | Easy requests | skipped: searched by hand, first three pages |
+
+## The method
+
+### Step 1. Set targets and the gap
+For each target page note its referring domains and those of the top three pages for the same search. Compare page with page, not site with site. If your page already has as many, links are not the problem, so go to `on-page-seo`. The goal is a range for a quarter, such as 8 to 15 new domains, and not a monthly quota that forces bad ones.
+
+### Step 2. Read your own profile
+```
+python scripts/anchor_mix.py backlinks.csv --brand "Acme" --domain acme.example --keywords "main phrase,second phrase"
+```
+
+| Anchor type | Starting range for the whole profile |
 |---|---|
 | Brand name or domain | 30 to 50 percent |
 | Plain URL | 10 to 20 percent |
@@ -32,24 +65,103 @@ Earn links, do not rent them. One link from a real, read, on topic site beats ma
 | Partial match (keyword inside a phrase) | 10 to 15 percent |
 | Exact match keyword | 5 percent or less |
 
-No single phrase on more than 20 percent of referring domains. If a site offers an exact match anchor, ask for the brand or a partial match instead.
+These are working ranges from practice, not limits any search engine has published. Look at rivals in your field too. Act when one sales phrase comes from more than about 20 percent of domains. Then ask new sites for the brand or a natural phrase.
+
+Also list lost links, links to pages that return 404, and links to redirected pages. Winning these back is the cheapest work here.
+
+### Step 3. Collect links you are nearly owed
+In this order, because each is easier than the next.
+1. Pages with links that return 404. Restore or redirect.
+2. Mentions with no link. Ask politely for one.
+3. Partners, suppliers, customers, trade bodies, event pages, former employers of the founder.
+4. Profiles that real people use in your trade.
+5. Your photos or charts used elsewhere without credit.
+
+### Step 4. Make something worth linking to
+| Asset | Works when | Fails when |
+|---|---|---|
+| Original data | You hold it or can count it, and it answers a question people argue about | It only flatters you |
+| Free tool or calculator | People do the sum by hand today | A better one ranks already |
+| Reference page kept up to date | Facts change and are hard to find in one place | Nobody updates it |
+| Clear explanation with a drawing | Others explain it badly | It is one more guide |
+| Expert comment | You have a named person who answers fast | It is a sales line |
+| Local or human story | It really happened | It is staged |
+
+Test before you build. Name ten sites that would link, and the sentence in which they would do it. If you cannot, choose another asset.
+
+### Step 5. Find and check prospects
+Find three to five times the goal, because checking removes many. Sources. Sites linking to two or more rivals, pages that rank for "statistics" or "resources" searches on the subject, authors who wrote about it in the last year, and pages that cite something out of date.
+
+Check each with `references/vetting.md`. Automatic fails first, then the score. 80 and over pass, 60 to 79 conditional, under 60 fail.
+
+| What you are offered | Answer |
+|---|---|
+| Editorial link, no conditions | Say thank you |
+| Guest article on a site you would read | Yes, if your name and quality are on it. Brand or plain anchor |
+| Fee for a followed link | No, or marked as sponsored |
+| "Swap links" | Only when both links help readers. Never as a scheme |
+| Package of links with a price list | No |
+| Exact match anchor | Ask for the brand or a partial phrase |
+| Private network, "guaranteed DA" | No |
+
+### Step 6. Choose the approach and the person
+Match the asset to the person who needs it. A journalist needs a new fact today. A blogger needs something that improves an existing article. A librarian or teacher needs a stable page for a list. Find the name of the author or editor. Never write to a general inbox first.
+
+### Step 7. Write one to one
+Four parts, ideally 60 to 120 words. Why this person (one true detail about the exact page). What you have, in one line, with the link. Why their readers would care. A small ask. Subject line of three to eight plain words. Templates to adapt for seven situations are in `references/outreach.md`. Mark every one "draft, not sent".
+
+### Step 8. Check the live link
+In the text of the page, the agreed address, natural anchor, right attribute, page indexable, and not one of forty links on it. Look again after three months. Thank the person.
+
+### Step 9. Track and review
+Each quarter compare new domains, lost domains, positions of target pages and visits from the links themselves. Links that send readers are worth more of the same.
+
+## Disavow or leave
+| Situation | Do |
+|---|---|
+| Odd links you did not make | Leave. Search engines ignore most of them |
+| A tool calls links "toxic" | Read ten. Normally leave |
+| Manual action for unnatural links | Remove what you can, record it, disavow the rest, ask for a review |
+| You bought links for years, no action yet | Stop. Remove what you can. Consider a disavow of the clear ones |
+| A sudden flood of spam | Note the date and watch. Normally leave |
+
+A wrong disavow file can hurt, so it needs a clear yes from the owner and a saved copy.
+
+## Places a quick pass misses
+- The site is real and only its guest post folder is for sale. Look at the last ten guest posts.
+- "Write for us" pages with a hidden price in the reply.
+- A link that is followed today and turned to nofollow next month.
+- Links to a PDF or an old domain you still own.
+- One owner behind many sites. Same layout, same address, same authors.
+- Good links to the wrong page. Send some strength on with `internal-linking`.
+- Sites whose traffic comes from one odd page or from another country.
+
+## Output
+Save tables as `seo/links-<date>.csv` and drafts as `seo/outreach-<date>.md`. The summary is short bullets.
+1. Summary. The goal, the gap, the first ten actions, what is refused and why.
+2. Targets and gap. Page, search, domains now, top three, goal, why links and not content.
+3. Anchor mix and the anchor plan for each target.
+4. Asset ideas with ten named prospects each, effort and expected effect in words.
+5. Prospects. Site, verdict, score, reasons, approach, person's role, status.
+6. Drafts.
+7. Tracker. Target, source, anchor, placement, attribute, live date, checked, visits.
+8. Not checked, then limits.
+
+## Done means
+- Every prospect on the list passed the checks, with the evidence written down.
+- No single sales phrase is planned for more than one or two links.
+- Every draft has a true, specific first line and was not sent.
+- Any paid placement is marked and approved.
+- The person knows to expect results over a quarter or more.
 
 ## Rules that matter
-- Domain scores from link tools are estimates, not ranking factors. Never accept a site on its score alone. Real traffic, brand searches and a real footprint must back it.
-- Placement order of value. In the body text, then author bio, then a curated resource list. Sidebar, footer and sitewide links are close to worthless. Comment links count for nothing.
-- Paid links must carry `rel="sponsored"` or `nofollow`. A paid followed link breaks search engine policy for both sites. Warn once, plainly, and let the client decide.
-- Grow at a pace a real brand would. A sudden burst of links with no news behind it looks manipulated.
-- Some nofollow links (about 10 to 30 percent) are natural. Do not chase a perfect profile.
-- Disavow only clearly toxic links you cannot get removed. Most bad links are already ignored.
-- Expect results over a quarter or more, not weeks.
+- Never accept a site on its score alone.
+- Value by placement. In the body text, then an author line, then a curated list. Sidebar, footer and sitewide links are close to worthless. Comment links count for nothing.
+- Some nofollow links are natural. Do not chase a perfect profile.
+- A burst of links is fine when there is news behind it, and odd when there is none.
 
-## Output format
-1. Targets and gap table.
-2. Anchor plan per target page.
-3. Asset ideas with the angle for each.
-4. Prospect table. Site, verdict (pass, conditional, fail), reasons, approach, contact role.
-5. Outreach drafts for the top prospects, marked "draft, not sent".
-6. Tracker columns. Target, source, anchor, placement, attribute, live date, indexed, status.
+## Script
+`scripts/anchor_mix.py` needs Python 3 and nothing else. It counts each domain once for each anchor, sorts anchors into types, lists the most used ones and flags sitewide links. Try it on `examples/backlinks.csv`.
 
 ## Example
 One prospect checked, then the reply. A site offers a guest post for 150 dollars with a followed link. Illustrative data.
@@ -74,3 +186,19 @@ Draft reply, not sent.
 Thanks for the offer. We do not pay for followed links, so we will pass.
 If you ever cover filing deadlines, we keep a state by state table you are welcome to cite.
 ```
+
+## Illustration
+The Michelin Guide is the classic linkable asset, a century before the web. A tyre maker published something drivers and diners wanted, and people talked about the guide and not about rubber. The lesson is the match. The guide gave drivers a reason to travel, and travel wears tyres. A small firm can use the same test. What would our customers use every month, even if they never bought from us, that also leads towards what we sell?
+
+## Practical notes
+- Reply rates are low even for good pitches. Judge a campaign by links from sites you respect, not by messages sent.
+- The strongest first line names a fault or gap in their page that you can prove, kindly put.
+- Send data stories early in the week and ahead of the date that makes them timely.
+- Editors remember a sender who wastes their time. Ten careful messages beat two hundred.
+- Old links to a renamed page often sit in newsletters and PDFs nobody will edit, so keep redirects for good.
+
+## Hand over to
+`competitor-analysis` supplies the link gap. `content-brief` for the asset. `technical-seo` for dead pages with links. `internal-linking` to pass strength on. `local-seo` for local groups. `seo-reporting` with the tracker.
+
+## Limits
+Say which link tool was used or that none was, which checks could not be run, and that scores are estimates.
