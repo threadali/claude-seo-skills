@@ -22,7 +22,7 @@ Mark each line pass, fail or not checked. A fail becomes a finding with a URL an
 
 | Check | Good looks like | Counts as a fault | Fix |
 |---|---|---|---|
-| robots.txt status | 200 with valid text, or a clean 404 | 5xx, a login page or HTML | Serve a plain text file. Google can stop crawling while it returns 5xx |
+| robots.txt status | 200 with valid text, or a clean 404 | 5xx, a login page or HTML | Serve a plain text file. Google stops crawling for the first 12 hours of a 5xx |
 | robots.txt rules | Block only waste | `Disallow: /` on a live site, blocked CSS or scripts | Remove the rule and test a sample URL |
 | robots.txt size | Well under 500 KiB | Larger, so later rules are ignored | Replace lists of URLs with patterns |
 | noindex on the right pages | Cart, account, internal search, thank you pages | On a money page, or left over from staging | Remove the tag and check the template setting |
@@ -118,3 +118,17 @@ The metric limits are the ones published on web.dev for Core Web Vitals, with IN
 | Server HTML | Main content present with scripts off | Empty shell | Render on the server |
 | AI crawler rules | A deliberate choice, written down | A firewall blocks them and nobody knew | Tell the owner. Blocking may be right |
 | Authorship | Named author and date on advice pages | "Admin" | Add a real person with a short bio |
+
+## Where the numbers come from
+Read on 26 December 2026.
+
+| Fact | Source |
+|---|---|
+| 500 KiB, 5xx and 4xx for robots.txt | [Google, robots.txt rules](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt) |
+| noindex in robots.txt is not supported | [Google, block indexing](https://developers.google.com/search/docs/crawling-indexing/block-indexing) |
+| 50,000 URLs and 50 MB per sitemap | [Google, build a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) |
+| Mobile version is indexed | [Google, mobile first indexing](https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing) |
+| 2.5 seconds, 200 ms, 0.1 at the 75th percentile | [web.dev, Web Vitals](https://web.dev/articles/vitals) |
+| 1,000 rows and hidden rare queries | [Search Console Help, about the data](https://support.google.com/webmasters/answer/96568) |
+| When to disavow | [Search Console Help, disavow links](https://support.google.com/webmasters/answer/2648487) |
+| What "submitted" means | [Search Console Help, page indexing report](https://support.google.com/webmasters/answer/7440203) |

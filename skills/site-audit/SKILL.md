@@ -188,7 +188,7 @@ Before handing over, reload every URL quoted in a blocker or major finding. If t
 |---|---|---|
 | Merge two pages or keep both | Same intent, same reader, three or more shared URLs in the top five | Keep both and point each at its own question |
 | Improve or remove a thin page | It has impressions, links or a job to do for customers | Redirect to the closest page, or 410 when nothing is close |
-| noindex or block a filter | People do not search for it but links and discovery matter | Block only pure waste such as sort order and session ids |
+| noindex or block a filter | noindex when people do not search for it but links and discovery matter | Block filter, sort and session patterns when crawling them is a real load |
 | Report a low score from a tool | It matches something you saw on the page | Drop it |
 | Call a gap a fault | The reader or the search suffers from it and you can say how | List it as an idea, unscored |
 | Believe the owner over the page | They can show a record | Show both versions and mark the finding "waits for an answer" |
@@ -271,8 +271,8 @@ How the type table changes an audit, using two brands everyone knows. No audit w
 - The Search Console screen exports at most 1,000 rows per table. For more, filter by folder and export each part, or use the API.
 - Rare queries are hidden for privacy, so the query table never adds up to the page total. That gap is normal.
 - The `site:` search shows a rough sample. Use it to find strays, never to count indexed pages.
-- "Submitted" in the page indexing filter means in a sitemap. Look at submitted pages alone first, because the owner asked for those.
-- Performance data may not follow your own clock, and the latest two or three days are incomplete.
+- "Submitted" in the page indexing filter means in a sitemap sent through the Sitemaps report or named in robots.txt. Look at submitted pages alone first, because the owner asked for those.
+- Daily performance data follows Pacific Time, and the newest data is preliminary (a dotted line on the chart). Leave the last two or three days out of a comparison.
 - A crawl that stops at a few pages usually means links built by scripts, a firewall rule or a country redirect. Turn rendering on and check one page by hand before calling the site small.
 - Firewalls may answer a crawler with 403 while real visitors get 200. Confirm in a browser before reporting an error.
 

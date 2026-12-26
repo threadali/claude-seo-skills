@@ -26,7 +26,7 @@ Sitemap: https://www.example.com/sitemap.xml
 ```
 
 - Rules are case sensitive and match from the start of the path. `Disallow: /cart` also blocks `/cartoons/`. End with `$` or `/` when that matters.
-- The longest matching rule wins for Google. A longer `Allow` can open one path inside a blocked folder.
+- The longest matching rule wins for Google, and when two rules clash the less strict one is used. A longer `Allow` can open one path inside a blocked folder.
 - Do not list secret folders. The file is public.
 
 ## 2. noindex and canonical
@@ -49,7 +49,7 @@ location ~* ^/downloads/.*\.pdf$ { add_header X-Robots-Tag "noindex"; }
 </FilesMatch>
 ```
 
-In nginx an `add_header` inside a location block replaces the headers set above it, so repeat any security headers there.
+In nginx an `add_header` inside a location block replaces the headers set above it, so repeat any security headers there. Version 1.29.3 added `add_header_inherit` to change that.
 
 ## 3. One host and HTTPS
 nginx.
@@ -87,7 +87,7 @@ Redirect 301 /old-page/ https://www.example.com/new-page/
 Redirect gone /retired-page/
 ```
 
-Apache's `Redirect` matches by prefix, so `/old` also catches `/old-page/`. Use `RedirectMatch` with `^` and `$` for one exact URL. Test with 302 first, because browsers remember a 301.
+Apache's `Redirect` matches whole path parts from the start and carries the rest over. `/old` also catches `/old/a/` and sends it to the target with `/a/` added, but it does not catch `/old-page/`. Use `RedirectMatch` with `^` and `$` for one exact URL. Test with 302 first, because browsers remember a 301.
 
 ## 5. WordPress settings
 | Goal | Where |

@@ -71,7 +71,7 @@ In this order. URL Inspection live test, raw response with headers, rendered HTM
 ## The method
 
 ### Step 1. Can bots get in
-1. Fetch `/robots.txt`. It should return 200 with plain text. A 404 means nothing is blocked. A 5xx is urgent, because Google may stop crawling the site while it lasts.
+1. Fetch `/robots.txt`. It should return 200 with plain text. A 404 means nothing is blocked. A 5xx or a 429 is urgent, because Google stops crawling the site for the first 12 hours and then works from its last good copy for up to 30 days.
 2. Read each group. A bot follows only the most specific group that names it, so rules under `User-agent: *` do not apply to a bot with its own group.
 3. For each `Disallow`, name three live URLs it blocks. Keep it only if all three are waste.
 4. Test the home page, one URL per template, one CSS file and one script file against the rules.
@@ -126,6 +126,7 @@ List every parameter with the number of URLs it makes, then use the table.
 | Colour, size | Sometimes | Indexable only for combinations with proven searches |
 | Two or more filters together | Rarely | Do not link to them in the HTML, canonical or noindex |
 | Sort order, view, items per page | No | Canonical to the clean list, keep links out of the HTML |
+| Any filter set nobody needs in search, on a site where crawling is a real load | No | Disallow the pattern in robots.txt. Google names this first for filters, and calls canonical and nofollow weaker over time |
 | Session id, tracking | No | Stop creating them on internal links, canonical to the clean URL |
 | Internal search results | No | noindex, and block later if crawling them is a real load |
 
@@ -137,20 +138,20 @@ Canonical is a hint that Google can ignore. noindex is obeyed once read. A block
 - Request a made up URL. It must return 404. A 200 or a jump to the home page creates soft 404s.
 - Test five discontinued products, five deleted posts and the empty state of a category.
 - Repeated 5xx and 429 responses can slow crawling down. Find the hour and the cause before anything else.
-- For planned downtime serve 503 for hours, not days.
+- For planned downtime serve 503. Google's guide allows one to two days at most. Keep robots.txt answering as normal, never with a 503.
 
 ### Step 8. Check the host
 Request the four versions (http and https, with and without www) of the home page and of one deep page. One answers 200. The other three reach it in one 301. Then test upper case letters, a missing or extra trailing slash, and `/index.html`. Each version either redirects or canonicalises to one form.
 
 ### Step 9. Read logs when size makes it worthwhile
-Crawl budget matters for sites with roughly 10,000 or more URLs that change daily, about a million URLs in all, or a large "discovered, not indexed" count. A site with a few hundred pages does not have this problem.
+Google's own guide to crawl budget is for sites with 10,000 or more pages that change daily, a million or more pages that change about weekly, or a large share of URLs marked "discovered, currently not indexed". A site with a few hundred pages does not have this problem.
 
 From 30 days of verified bot hits count the share spent on 200 canonical pages, on parameters, on redirects and on errors, and the days since each money page was last fetched. Fix the largest waste first. Remove the links that lead to it before you block it.
 
 ### Step 10. Bots, pings and recrawl
 - Report which AI crawlers robots.txt and the firewall allow. Search bots and training bots have different names, so the owner can allow one and refuse the other.
 - Set up IndexNow on publish, update and delete for Bing and the other engines that use it. Do not count on it for Google.
-- After a fix, request indexing for up to about ten key URLs by hand, resubmit the sitemap, and press validate in the report. Then wait.
+- After a fix, request indexing for a few key URLs by hand (there is a daily limit), resubmit the sitemap, and press validate in the report. Then wait. A recrawl can take days or weeks.
 
 ## Places a quick pass misses
 - `X-Robots-Tag` on PDF files or on a whole folder.
@@ -261,7 +262,7 @@ Undo       how to go back
 
 ## Rules that matter
 - Do not sell crawl budget work to a fifty page site.
-- Keep each HTML file and each resource under 2 MB, with the main content and key tags early in the file. Google documents a fetch limit per file, so check its current value for very large pages.
+- Keep each HTML file and each script or style file under 2 MB before compression, with the main content and key tags early in the file. Googlebot reads the first 2 MB for Search and drops the rest. For a PDF the limit is 64 MB. Checked 26 December 2026.
 - Links must be plain `<a href>` elements.
 - For "Crawled, currently not indexed" look at the page's worth and at duplicates before you look for a technical switch.
 
@@ -292,16 +293,16 @@ The finding as it goes into the report.
 
 | URL or pattern | Found | Why it matters | Fix | Severity |
 |---|---|---|---|---|
-| `/running-shoes/?color=` and `&size=` | noindex together with a canonical to the category | The two tags ask for different things, so search engines may pick either, and the noindex can be passed to the category | Nobody searches for blue in size 9 as a page, so keep the noindex, make the canonical point to the URL itself and leave the filter out of the sitemap | Blocker |
+| `/running-shoes/?color=` and `&size=` | noindex together with a canonical to the category | The two tags ask for different things. The canonical asks for the page to be folded into the category, and the noindex removes it from search | Nobody searches for blue in size 9 as a page, so keep the noindex, make the canonical point to the URL itself and leave the filter out of the sitemap | Blocker |
 
 ## Illustration
 Amazon is a familiar case of filters at scale. A single category can be narrowed by brand, price, rating, size and seller, so the possible combinations run far past the number of products. The lesson for a smaller shop is the decision in step 6, applied to a made up shoe store. "Waterproof hiking boots" is something people type, so it earns a clean page with its own text. "Waterproof hiking boots, size 9, under 80, sorted by rating" is a useful view for one visitor and should never be a link a crawler can follow. Nothing here describes how Amazon sets its own rules.
 
 ## Practical notes
-- The URL Inspection API has a daily limit for each property. Look up the current one, then plan a sample of every template within it.
-- A search engine may work from a stored copy of robots.txt for a while. Test the live file, then allow a day.
-- The removals tool hides a URL for a limited time. It does not delete anything, so pair it with a noindex, a 404 or a login.
-- Do not rely on `Crawl-delay` to slow a search bot, or on `rel="next"` and `rel="prev"` to join a list. Use server capacity for the first and plain links for the second.
+- The URL Inspection API allows 2,000 checks a day for each property. Plan a sample of every template within it.
+- Google keeps a copy of robots.txt for up to 24 hours, longer when the live file fails. Test the live file, then allow a day.
+- The removals tool hides a URL for about six months. It does not delete anything, so pair it with a noindex, a 404 or a login.
+- Google does not support `Crawl-delay`. Do not rely on `rel="next"` and `rel="prev"` to join a list either. Use server capacity for the first and plain links for the second.
 - A page that stays noindex may be crawled less over time, so links on it should not be the only path to other pages.
 - Report counts lag by several days. Compare dates before saying a fix did not work.
 

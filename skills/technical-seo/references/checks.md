@@ -9,6 +9,7 @@ Tick a line only after looking at a real response. Mark each one pass, fail, not
 - G Links and pagination, H Parameters and filters, I Copies and thin sets
 - J Checks by site type
 - K Release and monitoring
+- Where the search engine facts come from
 - How to sample, and how to record a line
 
 ## Which groups to run first
@@ -60,9 +61,9 @@ Tick a line only after looking at a real response. Mark each one pass, fail, not
 
 ## D. Index rules and canonicals
 - [ ] **D1 Money pages are open.** Check meta robots and `X-Robots-Tag` on every money page. Fault. noindex, none or unavailable_after. Fix. Trace it to the page setting, the template, the plugin or the server, in that order.
-- [ ] **D2 One robots tag.** Count robots tags in the rendered HTML. Fault. Two that disagree. Fix. Keep one source. The stricter one is likely to win, so assume the page is out until fixed.
+- [ ] **D2 One robots tag.** Count robots tags in the rendered HTML. Fault. Two that disagree. Fix. Keep one source. Google applies the stricter rule, so assume the page is out until fixed.
 - [ ] **D3 Files.** Request a PDF and an image with headers shown. Fault. An old price list in search, or a noindex on images you want found. Fix. Set the header by file type.
-- [ ] **D4 One canonical, in the head.** Count canonical tags and note where they sit. Fault. Two, or one pushed into the body by a broken tag above it. Fix. Remove the second source, and close the head correctly.
+- [ ] **D4 One canonical, in the head.** Count canonical tags and note where they sit. Fault. Two, or one that sits below an element that does not belong in the head. Fix. Remove the second source, and close the head correctly.
 - [ ] **D5 Canonical is a full address.** Look for the scheme, host and path. Fault. Relative, http, staging or a wrong host. Fix. Build it from one site setting.
 - [ ] **D6 Canonical target is alive.** Request each target. Fault. A redirect, 404, noindex or blocked page. Fix. Point at the final 200 page.
 - [ ] **D7 No chain of canonicals.** Check that the target names itself. Fault. A points to B and B points to C. Fix. Point A straight at C.
@@ -95,7 +96,7 @@ Tick a line only after looking at a real response. Mark each one pass, fail, not
 - [ ] **F9 Console errors.** Read the console on one URL per template. Fault. An error that stops later scripts from adding content. Fix. Repair it, then compare raw with rendered again.
 - [ ] **F10 Text survives without fonts and styles.** Turn styles off. Fault. Text held in CSS `content`, a canvas or a picture. Fix. Move it into the HTML.
 - [ ] **F11 The mobile version is complete.** Compare text, links and structured data at phone width with the desktop version. Fault. Something is removed, not folded. Fix. Serve the same content to both.
-- [ ] **F12 The head is not broken.** Validate the head. Fault. An `<img>`, `<div>` or `<iframe>` inside it, which can end the head early and leave later tags in the body. Fix. Move that element down, often a tracking pixel.
+- [ ] **F12 The head is not broken.** Validate the head. Fault. An `<img>`, `<div>` or `<iframe>` inside it. Google stops reading the head at the first element that is not allowed there, so later tags are lost. Fix. Move that element down, often a tracking pixel.
 
 ## G. Links and pagination
 - [ ] **G1 No orphans.** Compare the sitemap with the URLs reached by links. Fault. A listed page with no link in. Fix. Link it from its parent and one sibling, or retire it.
@@ -178,3 +179,25 @@ Test     curl -sI on that address, 301 to https, 14 March 10:20
 Fix      build the canonical from the site address setting, https and trailing slash
 Recheck  request three categories, expect the canonical to equal the address bar
 ```
+
+## Where the search engine facts come from
+Read on 26 December 2026. Look again before you quote a number, because these pages change.
+
+| Fact used in this skill | Source |
+|---|---|
+| robots.txt 4xx, 5xx, 24 hour copy, longest rule, letter case, one group per bot, no `Crawl-delay` | [Google, robots.txt rules](https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt) |
+| Stricter robots rule wins, noindex needs a crawl | [Google, robots meta tag](https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag) |
+| 2 MB per file, 64 MB per PDF | [Google, Googlebot](https://developers.google.com/search/docs/crawling-indexing/googlebot) |
+| Sizes at which crawl budget matters | [Google, crawl budget guide](https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget) |
+| 50,000 URLs, 50 MB, `priority` and `changefreq` ignored, honest `lastmod` | [Google, build a sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) |
+| Canonical signals and the `Link:` header | [Google, canonical URLs](https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls) |
+| Elements that end the head early | [Google, valid page metadata](https://developers.google.com/search/docs/crawling-indexing/valid-page-metadata) |
+| Filters | [Google, faceted navigation](https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation) |
+| Status codes and slower crawling on 5xx and 429 | [Google, HTTP status codes](https://developers.google.com/search/docs/crawling-indexing/http-network-errors) |
+| 503 for one to two days | [Google, pause a site](https://developers.google.com/search/docs/crawling-indexing/pause-online-business) |
+| Paywall markup | [Google, paywalled content](https://developers.google.com/search/docs/appearance/structured-data/paywalled-content) |
+| Real Googlebot | [Google, verify requests](https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot) |
+| Status names, validation, "submitted" | [Search Console Help, page indexing report](https://support.google.com/webmasters/answer/7440203) |
+| 2,000 inspections a day | [Google, Search Console API limits](https://developers.google.com/webmaster-tools/limits) |
+| Domain property | [Search Console Help, add a property](https://support.google.com/webmasters/answer/34592) |
+| Removals for about six months | [Search Console Help, removals tool](https://support.google.com/webmasters/answer/9689846) |

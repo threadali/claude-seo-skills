@@ -19,10 +19,10 @@ Statuses as they appear in the Search Console page indexing report. Check three 
 | Duplicate without user selected canonical | Copies with no canonical | Compare the URL with the one Google chose | Add a self canonical to the main one, point the copy to it or redirect |
 | Duplicate, Google chose different canonical than user | Your canonical disagrees with links, sitemap, redirects or content | List every signal for both URLs. Links, sitemap, hreflang, redirect, text | Make all of them name the same URL. If the texts are the same, change one or accept Google's choice |
 | Soft 404 | A 200 page that reads as empty or missing | Look at the rendered page. Empty list, "no results", error text, or a redirect to the home page | Return 404 or 410, or give the page real content |
-| Server error (5xx) | Overload, timeouts, broken code on one template | Time of the errors against logs and releases | Fix the cause, then validate |
+| Server error (5xx) | Overload, timeouts, broken code on one template. Google treats a 429 as a server error too | Time of the errors against logs and releases | Fix the cause, then validate |
 | Redirect error | Loop, too many hops, or an empty address | Follow each hop | One hop to a 200 page |
 | Blocked due to unauthorized request (401) or access forbidden (403) | Login or firewall | Fetch as a crawler and check the firewall log | Allow verified search bots, or accept it for private pages |
-| Blocked due to other 4xx issue | Often 429, too many requests | Rate limit rules | Raise the limit for verified bots |
+| Blocked due to other 4xx issue | A 4xx code with no status of its own | Request the URL and read the exact code | Correct the rule or route that returns it |
 | Indexed, though blocked by robots.txt | Others link to a blocked URL | Should it be in search | Should not. Allow the crawl and add noindex. Should. Remove the block |
 | Page indexed without content | Google could not read the text | Rendered HTML in URL Inspection | Fix rendering, or remove cloaking by a firewall |
 
@@ -36,4 +36,4 @@ Statuses as they appear in the Search Console page indexing report. Check three 
 | Submitted pages are fine, all the trouble is in "all known pages" | Mostly normal. Look for waste URLs only |
 
 ## After the fix
-Press validate once per reason. Validation can take weeks and may end early when a URL still fails. The indexed count for the template's own sitemap file is the clearer measure.
+Press validate once per reason. Google says validation takes up to about two weeks, sometimes much longer, and it stops at the first URL that still fails. The indexed count for the template's own sitemap file is the clearer measure.
