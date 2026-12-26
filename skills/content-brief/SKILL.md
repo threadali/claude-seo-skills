@@ -40,6 +40,17 @@ If the business and a source disagree on a fact, stop and ask which is right. Do
 
 Skeletons for each, with the job of every section, are in `references/page-types.md`.
 
+**What the kind of business changes.**
+
+| Business | Best source of proof | Extra line in the brief |
+|---|---|---|
+| Shop | Returns, reviews, the item in your hands | Which products and filters the text may name |
+| Local service | Job sheets, photos, the person who does the work | The area it is true for |
+| Software | Usage data with private details removed, support tickets | The version and date of every screen shown |
+| Publisher | Interviews, own tests | Paid links and who paid |
+| Business services | Past projects with permission | What may not be said about a client |
+| Health, money, law | Official bodies, a qualified reviewer | Reviewer's name, and what the page must not advise |
+
 ## Questions worth asking
 Ask at most three, with your recommended answer first.
 1. Which angle? (after step 5, with the options shown)
@@ -54,6 +65,9 @@ Ask at most three, with your recommended answer first.
 | Search Console for the page or folder | Real wording, existing rankings | skipped: no access |
 | Live sitemap | Links that exist | skipped: links are placeholders |
 | Approved facts and product documents | Proof | skipped: every claim needs proof |
+
+## Checks along the way
+`references/checks.md` holds 61 lines in ten groups that follow the numbered fields, each with the fault and the fix. Tick groups A to C before you offer angles, D when the person has picked, E to H as you fill the form, and I and J last. The same file has the way to read a ranking page, the seven questions that get proof out of an expert, and how to trace a figure to its first source.
 
 ## The method
 
@@ -167,10 +181,31 @@ Issue at 80 or more. Between 60 and 79 fix the weakest part first. Under 60 it i
 - Units, currency, seasons and law for the reader's country.
 - What the sales team tells people that the page would contradict.
 
+- A template block on the target site (author box, related posts, banner) that will push the answer down whatever the brief says.
+- The words the business is not allowed to use, such as a rival's trademark or a banned claim.
+- An existing page that will lose its main link or its reason to exist once this one is live.
+
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| Ranking pages all say the same and are right | Do not argue with them. Win on proof, format or a reader they ignore |
+| The person picks an angle with no proof | Say so once. Then plan how to get the proof, and hold the writing until it exists |
+| The business wants the product in every section | Two or three places where a problem was raised. Show what the ranking pages do |
+| Results are mixed between guide and shop | Brief the type nearest to what is sold, with the other's main question as a section |
+| The expert and the ranking pages disagree | Follow the expert if there is a record to show, and explain the difference on the page |
+| The subject deserves 4,000 words | Look for the second page inside it |
+| There is no time to read the results | Give an outline, call it an outline, and score it |
+
+## Several briefs at once
+Do steps 1 and 2 for all of them first. Clashes between two briefs show up there and cost nothing to fix. Then write one brief in full, get it approved, and use it as the pattern for depth and voice. Give each its own angle and its own opening. Two briefs with the same ours only section mean one page too many.
+
 ## Output
 One file, `seo/brief-<slug>.md`, in the fixed numbered fields of `references/brief-template.md`. It is a form, so keep the field order. Put the angle options, the ranking page rows and the evidence list in it as tables. Above the form write five bullets. The answer in one line, the chosen angle, the two ours only sections, what proof is still missing and from whom, and the brief's score.
 
+**When the writer sends a question back,** answer it in the brief, not in a message. The brief is what `content-qa` will grade against, so a decision that lives in chat becomes a failed line later. Add the date beside the changed field.
+
 ## The brief is done when
+- Every line in the check list that fits this page type is ticked, or named as not checked with a reason.
 - Results were read live or pasted, with the date, or the brief says they were not.
 - The site was checked for a page that already ranks.
 - A person picked the angle, or it is marked "suggested, not confirmed".
