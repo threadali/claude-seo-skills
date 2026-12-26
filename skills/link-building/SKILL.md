@@ -47,6 +47,9 @@ The live page and the live search results for whether a site is real. A named li
 | List of partners, suppliers, members, events | Links you are nearly owed | Ask the owner |
 | Mentions of the brand without a link | Easy requests | skipped: searched by hand, first three pages |
 
+## Checks along the way
+`references/checks.md` holds 75 lines in eleven groups, each with the fault and the fix, and a table of which groups fit which job. It also shows how to find mentions without a link, how to test an asset idea before building it, how to make a small data study that holds up, how to answer a journalist, and how to clean up bought links.
+
 ## The method
 
 ### Step 1. Set targets and the gap
@@ -127,6 +130,18 @@ Each quarter compare new domains, lost domains, positions of target pages and vi
 
 A wrong disavow file can hurt, so it needs a clear yes from the owner and a saved copy.
 
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| A good site asks for a small editing fee | It is payment. Marked as sponsored, or no |
+| The client insists on buying | The warning once, in writing. Then help them choose well, marked, and keep it apart from earned links |
+| A respected site offers only nofollow | Take it if their readers are your buyers |
+| A rival has far more links | Compare the pages that rank, not the totals. Start where the gap is small |
+| A tool score is low and the site is clearly alive | Accept it, and write down why |
+| Nobody answers | Change the asset or the people, not the number of reminders |
+| An agency reports 40 links | Open ten at random and go through groups F and J |
+| The best contact is a friend of the owner | Fine, if the link helps the reader and is told as it is |
+
 ## Places a quick pass misses
 - The site is real and only its guest post folder is for sale. Look at the last ten guest posts.
 - "Write for us" pages with a hidden price in the reply.
@@ -152,6 +167,7 @@ Save tables as `seo/links-<date>.csv` and drafts as `seo/outreach-<date>.md`. Th
 - No single sales phrase is planned for more than one or two links.
 - Every draft has a true, specific first line and was not sent.
 - Any paid placement is marked and approved.
+- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
 - The person knows to expect results over a quarter or more.
 
 ## Rules that matter
