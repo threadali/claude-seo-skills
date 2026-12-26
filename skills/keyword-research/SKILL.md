@@ -42,10 +42,25 @@ Tools disagree on volume because each models it in its own way. Pick one tool fo
 | New country or language | Native searches in that language | Never translate a list. See `international-seo` |
 | One page only | The page and its queries | Stop after step 6 and go to `on-page-seo` |
 
+**What the site type changes in the list itself.** Step by step recipes are in `references/checks.md`.
+
+| Site type | Where the best rows come from | Groups people forget | Typical page mix |
+|---|---|---|---|
+| Shop | Catalogue, filters, site search | Sizes, parts, care, returns | Mostly categories, some guides |
+| Local | Job records, calls | Problems before the service, urgent words | Services, a few areas, problem guides |
+| Software | Sales calls, tickets, rivals' names | Templates, integrations, "alternative" | Jobs, comparisons, docs |
+| Publisher | Own archive | Old posts on the same question | Hubs and lasting guides |
+| Business services | Tenders, first calls | What the buyer must show the boss | Services, cost, checklists |
+
 ## Questions worth asking
 1. What do you sell, to whom, and what do you not want to be found for? Default. Take it from the site and list what you assumed.
 2. Which country and language? Default. The site's main market.
 3. Do you have Search Console or a keyword tool export? Default. Free sources only, volume "not counted".
+
+## Checks along the way
+`references/checks.md` holds 54 lines in nine groups, A to I, each with the fault and the fix. Run A before gathering, B and C before anyone looks at intent, D and E before any page is named, and F to I before the map is shown. It also holds the three minute way to read a results page, the Search Console filters, the spreadsheet formulas and the hard grouping cases.
+
+Read the rows yourself. A script can count shared results. It cannot see that "how to fix" and "repair" are two different people.
 
 ## The method
 
@@ -173,9 +188,39 @@ The map is a table, saved as `seo/keyword-map-<date>.csv`. One row per keyword, 
 | source, checked | Where it came from. "live", "pasted" or "assumed" |
 | priority, notes | Group score and wave |
 
+A finished group, as it looks in the file (illustrative, columns shortened).
+
+| keyword | group | volume | intent | question | stage | page_type | existing_url | checked | notes |
+|---|---|---|---|---|---|---|---|---|---|
+| espresso machine descaling | G14 | not counted | informational | How do I descale it | after purchase | guide | none | live, 12 March | 6 guides, 2 videos, 2 shops. Nobody shows a plumbed in machine. Score 65, second wave |
+| how to descale espresso machine | G14 | not counted | informational | How do I descale it | after purchase | guide | none | live, 12 March | 4 of 5 results shared with the row above |
+| espresso machine descaler | G15 | not counted | transactional | Which descaler do I buy | after purchase | category | /care/descalers/ | live, 12 March | 8 shops. 0 shared with G14. Link both ways |
+
 Above the map write a short summary in bullets. The seed, country, date and tool. Number of keywords, groups and pages. The five groups to start with and why. Clashes found. Groups left out with the reason. Then one line per missing source, such as `skipped: no keyword tool, volume not counted`.
 
+**How the person confirms it.** Do not send 600 rows and ask "is this fine". Show the seed and what was left out, then the first wave groups with the question each answers, then the clashes that need a decision. Ask them to strike what they would never sell and to name what is missing. Their two missing items are often the best ones in the map.
+
+## Judgement calls
+| Situation | Do this |
+|---|---|
+| The owner wants a famous head term | Show who ranks and what they have. Plan the narrower group first and keep the head term as the hub's goal |
+| Zero volume, but sales hears it weekly | Keep it. Score demand on the signal and write it beside the row |
+| High volume, results are all definitions, the firm sells to experts | Later list. The readers are students |
+| A rival ranks for something off your subject | Leave it. Their map is not yours |
+| Tool and Search Console disagree | Trust your own impressions where you already rank on page one |
+| The results change from day to day | The search engine is unsure. Plan the type you serve best and check again in a month |
+| An AI summary answers it all | Keep the page only if the reader needs a next step, a tool or a choice |
+| The best page for the group is the home page of a rival | Look for the narrower search behind it |
+| Two teams own two halves of one group | One page, one owner. Settle that before the brief |
+
+## Keeping the map alive
+- Add the date to every wave. After a page goes live, write its URL in `existing_url` on the same day.
+- After about 90 days export the queries of each new page. Queries it earns that are not in the map become rows. Queries that belong to another group are an early sign of a clash.
+- Read the first wave's results pages again every six months, or when a page drops. Page types change.
+- Never paste a new tool export over the file. Add rows with a new date and run the checking script again.
+
 ## The map is done when
+- Groups A to I of the check list are ticked, and lines not checked are named with a reason.
 - Every keyword has an intent, a question and a stage.
 - Every keyword is in exactly one group and no two groups answer the same question with the same intent.
 - Every group has one page type and one target, new or existing.
