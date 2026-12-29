@@ -13,7 +13,7 @@ Take one published page and one search, find why the page loses to the ones abov
 
 ## Ground rules
 - **One page, one main search.** If the page tries to win two different intents, split it or pick one.
-- **Suggest, never publish.** Every change is a row the person says yes or no to.
+- **Suggest, never publish.** Nothing changes on the live page before a clear yes. One yes can cover the whole sheet.
 - **Never change a URL that ranks** without a redirect, a strong reason and a clear yes.
 - **Never remove** a section that earns clicks or links before checking which queries it holds.
 - **Never invent** results, prices, reviews or expertise to fill a gap. A gap the business cannot fill honestly stays open and is listed.

@@ -13,7 +13,7 @@ An internal link tells readers and search engines that two pages are related, wh
 
 ## Ground rules
 - **Only real URLs.** Targets come from the live sitemap, a crawl, or a list the person gave. Never guess or build a URL by hand. With none, plan with clear placeholders (pillar, post 1 to post 14) and ask for the list.
-- **Suggest first.** Every link is a row the person confirms before a page is edited.
+- **Suggest first.** No page is edited before a clear yes. One yes can cover the whole plan.
 - **Links serve the reader.** If a sentence has to be bent to hold the anchor, the link belongs elsewhere.
 - **Do not remove** a link from the menu or footer without checking how many visits and pages depend on it.
 - **One anchor per target.** Never the same anchor for two targets.
@@ -26,7 +26,7 @@ A crawl with rendering for the links that exist. The topical map for parents. Se
 |---|---|
 | New site, few pages | Menu, hub pages and one link up from each page. Skip the audit |
 | Established blog, no plan | Audit, then links from the strongest articles to money pages |
-| New page going live | Three to five links in from related pages on the same day |
+| New page going live | Links in from the most related pages on the same day |
 | One pillar and its articles | The full pattern in step 4, in both directions |
 | Online shop | Breadcrumbs, related categories, guides to categories, sold out products to live ones |
 | After a merge or move | Repoint every link at the final URL before adding any |
@@ -74,10 +74,10 @@ Judge what it prints.
 | Links only in menu or footer | The page matters | Add links in body text |
 
 ### Step 3. Rank the pages
-Give each page two marks. **Need.** Money pages first, then pillars and pages at positions 4 to 20, then the rest. **Strength.** Links from other sites, clicks, links in, and how close to home. The best new link goes from a page with high strength to a page with high need on the same subject.
+Judge each page on two things. **Need.** Money pages first, then pillars and pages at positions 4 to 20, then the rest. **Strength.** Links from other sites, clicks, links in, and how close to home. The best new link goes from a page with high strength to a page with high need on the same subject.
 
 ### Step 4. Plan links for each page
-- Up. At least one link to its parent or pillar, high in the text.
+- Up. A link to its parent or pillar, high in the text.
 - Down. A pillar links to each supporting page from the section that touches its subject, not only from a list at the end.
 - Across. One link to the closest sibling. Ask what the reader wants next.
 - Forward. One link towards the page that sells, where the text raises the need.
@@ -99,7 +99,7 @@ The anchor must fit the target's main search and must not be another page's main
 Put the link in a sentence that already talks about the target, or write one short sentence that gives a reason to click. The most important link goes in the first third. Never in a heading, never two links side by side, never the first words of the page.
 
 ### Step 7. Stay in budget
-Ideally two to five body links for each thousand words, more on a hub whose job is to send people on. When over, cut in this order. Repeats of one target, vague anchors, links to low value pages, links that lead away from the page's goal.
+As many body links as a reader would use, often two to five for each thousand words, more on a hub whose job is to send people on. When there are too many, cut in this order. Repeats of one target, vague anchors, links to low value pages, links that lead away from the page's goal.
 
 ### Step 8. Deal with templates
 | Element | Good looks like |
@@ -114,17 +114,15 @@ Ideally two to five body links for each thousand words, more on a hub whose job 
 ### Step 9. Log it, then check it
 Each link gets a row with a status. After the edit, crawl the changed pages and confirm the link is in the HTML, answers 200 and has the right anchor. Then run the script again and compare the two tables.
 
-## Score the link structure
-| Part | Points | Full marks |
-|---|---|---|
-| No orphans among pages that should rank | 25 | None |
-| Money pages within three clicks | 20 | All |
-| Money pages with five or more body links from related pages | 20 | All |
-| Links up and down inside each group | 15 | Complete |
-| Anchors clear and unshared | 10 | No conflicts |
-| No links to redirects or errors | 10 | None |
+## Judge the link structure
+Say how each part stands, with the count and the worst example.
+1. No orphans among pages that should rank.
+2. Money pages are a few clicks from home and have body links from the pages closest in subject.
+3. Links run up and down inside each group.
+4. Anchors are clear and unshared.
+5. Nothing links to redirects or errors.
 
-Take off points in proportion to the share that fails. The pass line is 80. An orphan money page caps the score at 60.
+An orphan money page comes first, whatever else is fine. Then the fault that keeps the most useful pages out of reach.
 
 ## Places a quick pass misses
 - Links that exist only after a click, in a script menu or a "load more" list.
@@ -149,7 +147,7 @@ Take off points in proportion to the share that fails. The pass line is 80. An o
 | A plugin suggests hundreds of links | Take it as a list of mentions. Pick by the reader's next step |
 
 ## Output
-Tables, saved as `seo/internal-links-<date>.csv`, with a short bullet summary on top (score, orphans, the five links to add first).
+Tables, saved as `seo/internal-links-<date>.csv`, with a short bullet summary on top (the main fault, orphans, the links to add first).
 1. Anchor list. Target URL, its anchor, its rank.
 2. Link plan. The most useful first.
 
@@ -162,13 +160,13 @@ Tables, saved as `seo/internal-links-<date>.csv`, with a short bullet summary on
 Where a sentence has to change, give the new sentence in full.
 
 ## Done means
-- Every page that should rank has at least one body link from a related page, and money pages have several.
+- Every page that should rank has a body link from a related page, and money pages have several.
 - Every supporting page links up, and each pillar links down to all of its pages.
 - No target shares its anchor.
 - Nothing links to a redirect, an error or a noindex page.
 - Every new link was seen on the live page.
-- The person approved each edit.
-- Every line in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
+- The person said yes to the plan before any page was edited.
+- Lines in `references/checks.md` that fit the site and were not checked are named.
 
 Look again monthly on an active site, quarterly on a quiet one, and after every migration.
 

@@ -49,8 +49,8 @@ The bar follows the topic, not the site. A recipe blog that gives dosing advice 
 4. What you can see.
 
 ## Questions worth asking
-1. Who really wrote this and what have they done in the field? Default. "Not known", scored as missing.
-2. Did you test, use or visit what the page describes? Can you prove it? Default. Scored on what the page shows.
+1. Who really wrote this and what have they done in the field? Default. "Not known", marked as missing.
+2. Did you test, use or visit what the page describes? Can you prove it? Default. Judged on what the page shows.
 3. Who legally owns the site? Default. Taken from the terms or register, marked "to confirm".
 
 ## Data and what it adds
@@ -78,7 +78,7 @@ Read it in full, tabs and footnotes open. For each page write down.
 4. What would an expert say is missing or wrong? Mark for the reviewer.
 5. What does the page want from me, and is that hidden?
 
-### Step 3. Score the page signals
+### Step 3. Mark the page signals
 Use `references/scorecard.md`. Mark each present, weak or missing, and paste the evidence. For the reviewer the question is "could I check this in two minutes?"
 
 | Signal | Present | Weak | Missing |
@@ -122,22 +122,22 @@ One of these outweighs many good signals.
 For the main search of each sampled page, note what they show that this page does not. Named experts, tests, data, dates, reviews. This turns general advice into a gap list. If they show none of it either, say so, since that lowers the urgency.
 
 ### Step 9. Grade and order
-| Part | Points | Strongest proof |
+| Part | Strongest proof |
+|---|---|
+| Trust | Clear ownership, contact details, accurate dated content, honest selling |
+| Experience | Original photos, own results, real cases |
+| Expertise | Named people with a checkable background, first sources, correct depth |
+| Authority | Mentions by known sites in the field, independent reviews |
+
+Write one or two sentences per part, then give the grade a doubtful reader would give. Trust weighs most, because the rest means little without it.
+
+| Grade | When | Next |
 |---|---|---|
-| Trust | 40 | Clear ownership, contact details, accurate dated content, honest selling |
-| Experience | 20 | Original photos, own results, real cases |
-| Expertise | 25 | Named people with a checkable background, first sources, correct depth |
-| Authority | 15 | Mentions by known sites in the field, independent reviews |
+| Strong | The reader finds enough reason to believe it, and nothing speaks against it | Keep it up, work on authority |
+| Fair | Believable, with weak signals an honest fix can cure | Fix weak signals on money pages |
+| Poor | A trust breaker, or a missing strict signal on a strict topic | Fix before publishing more |
 
-Give each part the share of its signals that are present, counting weak as half. On a strict topic any missing strict signal caps the total at 59. A trust breaker caps it at 39.
-
-| Total | Grade | Next |
-|---|---|---|
-| 80 to 100 | Strong | Keep it up, work on authority |
-| 60 to 79 | Fair | Fix weak signals on money pages. 60 is the pass line for light and middle topics, 80 for strict ones |
-| Under 60 | Poor | Fix before publishing more |
-
-The number is this skill's own way to compare pages. It is not a figure from a search engine.
+This is a judgement with reasons. It is not a figure from a search engine.
 
 ### Step 10. Write the fixes
 Trust first, because nothing else counts without it. Then experience, expertise and authority, which is the slowest.
@@ -192,7 +192,7 @@ Save as `seo/eeat-<domain>-<date>.md`. The verdict and page notes are short bull
 - Company facts agree everywhere, or each difference is listed.
 - The brand and every author were looked up outside the site.
 - No proposed fix asks anyone to claim something untrue.
-- Every group in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the site and were not checked are named.
 - The report says that this is a judgement and not a ranking score.
 
 ## Rules that matter

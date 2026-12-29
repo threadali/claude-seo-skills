@@ -1,6 +1,6 @@
 # Image checks and techniques
 
-SKILL.md holds the method, the file rules and the score. This file holds the lines to tick with the image open in front of you, and the techniques for large sites. A line about what an image shows can be ticked only by someone who has looked at it. A fail carries the page, the file name and what was seen.
+SKILL.md holds the method and the file rules. This file holds the lines to tick with the image open in front of you, and the techniques for large sites. A line about what an image shows can be ticked only by someone who has looked at it. A fail carries the page, the file name and what was seen.
 
 ## Contents
 - Which groups to run

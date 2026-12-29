@@ -76,7 +76,7 @@ On a big site do this for templates, best sellers and the 50 most seen pages.
 | Decoration | Empty, written as `alt=""`, so screen readers skip it |
 | Image of text | The text itself. Better still, use real text |
 
-- Under about 125 characters. One sentence.
+- One sentence, usually. As long as the picture needs and no longer.
 - No "image of" or "picture of". The tag already says it is an image.
 - Use the search phrase only when it is a true description of the image. One phrase, once.
 - Two different images never share the same alt text. Product angles differ ("side view", "sole", "on foot").
@@ -159,17 +159,16 @@ Fix the template before single images. One change to the image component can fix
 | The page is slow and the images are fine | Say so and hand over. Do not squeeze them further |
 | An image might need a longer description | Put the content in the page, keep the alt short |
 
-## Score the images
-| Part | Points | Full marks |
-|---|---|---|
-| Alt text true, useful, unique | 30 | Every content image |
-| First screen image loads right | 20 | In HTML, not lazy, high priority |
-| Size, format and weight | 20 | None wider than needed or heavy |
-| Width and height set | 10 | All |
-| Match with the page and rights known | 10 | All checked |
-| Findable, stable, named in data | 10 | All |
+## Judge the images
+Say how each part stands, with the count behind it.
+1. Alt text is true, useful and unique on every content image.
+2. The first screen image is in the HTML, not lazy, with high priority.
+3. No image is wider than needed or heavy.
+4. Width and height are set.
+5. Images match the page, and the right to use them is known.
+6. Images can be found, keep their address and are named in the data.
 
-80 is the pass line. If images were not seen, leave alt text out of the score and say so.
+Then name the one fix that helps most people. A picture of the wrong product comes first, then a slow main image, then missing alt text. If images were not seen, say that alt text was not judged.
 
 ## Places a quick pass misses
 - The `alt` that differs between the list, the product page and the zoom view.
@@ -203,7 +202,7 @@ Save as `seo/images-<slug>-<date>.csv`. The sheet is a table. The summary and te
 - The main image was tested on a phone, loads first and does not make the page jump.
 - No image shows a wrong product, an old price or another company's mark.
 - The template was fixed and a new upload was checked.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
 - Renamed files have redirects.
 
 ## Rules that matter

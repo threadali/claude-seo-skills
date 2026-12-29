@@ -1,6 +1,6 @@
 # Link checks and techniques
 
-`references/vetting.md` scores one prospect and `references/outreach.md` holds the messages. This file covers the campaign around them. Tick a line after doing it. A fail carries the address, what was found and the date.
+`references/vetting.md` judges one prospect and `references/outreach.md` holds the messages. This file covers the campaign around them. Tick a line after doing it. A fail carries the address, what was found and the date.
 
 ## Contents
 - Which groups to run
@@ -71,12 +71,12 @@
 
 ## F. Reading a prospect by eye
 Five minutes, before any tool.
-- [ ] **F1 Would you send a customer there?** Fault. No. Fix. Out, whatever the score.
+- [ ] **F1 Would you send a customer there?** Fault. No. Fix. Out, whatever a tool says.
 - [ ] **F2 It has a subject.** Read the last twenty titles. Fault. Loans, pets, casinos and roofs. Fix. Out.
 - [ ] **F3 Writers exist.** Search one name. Fault. No trace, or one face with three names. Fix. Out.
 - [ ] **F4 Links in the text make sense.** Fault. A gardening text that links to a law firm. Fix. Paid. Out, or only as sponsored.
 - [ ] **F5 There is something beside articles.** Contact, product, people, a community. Fault. Only posts. Fix. Look at the history.
-- [ ] **F6 Someone answers.** Comments, social replies, an events page. Fault. Silence everywhere. Fix. Lower the score for real audience.
+- [ ] **F6 Someone answers.** Comments, social replies, an events page. Fault. Silence everywhere. Fix. Mark real audience as doubtful.
 - [ ] **F7 "Write for us" and prices.** Fault. A list of prices or "dofollow". Fix. It sells links.
 - [ ] **F8 Sister sites.** Fault. The same layout, owner or authors on others that wrote to you. Fix. Treat as one site, normally out.
 

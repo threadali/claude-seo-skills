@@ -43,7 +43,7 @@ Mark each signal present, weak or missing, and paste what you saw. "Strict" mark
 
 ## Grading
 
-Points, caps and bands are in step 9 of the skill. Count present as 1, weak as a half and missing as 0, then take the share within each part. Leave out signals that do not apply, such as shop policies on a blog, and say which.
+The grades are in step 9 of the skill. Do not count signals up. Ask which missing one would stop a doubtful reader, and let that decide. Leave out signals that do not apply, such as shop policies on a blog, and say which.
 
 ## What an author page needs
 

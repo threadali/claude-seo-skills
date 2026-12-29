@@ -17,7 +17,7 @@ The sites that beat you in search are often not the companies you think of as ri
 - **Public pages only.** No logins, no fake enquiries, no trial accounts opened to spy, no scraping behind walls.
 - **Never copy** structure, headings or wording. A rival's site is evidence of demand, not a template.
 - **Fair words.** Say what you saw on their page and when. No guesses about their business, staff or motives.
-- **The person confirms** the competitor set before the deep work, and the moves at the end.
+- **The results choose the set.** Show the competitor set early and go on with it. Stop only if the person's answer would change it.
 
 ## Where the facts come from
 Live results for who competes. Their public pages and sitemaps for what they have. One keyword tool and one backlink tool, named, for estimates. Search Console for your own side. When a tool and the live results disagree on who ranks, the live results win for that day and place.
@@ -58,7 +58,7 @@ Live results for who competes. Their public pages and sitemaps for what they hav
 python scripts/serp_share.py results.csv --me example.com
 ```
 
-The script gives each domain the number of searches it appears in, its share of the results and a weighted share that counts a first place more than a tenth.
+The script gives each domain the number of searches it appears in, its share of the results and a weighted share that counts a first place more than a tenth. The weighting is only a way to sort the list. Look at who ranks before you choose.
 
 ### Step 2. Sort and choose
 | Type | Sells what you sell | How to treat it |
@@ -71,7 +71,7 @@ The script gives each domain the number of searches it appears in, its share of 
 | Giant (encyclopaedia, government) | No | Do not fight head on |
 | Named by the client, absent from results | Yes | Say so plainly. A business rival, not a search rival |
 
-Study three to five. The best teachers are close to your size and win more than you. Show the set and get a yes.
+Study a few, usually three to five. The best teachers are close to your size and win more than you. Show the set and carry on.
 
 ### Step 3. Keyword gap
 List searches where two or more of the studied sites rank in the top ten and you are not in the top twenty. With no tool, build it from step 1 and from the subjects in their sitemaps, and mark demand "not counted".
@@ -115,15 +115,10 @@ For each main search note who holds the answer box, map, video and image rows, q
 ### Step 8. Find what you can add
 For each gap one thing the business can prove that none of them shows. Its own data, a test, a tool, a real case, a price nobody publishes. A gap with nothing to add is parked.
 
-### Step 9. Score the gaps and choose three moves
-| Factor | Points | Full marks |
-|---|---|---|
-| Fit with what is sold | 35 | Leads to a sale |
-| Beatable | 30 | Winners are small, old, thin or off target |
-| Something to add | 20 | Proof in hand |
-| Demand | 15 | Top quarter of the list, or a strong signal |
+### Step 9. Weigh the gaps and choose the moves
+Ask four things of each gap, in this order. Does it lead to a sale? Are the winners beatable, being small, old, thin or off target? Can we add something, with the proof in hand? Do enough people want it? A gap that fails the first is dropped, however large. One that fails the second or third is for later.
 
-70 and over is a move. 50 to 69 is for later. Under 50 is dropped. Choose at most three moves, and say for each who cannot be beaten and how the plan goes around them.
+Choose the few moves worth doing now, usually no more than three. For each give the reason in a sentence, and say who cannot be beaten and how the plan goes around them.
 
 ## How beatable is a winner
 | Sign | Easier | Harder |
@@ -163,16 +158,16 @@ Save as `seo/competitors-<date>.md`, with the raw results in `seo/serp-results-<
 4. Keyword gap. Group, example searches, who ranks, intent, demand, fit, suggested page.
 5. Content gap. Type or subject, who has it, example URL.
 6. Link gap. Linking domain, links to, kind of page that earned it.
-7. Three moves. Pages to build or fix, what we add, effort, expected effect in words, how to measure.
+7. The moves. Pages to build or fix, what we add, effort, expected effect in words, how to measure.
 8. What was not checked and why, then limits.
 
 ## Done means
-- The set comes from counted results, and the person agreed to it.
+- The set comes from counted results, and the person has seen it.
 - Every row about a rival has a URL and a date.
 - No number lacks its tool, or it says "not counted".
 - Each move names what the business can add, with an owner.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
-- At least one thing we already win is listed.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
+- What we already win is listed.
 
 ## Rules that matter
 - A rival's weakness is only useful if the business can do that thing better.

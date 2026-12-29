@@ -15,7 +15,7 @@ Earn links, do not rent them. One link from a real, read, on topic site beats ma
 - **Drafts only.** The person sends every message, from their own name and address. No fake personas, no fake "I was reading your blog".
 - **Never invent** data, quotes, clients, awards or a personal story to win a link.
 - **Paid means marked.** A link paid for with money, goods or favours carries `rel="sponsored"` (the one Google prefers) or `nofollow`. A paid followed link breaks search engine policy for both sites. Say it once, plainly, and let the client decide.
-- **Automatic fails are final.** A site that fails one is out, whatever its score.
+- **Automatic fails are final.** A site that fails one is out, whatever else is good about it.
 - **Ask first before** any spend, any disavow file, any removal request sent in the client's name, and any campaign over about 50 messages.
 - **Respect a no.** One follow up, two at most, then stop. Follow the law on unsolicited email in the recipient's country.
 
@@ -36,7 +36,7 @@ The live page and the live search results for whether a site is real. A named li
 
 ## Questions worth asking
 1. Which pages need links? Default. Pages that match the winners and still sit below them.
-2. What do you have that others would cite (data, tool, expert, story)? Default. Propose three assets.
+2. What do you have that others would cite (data, tool, expert, story)? Default. Propose the assets you can see proof for.
 3. Is paid placement allowed? Default. No.
 
 ## Data and what it adds
@@ -95,7 +95,7 @@ Test before you build. Name ten sites that would link, and the sentence in which
 ### Step 5. Find and check prospects
 Find three to five times the goal, because checking removes many. Sources. Sites linking to two or more rivals, pages that rank for "statistics" or "resources" searches on the subject, authors who wrote about it in the last year, and pages that cite something out of date.
 
-Check each with `references/vetting.md`. Automatic fails first, then the score. 80 and over pass, 60 to 79 conditional, under 60 fail.
+Check each with `references/vetting.md`. Automatic fails first, then a judgement in words. Accept, accept if one named thing is fixed, or refuse.
 
 | What you are offered | Answer |
 |---|---|
@@ -111,7 +111,7 @@ Check each with `references/vetting.md`. Automatic fails first, then the score. 
 Match the asset to the person who needs it. A journalist needs a new fact today. A blogger needs something that improves an existing article. A librarian or teacher needs a stable page for a list. Find the name of the author or editor. Never write to a general inbox first.
 
 ### Step 7. Write one to one
-Four parts, ideally 60 to 120 words. Why this person (one true detail about the exact page). What you have, in one line, with the link. Why their readers would care. A small ask. Subject line of three to eight plain words. Templates to adapt for seven situations are in `references/outreach.md`. Mark every one "draft, not sent".
+Four parts, short enough to read on a phone without scrolling much. Why this person (one true detail about the exact page). What you have, in one line, with the link. Why their readers would care. A small ask. A plain subject line that says what is inside. Templates to adapt for seven situations are in `references/outreach.md`. Mark every one "draft, not sent".
 
 ### Step 8. Check the live link
 In the text of the page, the agreed address, natural anchor, right attribute, page indexable, and not one of forty links on it. Look again after three months. Thank the person.
@@ -157,7 +157,7 @@ Save tables as `seo/links-<date>.csv` and drafts as `seo/outreach-<date>.md`. Th
 2. Targets and gap. Page, search, domains now, top three, goal, why links and not content.
 3. Anchor mix and the anchor plan for each target.
 4. Asset ideas with ten named prospects each, effort and expected effect in words.
-5. Prospects. Site, verdict, score, reasons, approach, person's role, status.
+5. Prospects. Site, verdict, reasons, approach, person's role, status.
 6. Drafts.
 7. Tracker. Target, source, anchor, placement, attribute, live date, checked, visits.
 8. Not checked, then limits.
@@ -167,11 +167,11 @@ Save tables as `seo/links-<date>.csv` and drafts as `seo/outreach-<date>.md`. Th
 - No single sales phrase is planned for more than one or two links.
 - Every draft has a true, specific first line and was not sent.
 - Any paid placement is marked and approved.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
 - The person knows to expect results over a quarter or more.
 
 ## Rules that matter
-- Never accept a site on its score alone.
+- Never accept a site on a tool's score alone.
 - Value by placement. In the body text, then an author line, then a curated list. Give sidebar, footer and sitewide links little value in your count, and comment links none.
 - Some nofollow links are natural. Do not chase a perfect profile.
 - A burst of links is fine when there is news behind it, and odd when there is none.
@@ -190,7 +190,7 @@ One prospect checked, then the reply. A site offers a guest post for 150 dollars
 | Content | No named authors, four or more unrelated links in each post | Guest post farm |
 | Placement offered | In the body, followed, exact match anchor "best accounting software" | Paid followed link with an exact match anchor |
 
-Verdict. Fail. Two automatic fails, so the score is never calculated.
+Verdict. Refuse. Two automatic fails, so the rest is not weighed.
 
 The warning, said once. A paid link that passes ranking credit breaks search engine policy for both sites. If you still want a paid placement on any site, it must carry `rel="sponsored"`, and then it is advertising, not link building. The decision is yours.
 

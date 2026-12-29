@@ -1,6 +1,6 @@
 # Competitor checks and techniques
 
-SKILL.md holds the method and the scores. This file holds the lines to tick while you work, and the techniques behind them. Tick a line after doing it. A fail carries the search or address, what was seen and the date.
+SKILL.md holds the method. This file holds the lines to tick while you work, and the techniques behind them. Tick a line after doing it. A fail carries the search or address, what was seen and the date.
 
 ## Contents
 - Which groups to run
@@ -102,7 +102,7 @@ SKILL.md holds the method and the scores. This file holds the lines to tick whil
 - [ ] **H6 What was said about you.** Fault. A wrong fact went unseen. Fix. Quote it, and find the page it comes from.
 
 ## I. The three moves
-- [ ] **I1 Three at most.** Fault. Nine. Fix. The score decides, then the hours.
+- [ ] **I1 Few enough to do.** Fault. Nine. Fix. Fit with what is sold decides, then the hours.
 - [ ] **I2 Each names what you can add.** Fault. "A better guide". Fix. The data, test, tool, case or price in hand.
 - [ ] **I3 Each names who will stay above you.** Fault. A plan that assumes first place. Fix. Say who is out of reach and which searches go around them.
 - [ ] **I4 One is close.** Fault. All three need half a year. Fix. One move on a page that already ranks 5 to 20.

@@ -8,7 +8,7 @@ Every check answers one of three questions. Is the site real? Is it healthy? Wil
 3. **Fresh pages.** Search `site:prospect.com` limited to the last six months. A publishing site with no new pages in six months is abandoned or dropped, fail.
 4. **History.** Look at archived copies across the years. A change of subject (cooking to finance), long gaps or old spam suggest an expired domain bought for links.
 5. **Identity.** Read About, Contact, Privacy and Terms. Different company names, a fake or mismatched address, or boilerplate naming another business, fail.
-6. **Who they link to.** Check the sites it linked to in the last three to six months. If more than 40 percent of them lost their traffic, fail. Above 25 percent, treat it as already devalued.
+6. **Who they link to.** Check the sites it linked to in the last three to six months. If a large share of them lost their traffic, fail. If it is only some, treat the site as already devalued.
 7. **Content.** Read three to five recent posts. Raw machine text, no named authors, or posts linking out to four or more unrelated sites point to a guest post farm.
 8. **Placement offered.** In the body text and followed if earned. Sidebar, footer or sitewide, decline.
 
@@ -27,18 +27,21 @@ Domain score from two tools, trust and citation scores, monthly organic traffic,
 
 The percentages and scores in this file are working limits from practice. No search engine publishes such limits, so use them to decide what to look at, and write down why when you go against one.
 
-## Score a site that has no automatic fail
-| Part | Points | Full marks | Half | None |
-|---|---|---|---|---|
-| Subject fit | 25 | The page and the site cover your subject | A regular section does | Unrelated |
-| Real audience | 20 | Steady visits, people comment or share, brand is searched | Some of these | None can be shown |
-| Editorial care | 20 | Named authors, edited, says no to things | Mixed | Anything goes |
-| Who it links to | 15 | Real sources, few per page | Some odd ones | Many paid looking ones |
-| Placement | 10 | In the text of a relevant page | Author line or curated list | Footer, sidebar |
-| Place and language | 5 | Your market | Partly | Elsewhere |
-| History | 5 | One subject, no gaps | One change with a reason | Unclear |
+## Judge a site that has no automatic fail
+| Part | Good | Doubtful | Bad |
+|---|---|---|---|
+| Subject fit | The page and the site cover your subject | A regular section does | Unrelated |
+| Real audience | Steady visits, people comment or share, brand is searched | Some of these | None can be shown |
+| Editorial care | Named authors, edited, says no to things | Mixed | Anything goes |
+| Who it links to | Real sources, few per page | Some odd ones | Many paid looking ones |
+| Placement | In the text of a relevant page | Author line or curated list | Footer, sidebar |
+| Place and language | Your market | Partly | Elsewhere |
+| History | One subject, no gaps | One change with a reason | Unclear |
 
 ## Verdict
-Score only after every automatic fail is clear. 80 to 100 pass. 60 to 79 conditional, only with one or two fixable issues or a reason to relax. Below 60 fail.
+Decide only after every automatic fail is clear, and give the reason in one sentence. Subject fit, real audience and editorial care decide. Would you send a customer there?
+- **Accept.** Those three are good and nothing else is bad.
+- **Accept if fixed.** One or two named things can be put right, or there is a reason to relax.
+- **Refuse.** One of the three is bad.
 
 Reasons to relax a floor (write the reason down). Narrow business to business niches can have low traffic. Local sites can have low brand search. Government, education, known institutions and major brands are accepted on identity once the linking page is checked.
