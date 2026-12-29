@@ -37,7 +37,7 @@ A fault in a brief is copied into the draft, the edit and the live page. Tick th
 
 ## D. Angle (fields 8 to 10)
 - [ ] **D1 The obvious angle is named.** Fault. Missing, so the draft slides into it. Fix. One line.
-- [ ] **D2 Two or more options were shown.** Fault. One, given as the only way. Fix. Offer two to four with proof and risk.
+- [ ] **D2 The options were shown.** Fault. One, given as the only way with no reason. Fix. Show the others with proof and risk, or say why only one holds up.
 - [ ] **D3 The angle changes the content.** Take it out of the brief. Fault. The headings stay the same. Fix. It is a slogan. Find one that adds or removes sections.
 - [ ] **D4 The proof exists or has a date.** Fault. "We will find something". Fix. Name the person and the day, or choose another.
 - [ ] **D5 Ours only is really ours.** Fault. It could be written from the ranking pages. Fix. Own data, own photos, own process, an expert's view.

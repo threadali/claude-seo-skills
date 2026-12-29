@@ -47,7 +47,7 @@ Search with the Wikimedia REST search endpoint, 3 pages. Get traffic from the Wi
 2. List the newest 20 items.
 3. Get views where public (YouTube), or shares and comments.
 4. Compute the competitor's median.
-5. Flag items above 1.5 times it as proven. You need at least 3 items with views.
+5. Flag items clearly above it, roughly 1.5 times or more, as proven. You need a few items with views to know what is usual.
 
 ## Review sites
 Search `site:<review site> "<product or category>"`, read public pages only, extract recurring complaints and the reasons people chose it. Quote nothing with names.

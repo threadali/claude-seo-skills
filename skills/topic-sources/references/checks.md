@@ -119,7 +119,7 @@
 
 ## L. After the read
 - [ ] **L1 Same story, one row.** Fault. Five links. Fix. One, with the count of independent sources.
-- [ ] **L2 The file has the right columns.** Run the scoring script on it. Fault. A missing column. Fix. The names in step 7.
+- [ ] **L2 The file has the right columns.** Run the sorting script on it. Fault. A missing column. Fix. The names in step 7.
 - [ ] **L3 Empty is empty.** Fault. Zeros. Fix. Blank cells.
 - [ ] **L4 What each source gave.** Fault. Only a total. Fix. Found and kept for each.
 - [ ] **L5 Requests used.** Fault. Unknown. Fix. Count them in the summary.

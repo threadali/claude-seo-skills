@@ -143,16 +143,15 @@ Rules move, and older guides still promise results that are gone. This list was 
 - **Course info, estimated salary, learning video, special announcement, vehicle listing and practice problem.** No longer shown. Dataset markup is read by Dataset Search only.
 - **Reviews of your own business** on your own site. A page that uses `LocalBusiness` or another `Organization` type for a business that controls those reviews gets no stars. A review widget from another platform counts the same.
 
-## Score the markup
-| Part | Points | Full marks |
-|---|---|---|
-| True and visible | 35 | Every value matches the page |
-| Parses with no errors | 25 | All templates |
-| Right type for each template | 15 | All |
-| Required and useful recommended properties | 15 | All that exist |
-| One linked graph, one Organization | 10 | Stable ids, no doubles |
+## Judge the markup
+Ask in this order, and stop at the first no.
+1. Is every value true and visible on the page? One false value, such as an invented rating, fails the page.
+2. Does every block parse with no errors?
+3. Is the type right for each template?
+4. Are the required properties there, and the recommended ones for which a fact exists?
+5. Is it one linked graph with one Organization, stable ids and no doubles?
 
-80 is the pass line. One false value, such as an invented rating, fails the page whatever the total.
+The first no is the first fix. Then go on down the list.
 
 ## Places a quick pass misses
 - Markup inserted by a review app or tag manager after load.
@@ -181,7 +180,7 @@ Do it in the template and test three pages of it, one of them an odd case such a
 ## Done means
 - Every block parses and passes both tests, or the person has the exact steps to run them.
 - Every value was matched to visible text.
-- Every group in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the site and were not checked are named.
 - Each block has a named owner (theme, plugin, app or template).
 - One Organization `@id` is used across the site, and no `@id` points nowhere.
 - No page has two blocks for the same thing.

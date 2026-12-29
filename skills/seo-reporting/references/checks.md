@@ -1,6 +1,6 @@
 # Report checks and techniques
 
-SKILL.md holds the method, the reading tables and the send score. This file holds the lines to tick before a report leaves, and the techniques for numbers that are hard to read or hard to say. Tick a number only after you have read it back in its source.
+SKILL.md holds the method, the reading tables and the last read before sending. This file holds the lines to tick before a report leaves, and the techniques for numbers that are hard to read or hard to say. Tick a number only after you have read it back in its source.
 
 ## Contents
 - Which groups to run

@@ -190,7 +190,7 @@ For a manager, give parts 1 and 6 on one page, without jargon.
 - The main cause survived step 7.
 - Every ruled out cause names its test.
 - The plan has a date to measure again.
-- Every group in `references/checks.md` is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that were not checked are named.
 
 ## Script
 `scripts/gsc_compare.py` needs Python 3 and nothing else. It takes two Search Console exports of the same kind (pages or queries), gives totals, the share of the loss by kind, and the biggest losers.

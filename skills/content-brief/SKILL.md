@@ -95,7 +95,9 @@ Forums, question sites, reviews and video comments. Collect ten to twenty lines 
 ### Step 4. Name the obvious angle
 The one most ranking pages share, in one line. The page answers it briefly in the first screen because the reader expects it, then spends its length elsewhere.
 
-### Step 5. Offer two to four unique angles
+### Step 5. Offer the unique angles that hold up
+Usually two to four. One is enough when only one has proof.
+
 Places to look for one.
 - Data only you hold.
 - A reader the others ignore.
@@ -205,7 +207,7 @@ One file, `seo/brief-<slug>.md`, in the fixed numbered fields of `references/bri
 **When the writer sends a question back,** answer it in the brief, not in a message. The brief is what `content-qa` will grade against, so a decision that lives in chat becomes a failed line later. Add the date beside the changed field.
 
 ## The brief is done when
-- Every line in the check list that fits this page type is ticked, or named as not checked with a reason.
+- Lines in the check list that fit this page type and were not checked are named.
 - Results were read live or pasted, with the date, or the brief says they were not.
 - The site was checked for a page that already ranks.
 - A person picked the angle, or it is marked "suggested, not confirmed".

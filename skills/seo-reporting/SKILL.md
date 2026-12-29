@@ -49,7 +49,7 @@ By business. A shop reports organic revenue and margin categories. A local busin
 
 ## Set once, keep every month
 1. **One main goal metric** agreed with the client.
-2. **A fixed set of KPIs.** Ideally six to ten. Visibility, traffic, results, authority.
+2. **A fixed set of KPIs.** Few enough to read at a glance, often six to ten. Visibility, traffic, results, authority.
 3. **A fixed list of searches,** split into brand and non brand and by topic group.
 4. **The brand filter,** with every misspelling, written down.
 5. **One definition of AI referral traffic.** Name the referrers counted.
@@ -110,13 +110,14 @@ Three to five sentences in this order. The main goal and its change. Why. The mo
 | "We will continue to optimise" | "Next month we rebuild the three panel pages. Draft on the 10th for your approval" |
 
 ### Step 8. Choose next steps
-Three to five, each tied to a number in the report, with an owner, effort, date and expected effect in words. Drop last month's items that nobody will do, and say so.
+The few that matter, usually three to five, each tied to a number in the report, with an owner, effort, date and expected effect in words. Drop last month's items that nobody will do, and say so.
 
 ## Reporting visits from AI assistants
 - Count sessions whose referrer is a named assistant. List the names in the notes.
 - Some visits arrive with no referrer, so treat the count as a minimum.
 - Do not claim a number for clicks from AI summaries on the results page unless the report you use shows them apart.
 - Naming in answers changes from run to run. If you track it, use fixed questions, several runs and the date.
+- A page quoted as the answer and a brand named as a choice are two results. Report them apart, each with its own next step.
 - Compare the lead rate, not only the number of visits, and note when numbers are too small to compare.
 
 ## Judgement calls
@@ -131,17 +132,16 @@ Three to five, each tied to a number in the report, with an owner, effort, date 
 | The reader wants every keyword | Send the export as a file. Keep the report as it is |
 | Nothing happened this month | A half page. What held, what is under way, when the next change can show |
 
-## Score the report before sending
-| Part | Points | Full marks |
-|---|---|---|
-| Leads with the goal metric | 20 | First sentence |
-| Every large change explained | 25 | With evidence and certainty |
-| Honest about falls | 15 | In the summary |
-| Data checked and labelled | 15 | Sources, dates, definitions |
-| Next steps | 15 | Tied to numbers, owned, dated |
-| Short and plain | 10 | A stranger to SEO understands page one |
+## Read the report before sending
+Read page one as the client would, then ask.
+1. Does the first sentence give the goal metric?
+2. Is every large change explained, with evidence and how sure you are?
+3. Are the falls in the summary?
+4. Do numbers carry sources, dates and definitions?
+5. Is each next step tied to a number, with an owner and a date?
+6. Would a stranger to SEO understand it?
 
-Send at 80 or more.
+Hand it over when all six are a yes. A no that cannot be fixed today is told to the client in the report.
 
 ## Places a quick pass misses
 - Brand clicks rising while non brand falls, which looks fine in the total.
@@ -159,7 +159,7 @@ Save as `seo/report-<client>-<period>.md`. The text is short bullets. The number
 3. Rises and falls by topic group, each with cause and certainty.
 4. Results of earlier work.
 5. Work done, as context, in a few lines.
-6. Three to five priorities.
+6. The priorities from step 8.
 7. Decisions needed from the client.
 8. Notes. Exact dates, sources, definitions, attribution model, events, what was not available.
 
@@ -172,7 +172,7 @@ Use a line chart for a trend and bars for groups. One message in each chart titl
 - Brand and non brand are apart.
 - Falls are in the summary.
 - Every next step has an owner and a date.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
 - A person read it before it left.
 
 ## Rules that matter

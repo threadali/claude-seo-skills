@@ -17,7 +17,7 @@ A strategy is a choice of what to do first and what to leave alone. A plan that 
 - **At most three levers in 90 days.** A fourth is a sign the constraint was not found.
 - **Plan to the hours that exist.** If the plan needs 40 hours a week and the team has 10, cut the plan and say what was cut.
 - **Risky tactics** (bought links, mass produced pages, hidden text) are named with their risk in one plain warning. The person decides.
-- **The strategy is a proposal.** The person confirms the goal, the constraint and the levers before work starts.
+- **The strategy is a proposal.** Ask for the goal, the buyer, the offer that leads and the markets once, early, each with your proposed answer. Save the baseline first, so an unanswered question loses nothing. Work starts after a yes to the plan as a whole.
 
 ## Where the facts come from
 The owner for goals, margins and people. Search Console for search. Analytics or the CRM for leads and sales. A crawl for the site. Live results for rivals. When marketing and sales report different numbers for leads, settle which one the plan uses and write it down.
@@ -89,16 +89,16 @@ One of the four holds the site back more than the others. Name it with evidence,
 
 Check them in this order. Access comes first because nothing else counts on a page that is not indexed. Authority comes last because it is the slowest and dearest to move, and it is easy to blame when the real fault is quality.
 
-Score each from 0 (no sign) to 3 (clear in the data), then use the order above to break ties.
+Then say for each how strong the case is, and use the order above when two look alike.
 
-| Constraint | 0 | 1 | 2 | 3 |
-|---|---|---|---|---|
-| Access | Over about 95 percent of wanted pages indexed | A template with gaps | A money template with gaps | Money pages missing |
-| Coverage | A page for every group | A few groups missing | Money groups missing | No pages for what is sold |
-| Quality | Few searches stuck off page one | Some | Many, with thin pages | Most money searches |
-| Authority | Level with the sites above | Somewhat behind | Behind every one of them | Far behind, and pages are already as good |
+| Constraint | No case | Strong case |
+|---|---|---|
+| Access | Nearly all wanted pages are indexed | Money pages are missing from the index |
+| Coverage | A page for every group | No pages for what is sold |
+| Quality | Few searches stuck off page one | Most money searches stuck there, with pages that answer badly |
+| Authority | Level with the sites above | Far behind, and pages are already as good |
 
-If two reach 3, take the earlier one in the order and plan the other for the next 90 days.
+A good page that ranks low is a case for authority, not for a rewrite. If two are strong, take the earlier one and plan the other for the next 90 days.
 
 ### Step 4. Choose at most three levers
 All aimed at the constraint. For each write the pages or searches it touches, the skill that does the work, hours, the KPI and the date to look.
@@ -184,7 +184,7 @@ For a proposal, use parts 1, 5, 6 and 7 on two pages.
 - Hours in the roadmap fit the people for every week.
 - The forecast is a range with its working shown.
 - Requests that did not make it are answered.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
 - The person agreed before work started.
 
 ## Example

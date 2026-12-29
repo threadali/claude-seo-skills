@@ -113,6 +113,7 @@ The metric limits are the ones published on web.dev for Core Web Vitals, with IN
 |---|---|---|---|
 | Direct answer | In the first one or two sentences of the page and section | The answer comes after a long lead in | Move it up |
 | Sections that stand alone | Name the subject, make sense if quoted | "It" and "this" with no name | Use the full name once per section |
+| Answer and brand kept apart | One finding on whether pages get quoted as the answer, another on whether assistants name the brand as a choice | Both in one line, with one fix | Page work for the first. Reviews, mentions and fair comparisons for the second |
 | Entity | The page says plainly who and what it is about | A name that changes between pages | Pick one and use it everywhere |
 | Liftable facts | Tables, lists and definitions with units and dates | Numbers inside images | Put them in text |
 | Server HTML | Main content present with scripts off | Empty shell | Render on the server |

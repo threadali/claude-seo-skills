@@ -154,17 +154,19 @@ Set triggers now. For example, "more than a tenth of A pages down by half after 
 | Major | Chains, lost titles, lost internal links, B pages sent to a poor match |
 | Minor | C pages, trailing slash style, old images |
 
-## Score readiness
-| Part | Points | Full marks |
-|---|---|---|
-| Inventory complete | 20 | All eight lists, or reasons |
-| Map correct | 30 | Zero blockers, A pages approved |
-| Content and templates match | 25 | All A pages compared |
-| Rollback and backups | 10 | Tested |
-| Benchmark and tracking | 10 | Saved and working |
-| People and date | 5 | Named, quiet period |
+## Judge readiness
+Say ready, or not ready and what is missing, for each part. There is no average. One gap can sink the move.
 
-Launch at 90 or more with zero blockers. Under 75, recommend moving the date.
+| Part | Ready when |
+|---|---|
+| Inventory complete | All eight lists, or reasons |
+| Map correct | Zero blockers, A pages approved |
+| Content and templates match | All A pages compared |
+| Rollback and backups | Tested |
+| Benchmark and tracking | Saved and working |
+| People and date | Named, quiet period |
+
+A gap in the map, the A pages or the rollback means recommending a later date. The go or no go in step 7 still decides.
 
 ## Judgement calls
 | Situation | Do this |
@@ -193,7 +195,7 @@ Launch at 90 or more with zero blockers. Under 75, recommend moving the date.
 
 ## Output
 Save the plan as `seo/migration-<domain>.md`, the map as `seo/redirect-map.csv` and the inventory as `seo/url-inventory.csv`. The plan is short bullets. Benchmark, map, findings and monitoring are tables.
-1. Risk summary in five sentences or fewer, with the readiness score.
+1. Risk summary in five sentences or fewer, with what is not ready.
 2. Decisions needed, each with a recommendation.
 3. Benchmark.
 4. Redirect map, or its first fifty rows with the rules for the rest.

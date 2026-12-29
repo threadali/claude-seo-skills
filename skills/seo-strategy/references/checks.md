@@ -152,14 +152,13 @@ value of a lead = share of leads that buy x average order or contract x margin
 Take all three from the owner. Illustrative figures. One in five buys, an order brings 900, margin is 40 percent, so a lead is worth 72. Now the plan can be set against its cost. If the likely case brings ten more leads a month and the work costs far more than those leads are worth within a year, say that before anyone else does.
 
 ## How to rank tasks inside a lever
-| Question | Points |
-|---|---|
-| Does the page sell? | 3 direct, 2 one step away, 0 no |
-| How near is it? | 3 for positions 4 to 10, 2 for 11 to 20, 1 for beyond or new |
-| Do we have what is needed to make it better? | 3 in hand, 1 must be made, 0 unknown |
-| Hours | 3 under half a day, 2 a day, 1 more |
+Ask four things, in this order.
+1. Does the page sell, directly or one step away? If neither, it goes last.
+2. How near is it? Positions 4 to 10 can move soonest, then 11 to 20, then the rest and new pages.
+3. Do we have what is needed to make it better, in hand and not only promised?
+4. How many hours does it take?
 
-Add them up and work from the top. This is a sorting aid with starting values, so change the points to suit the site, move a row when you know better, and write why.
+Put first what sells, is near and can start today. Write one reason beside each of the first ten.
 
 ## How to say no, in writing
 Four lines, no more.

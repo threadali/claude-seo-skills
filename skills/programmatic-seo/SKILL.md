@@ -85,7 +85,7 @@ It shows how full each field is, whether it makes pages differ, how many rows pa
 | Filler | Population of a town on a plumber's page | None. Leave it out |
 
 ### Step 3. Set the bar before the template
-Write the minimum a page must have to exist. For example at least five fields of its own, one paragraph of real analysis, and one thing the visitor can use, such as a table, a price, a map or a result. Values under the bar get no page. They can be a line on the hub.
+Write what a page must have to exist. Enough facts of its own that a visitor would choose it over its neighbour, a paragraph of real analysis, and one thing they can use, such as a table, a price, a map or a result. Search volume alone never earns a page. For the script turn this into a number of fields, and set it after reading ten rows. Values under the bar get no page. They can be a line on the hub.
 
 Then do the swap test. Take two finished pages, exchange the names, and ask someone who knows the subject whether they notice. If not, the bar is too low.
 
@@ -104,23 +104,20 @@ Then do the swap test. Take two finished pages, exchange the names, and ask some
 Handle odd values. Singular and plural, "an" and "a", long names, a name with two meanings, zero results, missing pictures.
 
 ### Step 5. Plan URLs and links
-One clean pattern, lower case, one word per idea, such as `/payroll-software/construction/`. No parameters. A hub for the set, with groups when there are more than about 100 pages. Children link to the hub, to three to eight siblings that make sense (nearby, similar, next size), and to one deeper guide. Every page within three clicks. Breadcrumbs. Never a block of 500 links at the foot.
+One clean pattern, lower case, one word per idea, such as `/payroll-software/construction/`. No parameters. A hub for the set, with groups when there are more than about 100 pages. Children link to the hub, to the siblings that make sense (nearby, similar, next size), and to one deeper guide. Every page within three clicks. Breadcrumbs. Never a block of 500 links at the foot.
 
 ### Step 6. Check against what exists
 For each value look for a page on the site that already serves the search. If there is one, improve it with the data and leave the value out of the set. Two pages for one search hurts both.
 
 ### Step 7. Sample by hand
-Build ten pages across strong, middle and weak values. Read them side by side, on a phone. Grade each.
+Build ten pages across strong, middle and weak values. Read them side by side, on a phone. Ask five things of each and write the answer in a line.
+1. Could a stranger act on it, with no other page?
+2. Does it hold facts of its own that matter to the decision?
+3. Are they true and dated, checked at the source?
+4. Does it pass the swap test?
+5. Does it work and load, with no odd grammar or empty parts?
 
-| Part | Points | Full marks |
-|---|---|---|
-| Useful on its own, with no other page | 30 | A stranger could act on it |
-| Own facts | 30 | At least five that matter |
-| True and dated | 15 | Three facts checked at the source |
-| Reads as if written for this value | 15 | Passes the swap test |
-| Works and loads | 10 | No odd grammar, no empty parts |
-
-Every one of the ten must reach 70, and the average 80. If a weak value fails, raise the bar and drop its kind.
+A no to any of them sends that page back. If a weak value fails, raise the bar and drop its kind.
 
 ### Step 8. Release in batches
 Start with fifty to one hundred of the strongest values, or fewer on a small or new site, in their own sitemap. As a rule of thumb, the first batch should not be more than about a fifth of the pages the site already has. Wait two to four weeks. Release the next only if the gate passes.
@@ -186,7 +183,7 @@ Save as `seo/pseo-<pattern>-<date>.md`, with the values in `seo/pseo-values.csv`
 7. URL, hub and link plan.
 8. Batches, gate, dates, who can stop it.
 9. Effort for data, template and upkeep, with the effect expected in words.
-10. If the verdict is no, one to three better patterns from data the business has.
+10. If the verdict is no, better patterns from data the business has, if there are any.
 11. Not checked, then limits.
 
 ## Done means
@@ -196,7 +193,7 @@ Save as `seo/pseo-<pattern>-<date>.md`, with the values in `seo/pseo-values.csv`
 - No value competes with an existing page.
 - Data sources, licences and an owner for updates are named.
 - The first batch, the gate and the stop button were approved.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
 
 ## Rules that matter
 - The dataset is the product. Public data everyone has needs something added before it earns a page.
