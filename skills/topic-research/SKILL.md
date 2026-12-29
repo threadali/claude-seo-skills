@@ -1,6 +1,6 @@
 ---
 name: topic-research
-description: Find, screen, score and shortlist topics worth writing about (articles, posts, videos) for a brand, with a plain reason on every keep and every drop. Use when asked to find hot or trending topics, build a topic list or content ideas, pick the next article, decide what to post about now, score or rank topic ideas, or expand a main topic into the real problems people have. Rules and numbers first, no AI in the pull, every pick traceable. Pairs with topic-sources (where to look).
+description: Find, screen, judge and shortlist topics worth writing about (articles, posts, videos) for a brand, with a plain reason on every keep and every drop. Use when asked to find hot or trending topics, build a topic list or content ideas, pick the next article, decide what to post about now, score or rank topic ideas, or expand a main topic into the real problems people have. Evidence and reasons first, no AI in the pull, every pick traceable. Pairs with topic-sources (where to look).
 metadata:
   version: 2.0.0
 ---

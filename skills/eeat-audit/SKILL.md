@@ -1,6 +1,6 @@
 ---
 name: eeat-audit
-description: Audit a site or a page for experience, expertise, authority and trust (E-E-A-T) and return a scorecard of signals that are present, weak or missing, each with evidence and the fix. Covers author bylines and author pages, first hand proof, sources and fact checking, dates, the about and contact pages, editorial and review policies, reviews and outside mentions, and the stricter bar for health, money, legal and safety topics (YMYL). Use when asked for an E-E-A-T audit or checklist, how to show expertise or build trust, whether content is helpful or trustworthy, how to set up author pages, a content quality review after a core update, or why a health, finance or legal site does not rank.
+description: Audit a site or a page for experience, expertise, authority and trust (E-E-A-T) and return a table of signals that are present, weak or missing, each with evidence and the fix. Covers author bylines and author pages, first hand proof, sources and fact checking, dates, the about and contact pages, editorial and review policies, reviews and outside mentions, and the stricter bar for health, money, legal and safety topics (YMYL). Use when asked for an E-E-A-T audit or checklist, how to show expertise or build trust, whether content is helpful or trustworthy, how to set up author pages, a content quality review after a core update, or why a health, finance or legal site does not rank.
 metadata:
   version: 2.0.0
 ---
