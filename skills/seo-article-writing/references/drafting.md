@@ -48,7 +48,7 @@ Choose one per section. A page in which every section has the same pattern feels
 
 **Tables.** Rows are options, columns are deciding facts. Units in the header. The row that settles most choices goes first. Under it, one sentence that says what the table shows.
 
-**Questions block.** Answer in the first sentence, one reason, one condition. If an answer needs more than 80 words, it is a section.
+**Questions block.** Answer in the first sentence, one reason, one condition. If an answer keeps growing, it is a section.
 
 **Ending.** The next thing to do, today, by this reader. One or two sentences. Then stop.
 
@@ -81,13 +81,13 @@ Never fill the hole with a softer word. "Studies suggest" with no study is worse
 
 **Landing page for one offer.** One promise, one proof, one action, repeated once near the end. Remove links that lead away.
 
-**Comparison with a rival.** Their real strengths first. Dated public facts only. Say when they are the better choice.
+**Comparison with a rival.** The short answer first. Then the same points side by side, their real strengths included. Then who each one suits, and when they are the better choice. Facts come from the rival's own page with a date, or from your own dated test with the method shown.
 
 ## 6. Rewriting a live page
 1. Copy the current text with its headings into a file. That is the old version, and it stays.
 2. Mark each section keep, improve, move, merge or cut, with the queries it earns beside it.
 3. Write the new opening first. It is a small change, easy to judge and easy to undo.
-4. Improve section by section. Keep sentences that already answer a query well, even if you would say it another way.
+4. Improve section by section. Keep sentences that already answer a query well, even if you would say it another way. Do not repeat a point in new words.
 5. Do not change the address, and do not change the title in the same go unless the sheet from `on-page-seo` says so.
 6. Compare old and new side by side. For each thing that has gone, give the reason.
 7. Change the visible date only if facts changed.
@@ -102,7 +102,7 @@ Never fill the hole with a softer word. "Studies suggest" with no study is worse
 
 ### Opening
 - [ ] **W6** First sentence answers or picks. Fault. It sets a scene. Fix. Start with sentence two or three, which is often the real start.
-- [ ] **W7** 40 to 60 words, counted. Fault. Guessed. Fix. Count.
+- [ ] **W7** The answer reads in one breath. Fault. You need a second one. Fix. Move the detail down.
 - [ ] **W8** The subject is named, not "it". Fault. The reader needs the title to know what "it" is. Fix. Name it.
 - [ ] **W9** The condition is in the answer. Fault. It comes three sections later. Fix. Move it up.
 - [ ] **W10** Second paragraph shows what is new here. Fault. A table of contents in prose. Fix. One concrete thing.
@@ -151,7 +151,7 @@ Never fill the hole with a softer word. "Studies suggest" with no study is worse
 
 ### Links, product and action
 - [ ] **W45** Planned links are in, as real links. Fault. "[link here]". Fix. Address and anchor.
-- [ ] **W46** Product appears two or three times at most, with proof. Fault. Every section. Fix. Cut the weakest.
+- [ ] **W46** Product appears only where a problem was raised, with proof. Fault. Every section. Fix. Cut the weakest.
 - [ ] **W47** One real limit is given. Fault. None. Fix. Ask who sends it back, and why.
 - [ ] **W48** One action, in the right place. Fault. Three buttons. Fix. One.
 
@@ -162,5 +162,5 @@ Never fill the hole with a softer word. "Studies suggest" with no study is worse
 - [ ] **W52** Units, spelling and law fit the country. Fault. A rule, unit or price from somewhere else. Fix. Change, and check that the advice is still true there.
 - [ ] **W53** No leftovers but the agreed marks. Fault. Notes to self. Fix. Delete.
 - [ ] **W54** Three polished sentences were searched in quotes. Fault. A match. Fix. Rewrite or credit.
-- [ ] **W55** The body is inside the range, counted. Fault. Over or under. Fix. Over, cut the weakest section. Under, ask for proof.
+- [ ] **W55** Length fits the subject. Fault. Long because it repeats, or short with a question left open. Fix. Cut the repeats, or ask for proof.
 - [ ] **W56** You would sign it. Fault. A line you would not defend to a customer. Fix. Change that line.

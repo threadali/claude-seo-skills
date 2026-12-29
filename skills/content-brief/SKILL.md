@@ -24,7 +24,7 @@ A brief is the set of decisions made before anyone writes. Which angle, which se
 3. Original studies, standards, official bodies, each with a year.
 4. What people say in public. Used for wording and questions, never as proof.
 
-If the business and a source disagree on a fact, stop and ask which is right. Do not average them.
+If the business and a source disagree on a fact, never average them. On law, health, safety, results and rivals the official source wins. On what the business does and sells, ask which is right.
 
 ## Start with the case
 | Page type | What the brief must decide first | Sections readers expect |
@@ -117,7 +117,7 @@ Give each a working title, one sentence, what it adds, the proof it needs and it
 Recommend one with a reason. The person picks.
 
 ### Step 6. Build the structure from your own questions
-Write the questions the reader has, in the order they arise. Turn each into a heading that says what the section answers. For each heading give the job, the must include facts, the format (text, steps, table, picture) and a word range. Mark it "must cover" or "ours only". At least two sections are ours only.
+Write the questions the reader has, in the order they arise. Turn each into a heading that says what the section answers. For each heading give the job, the must include facts, the format (text, steps, table, picture) and a word range. Mark it "must cover" or "ours only". Plan as many ours only sections as the proof supports. One strong one is enough. With none, the page has no reason to exist yet, so go back to step 5. The same meaning in new words does not count. Settle the substance first, then see where the search phrases fit. No section exists only to hold one.
 
 Cut a section when removing it leaves the reader no worse off.
 
@@ -149,29 +149,29 @@ Follow every borrowed figure back to the page that first published it. If the tr
 Give wording and placement. One main action per page.
 
 ### Step 10. Plan the links
-From the live sitemap only. Target URL, exact anchor, the section it sits in. One anchor per target. At least one link up to the parent. Then the other direction. Name two or three live pages that should link to this one, with the sentence to change. New pages often fail because that last part is forgotten.
+From the live sitemap only. Target URL, exact anchor, the section it sits in. One anchor per target. Include the link up to the parent. Then the other direction. Name the live pages that should link to this one, with the sentence to change. New pages often fail because that last part is forgotten.
 
 ### Step 11. Write the page details
-- **Title.** Ideally 50 to 60 characters, main query near the front, one promise the page keeps.
-- **Meta description.** Ideally 150 to 155 characters, what the reader gets.
-- **Direct answer.** 40 to 60 words, inside the first 150 words, written out in full in the brief.
-- **FAQ.** Three to eight real questions with their source, none already answered in the body.
+- **Title.** The subject and one promise the page keeps, early enough to show before results cut it, usually near 60 characters. No colon.
+- **Meta description.** What the reader gets. Results usually show roughly 140 to 160 characters.
+- **Direct answer.** Short enough for one breath, often 40 to 60 words, at the top of the page, written out in full in the brief.
+- **FAQ.** The real questions the body leaves open, each with its source. None is fine.
 - **Images.** Only where one adds information. Purpose, placement, alt text.
 - **Length.** A range, never one number, built by adding up the sections.
 - **Author.** A named person with a real bio, and a reviewer where the subject needs one.
 - **Structured data.** The type for `schema-markup`.
 
-### Step 12. Score the brief before you issue it
-| Part | Points | Full marks |
-|---|---|---|
-| Intent and page type | 20 | Matches live results read this month |
-| Angle | 20 | Passes all five tests and was picked by a person |
-| Evidence plan | 20 | Every key claim has a proof type, and most are in hand |
-| Structure | 15 | Each heading has a job, two are ours only |
-| Answer and page details | 15 | Written out, not described |
-| Links | 10 | In and out, live URLs, exact anchors |
+### Step 12. Judge the brief before you issue it
+| Part | Ready when |
+|---|---|
+| Intent and page type | They match live results read recently |
+| Angle | It passes all five tests |
+| Evidence plan | Every key claim has a proof type, and the angle's own proof is in hand |
+| Structure | Each heading has a job, and something is ours only |
+| Answer and page details | They are written out, not described |
+| Links | In and out, live URLs, exact anchors |
 
-Issue at 80 or more. Between 60 and 79 fix the weakest part first. Under 60 it is an outline, so call it that. A brief written without reading results cannot score over 10 for intent, so say what would raise it.
+Issue it when every row holds, and say in one line which is weakest. If intent, angle or evidence does not hold, fix that first or call the result an outline. A brief written without reading results is an outline on intent, so say what would change that.
 
 ## Places a quick pass misses
 - The query looks like a guide but half the results are tools or shops.
@@ -194,13 +194,13 @@ Issue at 80 or more. Between 60 and 79 fix the weakest part first. Under 60 it i
 | Results are mixed between guide and shop | Brief the type nearest to what is sold, with the other's main question as a section |
 | The expert and the ranking pages disagree | Follow the expert if there is a record to show, and explain the difference on the page |
 | The subject deserves 4,000 words | Look for the second page inside it |
-| There is no time to read the results | Give an outline, call it an outline, and score it |
+| There is no time to read the results | Give an outline, call it an outline, and say what is missing |
 
 ## Several briefs at once
 Do steps 1 and 2 for all of them first. Clashes between two briefs show up there and cost nothing to fix. Then write one brief in full, get it approved, and use it as the pattern for depth and voice. Give each its own angle and its own opening. Two briefs with the same ours only section mean one page too many.
 
 ## Output
-One file, `seo/brief-<slug>.md`, in the fixed numbered fields of `references/brief-template.md`. It is a form, so keep the field order. Put the angle options, the ranking page rows and the evidence list in it as tables. Above the form write five bullets. The answer in one line, the chosen angle, the two ours only sections, what proof is still missing and from whom, and the brief's score.
+One file, `seo/brief-<slug>.md`, in the fixed numbered fields of `references/brief-template.md`. It is a form, so keep the field order. Put the angle options, the ranking page rows and the evidence list in it as tables. Above the form write five bullets. The answer in one line, the chosen angle, what is ours only, what proof is still missing and from whom, and the weakest part of the brief.
 
 **When the writer sends a question back,** answer it in the brief, not in a message. The brief is what `content-qa` will grade against, so a decision that lives in chat becomes a failed line later. Add the date beside the changed field.
 
@@ -210,14 +210,13 @@ One file, `seo/brief-<slug>.md`, in the fixed numbered fields of `references/bri
 - The site was checked for a page that already ranks.
 - A person picked the angle, or it is marked "suggested, not confirmed".
 - Every key claim has a proof type and a state.
-- At least two sections are ones no ranking page has.
+- At least one section gives something no ranking page has.
 - Every link target is in the sitemap.
 - The direct answer, title and meta description are written out.
 - Length is a range.
-- A person approved it before any draft.
 
 ## Example
-A filled brief for "how long do solar batteries last" is in `references/example-brief.md`. Three things in it are worth copying. The answer is written before the article is (field 19). Each claim names its proof and whether you already hold it (field 14). The two sections no ranking page has are marked "ours only" in the structure (field 11).
+A filled brief for "how long do solar batteries last" is in `references/example-brief.md`. Three things in it are worth copying. The answer is written before the article is (field 19). Each claim names its proof and whether you already hold it (field 14). The sections no ranking page has are marked "ours only" in the structure (field 11).
 
 ## Illustration
 Angles for a camping shop briefing "how to clean a cast iron skillet", for a pan it stocks from a made up maker, Ironbark. No results were read for this, so the obvious angle is marked as assumed.

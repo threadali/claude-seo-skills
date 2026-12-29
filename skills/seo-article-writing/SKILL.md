@@ -25,7 +25,7 @@ Write the article the brief decided, with the answer first in every section and 
 3. The original study or official page, with its year.
 4. Common knowledge that needs no source. A figure is never common knowledge, however well known.
 
-If two sources disagree, use neither as settled. Give both with their dates or ask.
+If two sources disagree, use neither as settled. Give both with their dates or ask. A client's general remark can prove what the product does. It cannot prove results, health, safety, legal or rival claims.
 
 ## Start with the case
 | Job | How it changes |
@@ -57,15 +57,15 @@ If two sources disagree, use neither as settled. Give both with their dates or a
 ## The method
 
 ### Step 1. Set up
-1. Load `seo/brief-<slug>.md` and restate the query, reader, angle and call to action in four lines.
+1. Load `seo/brief-<slug>.md` and restate the query, reader, angle and call to action in four lines. Add a fifth. What will this piece give that the ranking pages do not? If you cannot finish that line, raise it before you write.
 2. Put the evidence in a list. Claim, proof, state. Anything not "have it" will be marked in the draft.
 3. Split the length range across sections, aiming for the middle of it. Intro about 5 to 8 percent, the ours only sections the largest share.
-4. For a new voice write three samples first. The intro, the hardest section and one FAQ answer. The person approves the voice before the full draft.
+4. For a new voice write short samples first, such as the intro and the hardest section. Save them, recommend one voice, and carry on with it if nobody answers.
 
 **Order of writing.** Write the ours only sections first, while you are fresh and the proof is in front of you. Then the must cover sections, the opening, the questions, the ending, and the title and description last. The text reads in page order. It does not have to be written that way.
 
 ### Step 2. Write the opening
-The first paragraph is the direct answer, 40 to 60 words, counted, inside the first 150 words. Then one or two sentences on what this page adds and for whom.
+The first paragraph is the direct answer, short enough to read in one breath, often 40 to 60 words. Then one or two sentences on what this page adds and for whom.
 
 | Search asks | The answer starts with |
 |---|---|
@@ -84,17 +84,18 @@ The first paragraph is the direct answer, 40 to 60 words, counted, inside the fi
 - Steps are numbered and each starts with a verb. A warning comes before the step it protects.
 - Use a table when the reader compares or looks something up. Use a list for three or more items of the same kind. Otherwise write sentences.
 - Stop when the question is answered.
+- Write the substance first and place search phrases afterwards, where they fit what is already said. Never add a sentence only to hold a phrase.
 
 Vary the pattern from section to section (answer and reason, problem and fix, rule and exception, case, choice, myth, walk through). `references/drafting.md` shows the order of each, how to explain something hard, how to put a source into a sentence, and the six honest things to do when proof is missing.
 
 ### Step 4. Place product, links and action
-- **Product.** Ideally two or three places where it solves a problem the text just raised, each with proof. State one real limit. None in the intro.
+- **Product.** Only where it solves a problem the text just raised, each time with proof. State one real limit. None in the intro.
 - **Internal links.** Exactly those in the brief, with the given anchors and sections, as real links with a URL.
 - **Sources.** Link the original, in the sentence that uses it. Never a competitor's summary.
 - **Call to action.** One main action, after the section that creates the need for it.
 
 ### Step 5. Finish
-FAQ answers start with the answer and run about 30 to 80 words. The ending is a short practical close with nothing new in it and no heading the brief did not plan. Write the title, meta description, image notes and alt text from the brief.
+FAQ answers start with the answer and stop when it is complete. The ending is a short practical close with nothing new in it and no heading the brief did not plan. Write the title, meta description, image notes and alt text from the brief. No colon in the title.
 
 ### Step 6. Edit in passes, one thing at a time
 1. **Concrete.** Every vague claim gets a number, a name or the axe.
@@ -106,21 +107,20 @@ FAQ answers start with the answer and run about 30 to 80 words. The ending is a 
 
 Before and after pairs for each pass, the stock word list and the patterns that give machine writing away are in `references/edit-passes.md`.
 
-### Step 7. Score your own draft
-| Part | Points | Full marks |
-|---|---|---|
-| Answers the search | 25 | Direct answer first, every section answers its heading |
-| Proof | 25 | Every claim sourced or marked, none invented |
-| Follows the brief | 15 | Headings, order, links, length |
-| Adds something | 15 | The ours only sections carry real substance |
-| Reads like a person | 15 | No stock phrases, varied rhythm, a point of view |
-| Mechanics | 5 | Clean |
+### Step 7. Judge your own draft
+| Part | Holds when |
+|---|---|
+| Answers the search | Direct answer first, every section answers its heading |
+| Proof | Every claim is sourced or marked, none invented |
+| Adds something | The promise from step 1 is on the page. Point to the lines |
+| Follows the brief | Headings, order, links |
+| Reads like a person | No stock phrases, varied rhythm, a point of view |
 
-Hand over at 80 or more. Under that, fix the lowest part and score again, up to twice. This is a self check. It does not replace `content-qa`.
+Write one honest line per part, with the quoted line that worries you most. Fix what does not hold, then hand over. This is a self check. It does not replace `content-qa`.
 
 ### Step 8. Check before you hand over
-Tick the writer's checks W1 to W56 in `references/drafting.md`, part 7. Read the draft for each group. Do not tick from memory. Then these five, always.
-1. Count the words of the body. Trim or add until it sits inside the range, and state the count.
+Go through the writer's checks W1 to W56 in `references/drafting.md`, part 7, with the draft open. Then these five, always.
+1. Count the words of the body and compare with the range. Over it, cut what repeats. Under it with every question answered, leave it and say so. A hard limit set by the person or the platform stays a limit.
 2. Read every number. Each has a source and a year beside it, or a mark. Well known figures need a source too.
 3. Headings match the brief, in order, none added.
 4. Every planned link is a real link with its URL.
@@ -159,7 +159,7 @@ Tick the writer's checks W1 to W56 in `references/drafting.md`, part 7. Read the
 - When two people disagree, go back to the reader and the brief, not to the louder one.
 
 ## Rewrites
-Save the old text first. Mark every section keep, improve, move, merge or cut with the queries it earns, change the opening before anything else, and leave the address alone. The seven steps are in `references/drafting.md`, part 6. Return the new draft and a table of what changed.
+Save the old text first. List what works and must survive, such as facts, exact terms, good lines and earned rankings, and check it off at the end. Mark every section keep, improve, move, merge or cut with the queries it earns, change the opening before anything else, and leave the address alone. A short page that works stays about as short. The seven steps are in `references/drafting.md`, part 6. Return the new draft and a table of what changed.
 
 | Section | Was | Now | Queries it holds | Reason |
 |---|---|---|---|---|
@@ -169,14 +169,15 @@ Save the draft as `seo/draft-<slug>.md` with title and description in the frontm
 - Words, and the range in the brief.
 - Claims marked `[NEEDS PROOF]` with who can supply each.
 - Brief items not met, and why.
-- Your score by part, and the one change that would make it stronger.
+- The weakest part, and the one change that would make it stronger.
 
 ## The draft is done when
-- The direct answer is 40 to 60 words and sits first.
+- The direct answer sits first and reads in one breath.
+- What the piece adds is on the page, not only in the plan.
 - Every figure has a source and year, or a mark.
 - Headings, links and anchors match the brief.
-- The body is inside the range.
-- Every writer's check is ticked, or named in the note with a reason.
+- The length fits the subject, and a gap from the range is explained.
+- Any writer's check that could not be made is named in the note.
 - No stock phrase is left and no long dash is used as a pause.
 - One real limit is admitted.
 - The hand over note is attached.
@@ -200,7 +201,7 @@ After.
 | Direct | The answer moved to the first sentence. "It may depend" became "depends" |
 | Natural | The closing question and "Let's delve in" were cut |
 | Reader stakes | The last sentence says what proof the reader is about to get |
-| Mechanics | 55 words, inside the 40 to 60 word answer. "Moreover" and the list of three adjectives are gone |
+| Mechanics | 55 words, one breath. "Moreover" and the list of three adjectives are gone |
 
 The hand over note that goes with the draft.
 

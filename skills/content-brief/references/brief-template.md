@@ -12,19 +12,19 @@ Copy this, fill every field, delete nothing. A field that does not apply says "n
 7  What people say   their words, questions left unanswered, where found
 8  Obvious angle     one line, answered in the first screen
 9  Chosen angle      one line, picked by <name> on <date> from <n> options
-10 What we add       at least 2 sections no ranking page has
+10 What we add       the sections no ranking page has, at least one
 11 Structure         headings, each marked must cover or ours only
 12 Depth             high level, balanced or deep
 13 Narration         chosen style
 14 Evidence plan     claim, proof type, state (have it, need it)
 15 Call to action    wording and placement
 16 Internal links    target URL from the sitemap, exact anchor, section
-17 Title             50 to 60 characters
-18 Meta description  150 to 155 characters
-19 Answer first      40 to 60 words, inside the first 150 words
-20 FAQ               3 to 8 real questions, each with its source
+17 Title             the promise shows before the cut, usually near 60 characters
+18 Meta description  what the reader gets, usually 140 to 160 characters
+19 Answer first      one breath, often 40 to 60 words, at the top
+20 FAQ               real questions the body leaves open, each with its source, or none
 21 Images            purpose, placement, alt text
-22 Length range      minimum and maximum
+22 Length range      a guide, added up from the sections
 23 Author            named person with a bio page
 ```
 

@@ -12,7 +12,7 @@ QA is a set of graders, not a proofread. Each part of the page is graded on its 
 **Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
 
 ## Ground rules
-- **Grade, do not rewrite.** Give the score, the quoted line and the exact fix. Rewrite only if asked, and then someone else regrades.
+- **Grade, do not rewrite.** Give the grade, the quoted line and the exact fix. Rewrite only if asked, and then someone else regrades.
 - **Quote or drop it.** A point with no quoted line is an opinion.
 - **Never fill a gap.** If proof is missing, the claim fails. Do not go and invent a source or soften the grade.
 - **If you wrote the draft in this conversation, say so.** Then grade in a fresh session or a separate agent that sees only the draft, the brief and this skill.
@@ -43,10 +43,10 @@ The brief's evidence plan first, then the raw data or document behind each claim
 ```
 python scripts/check_draft.py draft.md --query "main search" --min 1200 --max 1600
 ```
-It gives word count, title and meta length, heading order, stock phrases, vague words, figures with no source nearby, generic anchors and empty alt text, each with a line number. These are pointers. Read each line before scoring it, because "many" is sometimes the honest word.
+It gives word count, title and meta length, heading order, stock phrases, vague words, figures with no source nearby, generic anchors and empty alt text, each with a line number. These are pointers, and a length outside its range is not a fault by itself. Read each line before grading it, because "many" is sometimes the honest word.
 
 ### Step 2. Read it once as the reader
-Before any scoring, read from top to bottom without stopping and write four lines. What the page told me. Where I got bored. What I still do not know. What I did not believe. These four lines often hold the real verdict.
+Before any grading, read from top to bottom without stopping and write four lines. What the page told me. Where I got bored. What I still do not know. What I did not believe. These four lines often hold the real verdict.
 
 ### Step 3. Run the line checks, then grade each part
 Work through `references/line-checks.md` first. It holds 92 lines in thirteen groups, from the brief to the leftovers, each with the fault and the fix, and marks which ones are hard fails. Group M has the lines for each type of content. Read in this order, because one kind of reading hides another.
@@ -58,23 +58,23 @@ Work through `references/line-checks.md` first. It holds 92 lines in thirteen gr
 5. **For language,** aloud. Group G.
 6. **For parts and the page.** Groups H to K, then L last, on the version that will be published.
 
-Then score.
+Then grade.
 
-Every part has hard fails (any one fails it) and checks scored 0, 1 or 2. A part passes with no hard fail, no check at 0, and a total at or above its pass mark. What earns 2, 1 and 0 on each check is written out in `references/graders.md`.
+Every part has hard fails (any one fails it) and checks graded strong, weak or failing. What each grade looks like is written out in `references/graders.md`. A part passes when it has no hard fail and no failing check, and a reader would not notice its weak points. Say in one sentence why it passes or not. Do not add grades up into a number.
 
-| Part | Checks | Hard fails | Pass |
-|---|---|---|---|
-| Intro | direct answer of 40 to 60 words, angle signalled, reader and scope clear, no wasted words, voice | invented fact, generic opener, no answer in the first 150 words | 8 of 10 |
-| Each section | answers first, stands alone, concrete example, adds something, clean prose, right depth | unsourced number, off topic section, copied wording | 10 of 12 |
-| FAQ | real questions with a source, direct first sentence, no repeats of the body, right length, useful order | invented question, contradicts the body, fewer than 3 or more than 12, a sales pitch as an answer | 8 of 10 |
-| Table | earned by the content, units and dates in headers, specific cells, fair rows, readable on a phone | unsourced cell, unlabelled estimate, rows rigged for the product | 8 of 10 |
-| Call to action | fits the stage, specific wording, proof nearby, honest limits, right place | offer the business did not approve, hard sell in the intro, two competing actions, fake urgency | 8 of 10 |
-| Title and meta | title ideally 50 to 60 characters, meta ideally 140 to 160, specific, matches H1 and intent, clean URL | a promise the page does not keep, a duplicate of another page | 8 of 10 |
-| Schema | right type, real author and publisher, true dates, matches visible text, no errors | marks up content that is not visible, fake author or rating | 8 of 10 |
+| Part | Checks | Hard fails |
+|---|---|---|
+| Intro | direct answer in one breath, angle signalled, reader and scope clear, no wasted words, voice | invented fact, generic opener, no answer in the opening |
+| Each section | answers first, stands alone, concrete example, adds something, clean prose, right depth | unsourced number, off topic section, copied wording |
+| FAQ | real questions with a source, direct first sentence, no repeats of the body, right length, useful order | invented question, contradicts the body, a sales pitch as an answer |
+| Table | earned by the content, units and dates in headers, specific cells, fair rows, readable on a phone | unsourced cell, unlabelled estimate, rows rigged for the product |
+| Call to action | fits the stage, specific wording, proof nearby, honest limits, right place | offer the business did not approve, hard sell in the intro, two competing actions, fake urgency |
+| Title and meta | what matters shows before the cut, specific, matches H1 and intent, no colon in the title, clean URL | a promise the page does not keep, a duplicate of another page |
+| Schema | right type, real author and publisher, true dates, matches visible text, no errors | marks up content that is not visible, fake author or rating |
 
-A part the page does not have is "not needed", unless the brief asked for it.
+A part the page does not have is "not needed", unless the brief asked for it. An article with no FAQ is fine when nobody asks anything the body leaves open.
 
-Google sets no length limit and cuts a title to fit the width of the screen. About 60 characters is this skill's working value, and you can change it. A title over it scores 0 or 1 on length, never 2. A meta description under about 70 characters scores 0.
+Google sets no length limit on a title or a description and cuts both to fit the screen. Roughly 60 characters of a title and 140 to 160 of a description usually show. Flag one that is clearly too long, too thin, too generic, out of date or not about this page. A few characters over is not a fault when the words that matter come first.
 
 ### Step 4. Check the evidence
 List every checkable claim. Numbers, dates, names, comparisons, "first", "best", quotes, anything about law or health, and every "we".
@@ -87,10 +87,10 @@ List every checkable claim. Numbers, dates, names, comparisons, "first", "best",
 | An estimate | The word estimate and how it was made | It reads as a fact |
 | Someone else's finding | Credit in the sentence | It is worded as ours |
 | A quote | The person's yes, or a public record | Nobody can say where it was said |
-| A comparison with a rival | A dated check of their public page | It is older than about three months |
+| A comparison with a rival | A dated check of their own page, or our own dated test with the method shown | It rests on a third site, or their page has changed since |
 | A date or "current" fact | Checked this month | It was true last year |
 
-Open every source link. All must pass. One failed claim returns the draft.
+Open every source link. All must pass. One failed claim returns the draft. On law, health, safety, results and rivals an official source beats the business's own word.
 
 ### Step 5. On-page basics
 - One H1. Headings in order, none skipped.
@@ -116,7 +116,7 @@ Compare with the three to five pages read for the brief, one row each.
 | Author | Named, qualified, checkable | Unnamed |
 | Readability | Finds the answer faster | Slower |
 
-Quote the evidence for each verdict. It passes with no "worse" on intent, must cover points or accuracy, and "better" on what we add plus at least two other rows. If the ranking pages were not available, write "not compared" and cap the verdict at "publish ready, not compared". Then one honest line on what content cannot beat, such as their links, brand and age.
+Quote the evidence for each verdict. It passes with no "worse" on intent, must cover points or accuracy, and "better" on what we add. The same point in new words is not an addition. If the ranking pages were not available, write "not compared" and cap the verdict at "publish ready, not compared". Then one honest line on what content cannot beat, such as their links, brand and age.
 
 ### Step 7. Read it as a sceptic
 - Would this page still make sense with the company name removed? Then it says nothing of its own.
@@ -158,12 +158,12 @@ After two returns for the same fault, the brief is wrong, not the writer. Reopen
 | The source is behind a paywall | Ask for a copy of the page. Not seen means not checked |
 | Two good sources disagree | Give both with dates in the text, or leave the point out |
 | The writer says "everyone knows this" | Then a source is easy to find. Ask for it |
-| Every part is at its pass mark and only style points at 1 are left | Publish ready, with the list attached. Do not hold a sound page for taste |
+| Every part passes and only weak style points are left | Publish ready, with the list attached. Do not hold a sound page for taste |
 | The owner wants it live today with a failed claim | Offer the version with that claim removed. It is often a two minute edit |
 | You cannot tell whether a line is copied | Quote it, show the closest match, and ask the writer where it came from |
 
 ## How to write a fix
-Say where, what is wrong and the new text. "Line 7. Generic opener. Replace with the answer from field 19 of the brief." Never "improve the intro". Order fixes by hard fails, failed claims, checks at 0, then checks at 1. Mark each with its effort, minutes or hours, and who can do it.
+Say where, what is wrong and the new text. "Line 7. Generic opener. Replace with the answer from field 19 of the brief." Never "improve the intro". Order fixes by hard fails, failed claims, failing checks, then weak ones. Mark each with its effort, minutes or hours, and who can do it.
 
 ```
 Weak   The evidence section needs work.
@@ -175,26 +175,26 @@ Good   D4, line 41. "Heat pumps cut bills by a third." The source covers homes t
 
 The figure above is illustrative. When a fault appears more than three times, write it once, give two examples and the line numbers of the rest. A writer who gets forty notes fixes the easy ones, so put the three that decide the verdict on top.
 
-**Regrade.** Read the changed parts and the sentences next to them, run the script again, and repeat groups E and L on the whole draft, because edits create new clashes. Keep the old scores beside the new ones.
+**Regrade.** Read the changed parts and the sentences next to them, run the script again, and repeat groups E and L on the whole draft, because edits create new clashes. Say which faults are gone and which are new.
 
 ## Output
-Save as `seo/qa-<slug>-<date>.md`. The score sheets are tables. The verdict and notes are short bullets.
+Save as `seo/qa-<slug>-<date>.md`. The grade sheets are tables. The verdict and notes are short bullets.
 1. Verdict in one line, then the three fixes that matter most.
-2. One table per part. Check, score, quoted line, fix.
+2. One table per part. Check, grade, quoted line, fix.
 3. Evidence list. Claim, proof, result.
 4. Comparison with ranking pages, or "not compared" and why.
 5. Fix list in order, with effort.
 6. Lines not checked, then limits.
 
-The writer gets items 1, 2 and 5. The person who approves gets item 1, open proof with names and dates, and any claim that carries legal or safety risk.
+The writer gets items 1, 2 and 5. The person who approves gets item 1, any claim that carries legal or safety risk, and one short list of sentences only the business can confirm. The sentence, why it needs them, what you found, and room for the answer. No such sentence, no list.
 
 ## QA is done when
-- Every line check that fits this type of content is marked, and no line marked HF has failed.
-- Every part on the page has a score, and every score under 2 has a quoted line and a fix.
+- Every line check that fits this type of content was made, the ones that were not are named, and no line marked HF has failed.
+- Every part on the page has a grade with a reason, and every weak or failing check has a quoted line and a fix.
 - Every claim is matched or failed, and every source link was opened.
 - The comparison was made or marked as not made.
 - A regrade covered every failed part.
-- A named person gave the yes.
+- Nothing was published without a person's yes.
 
 ## Script
 `scripts/check_draft.py` needs Python 3 and nothing else. Try it on `examples/draft.md`.
@@ -202,17 +202,17 @@ The writer gets items 1, 2 and 5. The person who approves gets item 1, open proo
 ## Example
 Two parts of a graded draft, then the verdict. The article is "How long do solar panels last". Illustrative data.
 
-Intro, pass mark 8 of 10.
+Intro.
 
-| Check | Score | Quoted line | Fix |
+| Check | Grade | Quoted line | Fix |
 |---|---|---|---|
-| Direct answer of 40 to 60 words | 0 | "In today's world, more homeowners than ever are turning to solar." | Open with the answer from the brief |
-| Angle signalled | 1 | "We looked at our own installs." | Say what was looked at and how many |
-| Reader and scope clear | 2 | "If you are pricing a system for your home" | none |
-| No wasted words | 1 | "It is worth taking a moment to consider" | Cut |
-| Voice | 2 | none | none |
+| Direct answer | Fails | "In today's world, more homeowners than ever are turning to solar." | Open with the answer from the brief |
+| Angle signalled | Weak | "We looked at our own installs." | Say what was looked at and how many |
+| Reader and scope clear | Strong | "If you are pricing a system for your home" | none |
+| No wasted words | Weak | "It is worth taking a moment to consider" | Cut |
+| Voice | Strong | none | none |
 
-Result. 6 of 10, a check at 0, and two hard fails (generic opener, no answer in the first 150 words). Fail.
+Result. Fails, on two hard fails (generic opener, no answer in the opening). The reader learns nothing before the first heading.
 
 Evidence list.
 
@@ -229,9 +229,9 @@ Why "true" is not enough, using a sentence about a made up lighthouse.
 
 | Draft line | Grade | Why |
 |---|---|---|
-| "Gull Point Lighthouse is one of the most loved sights on the coast." | 0 for adds something | True, and nobody needed it |
+| "Gull Point Lighthouse is one of the most loved sights on the coast." | Fails on adds something | True, and nobody needed it |
 | "Gull Point Lighthouse is about 40 metres tall." | Fail on evidence | Height with or without the lamp room differs, and there is no source |
-| "Gull Point Lighthouse is [height] metres tall to the top of the lamp room, according to its operator's site, checked in [month]." | 2 once filled in | States what is measured, by whom and when |
+| "Gull Point Lighthouse is [height] metres tall to the top of the lamp room, according to its operator's site, checked in [month]." | Strong once filled in | States what is measured, by whom and when |
 
 ## Practical notes
 - Tools that claim to spot AI writing are not evidence. Grade the sentence, not the author.

@@ -1,8 +1,8 @@
 # Line checks
 
-The graders in `references/graders.md` say how good a part is. These lines say what is wrong and where. Run them first, then score, because most points are lost to faults on this list. Mark each line pass, fail, not needed or not checked. A fail needs the quoted words and the line number.
+The graders in `references/graders.md` say how good a part is. These lines say what is wrong and where. Run them first, then grade, because most faults are on this list. Write down only the faults, with the quoted words and the line number, and the lines you could not check.
 
-**HF** marks a hard fail. One of these sends the draft back whatever the score.
+**HF** marks a hard fail. One of these sends the draft back whatever the other grades.
 
 ## Contents
 - A Against the brief, B Opening, C Sections and flow
@@ -18,11 +18,11 @@ The graders in `references/graders.md` say how good a part is. These lines say w
 - [ ] **A3 Nothing was added.** Fault. A section nobody planned. Fix. Cut it, unless it is better than what was planned. Then change the brief first.
 - [ ] **A4 Must cover points are answered.** Fault. Named in passing. Fix. Give the fact and what follows from it.
 - [ ] **A5 The ours only sections carry weight.** Compare their length and detail with the rest. Fault. They are the thinnest. Fix. More of the business's own material, less of what everyone has.
-- [ ] **A6 Length is in range.** Fault. Over, or under. Fix. Over, cut the weakest section. Under, find what is thin and ask for proof. Never pad.
+- [ ] **A6 Length fits the subject.** The brief's range is a guide. Fault. Well over, with repeats, or well under, with a question left open. Fix. Cut the repeats, or find what is thin and ask for proof. Never pad.
 - [ ] **A7 Depth fits the reader.** Fault. Terms explained to experts, or used without a word to beginners. Fix. Match the depth line in the brief.
 
 ## B. Opening
-- [ ] **B1 HF The answer is in the first 150 words.** Fault. Missing. Fix. Use the answer written in the brief.
+- [ ] **B1 HF The answer is in the opening,** usually within about 150 words. Fault. Missing. Fix. Use the answer written in the brief.
 - [ ] **B2 The answer stands alone.** Copy it into an empty page. Fault. It needs the title to make sense. Fix. Name the subject.
 - [ ] **B3 The condition travels with it.** Fault. A flat "yes" where the truth is "yes, if". Fix. Put the condition in the same sentence.
 - [ ] **B4 No greeting, history or weather report.** Fault. The first sentence would suit any article. Fix. Delete it.
@@ -77,7 +77,7 @@ Read only the numbers, in one pass, away from the words.
 - [ ] **G4 Doubled hedges.** Fault. "May potentially help". Fix. One hedge, with the reason for the doubt.
 - [ ] **G5 Lost subjects.** Look at each "this" and "it" that starts a sentence. Fault. It could mean two things. Fix. Repeat the noun.
 - [ ] **G6 Hidden actors.** Fault. "Mistakes are often made". Fix. Say who does what.
-- [ ] **G7 Search phrase stuffed.** Fault. An odd phrase no one says, or the same one in every heading. Fix. Say it as people do.
+- [ ] **G7 Search phrase stuffed.** Fault. An odd phrase no one says, the same one in every heading, or a sentence that is there only to hold one. Fix. Say it as people do, or cut the sentence.
 - [ ] **G8 Spelling and local usage.** Fault. Two spellings of one word, or the wrong country's. Fix. One standard.
 - [ ] **G9 Respect.** Fault. Blame, scare tactics, or a joke about a group. Fix. Rewrite.
 
@@ -91,7 +91,7 @@ Read only the numbers, in one pass, away from the words.
 
 ## I. Product, offer and call to action
 - [ ] **I1 HF The offer is approved.** Fault. A price, discount or guarantee nobody confirmed. Fix. Written yes, or cut.
-- [ ] **I2 The product appears where a problem was raised.** Fault. In the opening or after every section. Fix. Two or three earned places.
+- [ ] **I2 The product appears where a problem was raised.** Fault. In the opening or after every section. Fix. Only the places that earned it.
 - [ ] **I3 A real limit is stated.** Fault. None. Fix. Who should not buy it.
 - [ ] **I4 One main action.** Fault. Two that compete. Fix. Keep the one that fits the stage.
 - [ ] **I5 HF No false pressure.** Fault. "Only today" on a page that stays up. Fix. Remove.
@@ -122,12 +122,12 @@ Read only the numbers, in one pass, away from the words.
 
 ## M. Lines by type of content
 - [ ] **M1 How to.** Someone else could finish it with only this page. Fault. A step assumes knowledge. Fix. Add it.
-- [ ] **M2 Comparison.** The same tests were used on every option. Fault. Hands on for ours, brochure for theirs. Fix. Say so, or test both.
+- [ ] **M2 Comparison.** Short answer first, then the same points for every option, then who each one suits. Fault. Hands on for ours, brochure for theirs. Fix. Say so, or test both.
 - [ ] **M3 Best list.** Each pick has a reason to be there and a reason not to buy. Fault. Only the first. Fix. Add the second.
 - [ ] **M4 Service page.** Swap in a rival's name. Fault. Still true. Fix. Add what only this firm does.
 - [ ] **M5 Case study.** Another cause for the result is considered. Fault. All credit taken. Fix. Name what else changed.
 - [ ] **M6 News or trend.** The date and first source are in the first paragraph. Fault. A report of a report. Fix. Go to the first.
-- [ ] **M7 Refresh.** Compare with the old version section by section. Fault. A section that earned clicks has gone. Fix. Bring it back.
+- [ ] **M7 Refresh.** Compare with the old version section by section. Fault. A section that earned clicks, an exact term or a good line has gone, or the page grew without saying more. Fix. Bring it back, and cut the padding.
 - [ ] **M8 HF Health, money, law and safety.** A clear line says when to see a professional, and a qualified person read it. Fault. Either is missing. Fix. Hold the page.
 - [ ] **M9 Translation.** A native reader read it without the original. Fault. It reads as translated, or cites the wrong law. Fix. Rewrite for that country.
 

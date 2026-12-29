@@ -101,8 +101,9 @@ Lack of traffic alone is not a reason to retire. Policy, support and sales pages
 ### Step 5. Choose the change
 | Problem | Position | Usual change |
 |---|---|---|
-| Striking distance | 4 to 10 | Title and opening tune, two or three links in |
-| Striking distance | 11 to 20 | A new or better section, then links |
+| Striking distance | 4 to 10 | Title and opening tune, links in from related pages |
+| Striking distance, page answers well | 11 to 20 | Links first, from your own pages and from other sites. Leave the text |
+| Striking distance, page answers badly | 11 to 20 | A new or better section, then links |
 | Low click through | Any | New title and description. If a feature takes the clicks, aim for it or move on |
 | Decay, facts old | Any | Correct every fact, not only the date |
 | Decay, rivals better | Any | Close the gap, then add one thing they lack |
@@ -111,19 +112,19 @@ Lack of traffic alone is not a reason to retire. Policy, support and sales pages
 | Unanswered query, other reader | Any | New page. Send it to `topical-map` |
 
 ### Step 6. Write the refresh brief
-Problem, evidence rows, sections affected, the exact change, do not touch, new facts needed with sources, links to add, effort and the measurement plan. "Improve the intro" is not a change. "Replace the first two paragraphs with a 50 word answer giving the price range" is.
+Problem, evidence rows, sections affected, the exact change, do not touch, new facts needed with sources, links to add, effort and the measurement plan. "Improve the intro" is not a change. "Replace the first two paragraphs with a short answer giving the price range" is.
 
 ### Step 7. Put them in order
-Score each brief out of 100.
+Wrong facts, prices or legal text go first. Order the rest by judgement, with one reason each.
 
-| Factor | Points | Full marks |
-|---|---|---|
-| Clicks lost or within reach | 35 | Among the top tenth of all briefs |
-| Leads or sales from the page | 30 | Drives key events now |
-| Confidence in the cause | 20 | Proven in step 2 and 3 |
-| Effort | 15 | Under half a day |
+| Ask | Moves it up |
+|---|---|
+| What does the page bring? | It drives leads or sales now |
+| How much is lost or within reach? | More clicks than most other briefs |
+| How sure is the cause? | Proven in steps 2 and 3 |
+| How long does it take? | Hours, not days |
 
-Wrong facts, prices or legal text go first whatever they score. 70 and over this month, 40 to 69 next, under 40 leave.
+A page that brings leads beats one with more clicks and no buyers. When the cause is a guess, test it before you spend a day on the fix. Leave what nobody would miss.
 
 ### Step 8. Measure
 The before window is the 28 days that triggered the brief. The after window is the same length and starts seven days after republishing, so recrawl noise is left out. Confirm the new version was crawled before the clock starts. Compare with a group of similar pages you did not touch.
@@ -169,7 +170,7 @@ Expected effect is written in words or as a range from the site's own click rate
 - Every brief has a "do not touch" line and both windows.
 - Old versions were saved before editing.
 - Changed text went through `content-qa`.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
 - Results were written back to the list as won, neutral or lost.
 
 ## Rules that matter
@@ -206,7 +207,7 @@ The refresh brief that follows from the first row.
 | Evidence | 9,800 impressions in the period, positions 14.5 and 12.1, 69 clicks between them |
 | Change | Make the product page the one answer for cost. Add a price table by battery size and an installed cost range near the top. Cut the cost section from the blog post to two lines and link it to the product page with the anchor "solar battery cost" |
 | Do not touch | The blog post's main subject, whether a battery is worth it. It ranks for other searches |
-| Measure | Position and clicks for "solar battery cost" on the product page, 28 days before against 28 days after, starting two weeks after the change is indexed |
+| Measure | Position and clicks for "solar battery cost" on the product page, 28 days before against 28 days after, starting seven days after republishing |
 
 ## Illustration
 Three kinds of ageing, shown on articles a made up phone repair shop might own. No traffic data is claimed.

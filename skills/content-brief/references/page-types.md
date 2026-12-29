@@ -3,7 +3,7 @@
 Pick the type that matches what ranks. Each line is a section and its job. Change the headings to the reader's words and drop a section that has no job on your page. Word ranges are starting points.
 
 ## Guide or answer (roughly 900 to 2,000 words)
-1. Direct answer, 40 to 60 words. The reader could leave now.
+1. Direct answer, often 40 to 60 words. The reader could leave now.
 2. What this page adds and for whom, two sentences.
 3. What it depends on. The two to four factors that change the answer, each with a number.
 4. The part only you can give.
@@ -25,7 +25,7 @@ Faults to prevent. Steps that hide two actions, a warning placed after the step 
 
 ## Comparison, A vs B (roughly 1,000 to 2,200 words)
 1. Verdict in one line for each kind of reader.
-2. Table with the five to eight facts that decide it, with units and the date checked.
+2. Table with the facts that decide it, the same points for each side, with units and the date checked on the rival's own page.
 3. One section per deciding factor, not one per product.
 4. Where each one is weak, including yours.
 5. Cost over the time people keep it.
@@ -71,7 +71,7 @@ Faults to prevent. Long text pushing products off the first screen, a hidden blo
 Faults to prevent. Percentages with no base, a customer who did not agree to be named.
 
 ## Improvement of a live page
-1. Keep list. Sections that earn clicks or links. Do not touch them without a reason.
+1. Keep list. Sections that earn clicks or links, plus the facts, exact terms and good lines that must survive. Do not touch them without a reason, and check them off in the new version. A short page that works stays about as short.
 2. Change list. Current text, new text, reason.
 3. Add list. Missing subtopics from the ranking pages, plus yours.
 4. Cut list. What serves no reader.

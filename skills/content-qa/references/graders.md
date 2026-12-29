@@ -1,46 +1,46 @@
 # Graders
 
-What earns 2, 1 or 0 on every check. Score what is on the page, not what the writer meant.
+What strong, weak and failing look like on every check. Grade what is on the page, not what the writer meant. Where a number appears it is a guide. The reason in words decides.
 
-## Intro (pass 8 of 10)
-| Check | 2 | 1 | 0 |
+## Intro
+| Check | Strong | Weak | Fails |
 |---|---|---|---|
-| Direct answer | Answers the search in 40 to 60 words, first paragraph | Answered, but over 80 words or in the second paragraph | Not answered, or "it depends" and stops |
+| Direct answer | Answers the search in the first paragraph, in one breath (often 40 to 60 words) | Answered, but slowly or in the second paragraph | Not answered, or "it depends" and stops |
 | Angle signalled | Says what this page has that others lack, specifically | Hinted | Could open any page on the subject |
 | Reader and scope | Clear who it is for and what is left out | One of the two | Neither |
 | No wasted words | Every sentence carries a fact or a promise | One could go | Throat clearing |
 | Voice | Sounds like the approved samples | Flat | Stock phrases, or another brand's tone |
 
-## Each section (pass 10 of 12)
-| Check | 2 | 1 | 0 |
+## Each section
+| Check | Strong | Weak | Fails |
 |---|---|---|---|
 | Answers first | First sentence answers the heading | Answer within the first three sentences | Background first |
 | Stands alone | Makes sense if quoted without the page | One unclear "it" or "this" | Needs the section above |
 | Concrete example | A named case, number, picture or step | General example | None |
-| Adds something | A fact or view the ranking pages lack, or a clearer way to decide | Same facts, better told | Repeats what everyone says |
+| Adds something | A fact or view the ranking pages lack, or a clearer way to decide | Same facts, easier to use | The same meaning in new words |
 | Clean prose | Reads aloud well | One or two heavy sentences | Padding, triple adjectives, passive fog |
 | Right depth | Matches the depth in the brief | Slightly over or under | Skims a must cover point or drowns it |
 
-## FAQ (pass 8 of 10)
-| Check | 2 | 1 | 0 |
+## FAQ
+| Check | Strong | Weak | Fails |
 |---|---|---|---|
 | Real questions | Each has a source (results page, forum, sales call) | Most do | Written to hold keywords |
 | Direct first sentence | Answers in the first sentence, every time | Most | Starts with context |
 | No repeats | New information | One overlap | Copies the body |
-| Length | About 30 to 80 words each | A few too long | Essays, or one word |
+| Length | As short as a full answer allows | A few wander | Essays, or one word |
 | Order | Most asked or most worrying first | Mixed | Random |
 
-## Table (pass 8 of 10)
-| Check | 2 | 1 | 0 |
+## Table
+| Check | Strong | Weak | Fails |
 |---|---|---|---|
 | Earned | The reader compares or looks things up | A list would do | Decoration |
 | Units and dates | In headers or caption | One missing | None |
 | Specific cells | Numbers and names | Some "varies" | "Good", "better" |
 | Fair rows | Includes a row the product loses | Neutral | Only winning rows |
-| Phone | Four columns or fewer, or scrolls cleanly | Tight | Breaks |
+| Phone | Fits, or scrolls cleanly | Tight | Breaks |
 
-## Call to action (pass 8 of 10)
-| Check | 2 | 1 | 0 |
+## Call to action
+| Check | Strong | Weak | Fails |
 |---|---|---|---|
 | Fits the stage | Natural next step for this reader | One step too early | A sale to someone still learning |
 | Specific wording | Says what happens on click | Clear verb, vague result | "Submit", "Learn more" |
@@ -48,19 +48,17 @@ What earns 2, 1 or 0 on every check. Score what is on the page, not what the wri
 | Honest limits | Says who it is not for, or what it costs | Implied | Hidden condition |
 | Place | After the section that creates the need | At the end only | In the intro |
 
-## Title and meta (pass 8 of 10)
-| Check | 2 | 1 | 0 |
+## Title and meta
+| Check | Strong | Weak | Fails |
 |---|---|---|---|
-| Title length | About 50 to 60 characters | 40 to 49, or 61 to 65 | Over 65 or under 30 |
-| Meta length | About 140 to 160 characters | 100 to 139, or 161 to 175 | Missing, or under about 70 |
+| Title | Subject and promise show before the cut, usually near 60 characters | The end is cut and it matters a little, or a colon splits it in two | So long that the promise is lost, or too short to say what the page is |
+| Meta description | Says what the reader gets, and the main part shows, usually 140 to 160 characters | Useful, but cut mid thought | Missing, or a few words that fit any page |
 | Specific | A number, name or outcome only this page has | Partly | "Everything you need to know" |
 | Matches | Same promise as the H1 and the search | Close | A different subject |
 | URL | Short, topic in words | Long | Ids, dates, or copies the whole title |
 
-Lengths not listed score 1.
-
-## Schema (pass 8 of 10)
-| Check | 2 | 1 | 0 |
+## Schema
+| Check | Strong | Weak | Fails |
 |---|---|---|---|
 | Right type | Matches the page | Broader parent type | Wrong type |
 | People | Real author and publisher with URLs | Name only | "Admin" or missing |

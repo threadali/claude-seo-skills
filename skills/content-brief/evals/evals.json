@@ -10,7 +10,7 @@
         "Names the obvious angle and offers two to four unique angle options with one recommended, for the person to pick",
         "Gives an evidence plan that assigns a proof type to key claims, or marks them as needing proof",
         "Plans an internal link up to /solar-panels/ with an exact anchor",
-        "Gives a title of 50 to 60 characters, a meta description and a 40 to 60 word answer first block",
+        "Writes out a title that fits the results (near 60 characters or less), a meta description and a short answer first block",
         "Gives a length range, not a single number"
       ],
       "files": []

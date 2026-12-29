@@ -40,7 +40,7 @@ A fault in a brief is copied into the draft, the edit and the live page. Tick th
 - [ ] **D2 Two or more options were shown.** Fault. One, given as the only way. Fix. Offer two to four with proof and risk.
 - [ ] **D3 The angle changes the content.** Take it out of the brief. Fault. The headings stay the same. Fix. It is a slogan. Find one that adds or removes sections.
 - [ ] **D4 The proof exists or has a date.** Fault. "We will find something". Fix. Name the person and the day, or choose another.
-- [ ] **D5 Two ours only sections.** Fault. They could be written from the ranking pages. Fix. Own data, own photos, own process, an expert's view.
+- [ ] **D5 Ours only is really ours.** Fault. It could be written from the ranking pages. Fix. Own data, own photos, own process, an expert's view.
 - [ ] **D6 A person picked.** Fault. No name. Fix. Name and date, or "suggested, not confirmed".
 
 ## E. Structure (fields 11 to 13)
@@ -70,7 +70,7 @@ A fault in a brief is copied into the draft, the edit and the live page. Tick th
 - [ ] **G6 The offer is approved.** Fault. A price nobody confirmed. Fix. Written yes.
 
 ## H. Page details (fields 17 to 23)
-- [ ] **H1 Title, description and answer are written out and counted.** Fault. Described. Fix. Write them, with the character and word counts.
+- [ ] **H1 Title, description and answer are written out.** Fault. Described, or so long that the promise is cut off in the results. Fix. Write them, with the part that matters first.
 - [ ] **H2 The title is not taken.** Search the site and the ten results. Fault. The same. Fix. Put the angle in it.
 - [ ] **H3 The answer is true for most readers.** Fault. True for one case only. Fix. Add the condition.
 - [ ] **H4 Questions have sources and are not in the body.** Fault. Made up, or repeats. Fix. Replace.
