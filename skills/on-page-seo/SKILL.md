@@ -27,7 +27,7 @@ The live page for what is there. Search Console for which searches it already me
 | Case | Sign | Main work |
 |---|---|---|
 | Never ranked | No impressions for the main search | Index check, page type, then coverage |
-| Page two | Position about 11 to 20 | Missing subtopics, links in |
+| Page two | Position about 11 to 20 | Find the cause first. Links and page type, then missing subtopics. Rewrite only if it answers badly |
 | Bottom of page one | Position about 4 to 10 | Title, opening, one better section, links in |
 | Top three, few clicks | Good position, low click rate | Title and description, or a feature above you |
 | Was better | Fell over months | Go to `content-refresh` |
@@ -70,7 +70,7 @@ Read before you tick. The script lists elements and missing words, and it cannot
 ## The method
 
 ### Step 1. Check the page can rank at all
-It returns 200, is indexable, names itself as canonical, is in the sitemap, and at least two related pages link to it. If any of these fail, that is the first change and the rest waits. Details live in `technical-seo`.
+It returns 200, is indexable, names itself as canonical, is in the sitemap, and related pages link to it. If any of these fail, that is the first change and the rest waits. Details live in `technical-seo`.
 
 ### Step 2. Read its own searches
 Export the queries for this URL. Sort them into four groups.
@@ -84,7 +84,7 @@ Note the page types in the top ten, the format of the top three, and every featu
 
 | You find | Then |
 |---|---|
-| Seven or more of the ten are a type you do not have | Say the page is the wrong type. Better copy will not fix it. Recommend the right one |
+| Most of the ten are a type you do not have | Say the page is the wrong type. Better copy will not fix it. Recommend the right one |
 | Results split between two types | Keep yours if it is one of them |
 | Features push results below the first screen | Aim for the feature, or accept fewer clicks and say so |
 | All ten are household names | Look for a narrower search the page can win first |
@@ -93,7 +93,7 @@ Note the page types in the top ten, the format of the top three, and every featu
 Pick pages of your type and size, not only the giants. For each note the promise in the title, what the first screen gives, its sections, its proof, its date, and the one thing it does best. If you cannot reach them, ask the person to paste them and lower the confidence of the sheet.
 
 ### Step 5. Build the gap table
-One row per subtopic, question or fact.
+First list what already works and must survive, such as sections that earn queries, exact terms and good lines. Then one row per subtopic, question or fact, matched by meaning. A point the page makes in other words is not a gap.
 
 | Row is covered by | Name it | Action |
 |---|---|---|
@@ -115,11 +115,11 @@ Check each one, then write the current value, the proposed value and the reason.
 
 | Element | What good looks like |
 |---|---|
-| Title tag | Ideally 50 to 60 characters, the main search near the front, one promise the page keeps, unlike any other title on the site |
-| Meta description | Ideally about 150 characters, says what the reader gets, ends with a reason to click. Search engines may rewrite it |
+| Title tag | The main search near the front, one promise the page keeps, no colon, unlike any other title on the site. Usually shows in full near 60 characters |
+| Meta description | Says what the reader gets, ends with a reason to click. Usually shows about 150 characters, and search engines may rewrite it |
 | URL | Short, lower case, hyphens, the subject in words |
 | H1 | One, says the same thing as the title in the reader's words |
-| Opening | A direct answer of 40 to 60 words inside the first 150 words |
+| Opening | A direct answer that reads in one breath, often 40 to 60 words, before anything else |
 | Headings | Each says what its section answers, in a logical order, no skipped levels |
 | Body | Covers the must add rows, numbers and names instead of vague words, a date and a named author |
 | Images | Each adds information, with a clear file name and alt text. No key text locked inside |
@@ -128,18 +128,23 @@ Check each one, then write the current value, the proposed value and the reason.
 | Structured data | The type that matches the page and the visible text. See `schema-markup` |
 | Next step | One main action, visible without hunting |
 
-### Step 7. Score the page against this search
-| Part | Points | Full | Half | None |
-|---|---|---|---|---|
-| Intent and page type | 25 | Same type and format as the winners | Right type, wrong format | Wrong type |
-| Answer | 15 | Direct, first screen | Present, further down | Missing |
-| Coverage | 20 | All must add rows | One or two missing | Most missing |
-| Something of its own | 15 | Proven and prominent | Present, buried | None |
-| Title and description | 10 | Specific, right search | Search present, dull | Search absent |
-| Structure and headings | 5 | Reads as an outline | Some vague | Styling only |
-| Links in | 10 | Several related pages with clear anchors | One or two | Menu only, or none |
+### Step 7. Judge the page against this search
+Say in words how the page stands on each part, strong, weak or missing, with the evidence.
 
-80 and over, the page itself is not the main problem, so look at links and brand. 55 to 79, the changes here should help. Under 55, or 0 on intent, rebuild rather than tweak. The pass line is 80.
+| Part | Strong | Weak | Missing |
+|---|---|---|---|
+| Intent and page type | Same type and format as the winners | Right type, wrong format | Wrong type |
+| Answer | Direct, first screen | Further down | None |
+| Coverage | Every must add point | A gap or two | Most are absent |
+| Something of its own | Proven and prominent | Buried | None |
+| Title and description | Specific, right search | Search present, dull | Search absent |
+| Structure and headings | Reads as an outline | Some vague | Styling only |
+| Links in | Related pages with clear anchors | Few | Menu only, or none |
+
+Then choose one conclusion and give the reason.
+- **Leave the text.** It answers as well as the winners, so links, brand or age hold it back. Say so and send it to `link-building` or `internal-linking`.
+- **Improve it.** Right type, with gaps you can name.
+- **Rebuild it.** Wrong type, or most of it does not serve this search.
 
 ### Step 8. Order the changes
 Blockers, then intent and page type, then the must add list, then title and opening, then links in, then images and data. Give each an effort. Minutes, hours or days. When several changes are small, make them on one day and note the date, so there is one before and one after.
@@ -175,7 +180,7 @@ Blockers, then intent and page type, then the must add list, then title and open
 
 ## Output
 Save as `seo/onpage-<slug>-<date>.md`. The verdict and notes are short bullets. The change sheet and the gap table are tables.
-1. Verdict in three sentences. Can the page rank, is it the right type, what is the biggest gap. Then the score.
+1. Verdict in three sentences. Can the page rank, is it the right type, what is the biggest gap. Then leave, improve or rebuild.
 2. Questions for the owner.
 3. Change sheet.
 
@@ -191,17 +196,18 @@ Save as `seo/onpage-<slug>-<date>.md`. The verdict and notes are short bullets. 
 
 ```
 Weak    Title | Our Batteries | Make it more descriptive | Best practice | High
-Good    Title | Our Batteries (13 characters) | Solar Battery Cost in 2026 with Installed Prices by Size (56 characters)
+Good    Title | Our Batteries | Solar Battery Cost in 2026 with Installed Prices by Size
         | C2 and C3. Query "solar battery cost" has 7,300 impressions, and all five ranking titles say cost | High | 5 minutes
 ```
 
 **A short version for the owner** goes on top when they will not read the sheet. Five bullets. What the page is trying to win, why it does not, the three changes that matter, what you need from them, when to look again.
 
 ## The sheet is done when
-- Every line of groups A to K, and the lines of L for this page type, is marked pass, fail, not needed or not checked.
+- Groups A to K and the lines of L for this page type were worked through, and lines not checked are named.
 - The main search is confirmed or marked as a proposal.
 - Every reason points to a ranking page, a query or a fault on the page, never to "best practice".
-- Each proposed line is written out in full and its length counted.
+- Each proposed line is written out in full.
+- What worked before is still there.
 - Every must add row has an action and a source for its facts.
 - Nothing proposed is untrue or unproven.
 - Links in are named, with the page and the sentence.
@@ -224,8 +230,8 @@ Verdict. The page can rank (200, indexable, self canonical). It is the right typ
 
 | Element | Current | Proposed | Reason | Priority |
 |---|---|---|---|---|
-| Title tag | Solar Batteries, Example Solar (30 characters) | Solar Battery Cost in 2026 with Installed Prices by Size (56 characters) | The search is about cost and the title never says it | High |
-| Opening | Two paragraphs on the company's history | A 50 word answer giving the installed price range for the three sizes sold, with the date | All five ranking pages answer in the first screen | High |
+| Title tag | Solar Batteries, Example Solar | Solar Battery Cost in 2026 with Installed Prices by Size | The search is about cost and the title never says it | High |
+| Opening | Two paragraphs on the company's history | A short answer giving the installed price range for the three sizes sold, with the date | All five ranking pages answer in the first screen | High |
 | Body | No price table | A table with size in kWh, battery price, installation, total. Then what moves the price | Four of five ranking pages have one. It is on the must add list | High |
 | H1 | Our Batteries | Solar battery cost and sizes | Says the same as the title in the reader's words | Medium |
 | Meta description | Empty | What a solar battery costs installed, by size, with what changes the price and how long payback takes. Real prices from our own 2026 installs. | Empty today, so the result shows a random line | Medium |

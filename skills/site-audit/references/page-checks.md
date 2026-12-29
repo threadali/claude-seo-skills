@@ -163,7 +163,7 @@ Read it three times and do not mix the jobs. First as a buyer, with no notes, un
 | The same fault on unrelated pages | One finding with a list in the annex |
 | Two faults that one edit repairs | One finding, both faults named |
 | One fault with two possible causes | One finding, the test that tells them apart, and who runs it |
-| A business matter such as forced accounts | Its own heading at the end, not scored |
+| A business matter such as forced accounts | Its own heading at the end, apart from the findings |
 
 ## The short client version
 Two pages at most. For each of the five to ten things that matter, four lines. What is wrong in plain words. Where, with one address. What it costs the reader or the business, with no invented number. What we will do and when. Leave out the score table, tool names and anything that needs a glossary.

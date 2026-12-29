@@ -57,7 +57,7 @@ Ask only these, once, in one message. If there is no answer, use the default and
 | Search Console page indexing | Google's reason for each excluded URL | skipped: no access, index state unknown |
 | Search Console performance, 16 months | Queries, pages that compete, decay | skipped: no access, no baseline |
 | Analytics | Which pages lead to sales or leads | skipped: money pages are assumed |
-| Backlink export | Dead pages with links, anchor mix | skipped: layer 5 not scored |
+| Backlink export | Dead pages with links, anchor mix | skipped: layer 5 not judged |
 | Field speed data | Real user Core Web Vitals | skipped: lab data only, no pass or fail given |
 | Server logs | What bots really fetch | skipped: not needed under about 10,000 URLs |
 
@@ -136,7 +136,7 @@ Mark each line pass, fail or not checked. If layer 2 fails on a whole template, 
 | Crawled, currently not indexed | Thin or near copy, weak internal links, soft 404 | Read ten URLs side by side. Same text means copy. Unique text with zero or one link in means weak links |
 | Discovered, currently not indexed | Slow server, too many waste URLs, no links in | Check the crawl stats response time and host status, then count parameter URLs |
 | Two URLs share one search | Same intent, or two intents with shared words | Compare the top five results for each page's own main search |
-| Good page stuck at 11 to 20 | Wrong page type, missing subtopics, fewer links | Read the top five. If the type differs, copy work will not fix it |
+| Good page stuck at 11 to 20 | Wrong page type, fewer links, missing subtopics | Read the top five. If the type differs, copy work will not fix it. If the page answers as well as they do, it is links, not text |
 | Title not shown as written | Too long, stuffed, or not like the H1 | Compare the shown title with the H1 and the anchors |
 
 ### Step 8. Grade each finding
@@ -156,29 +156,29 @@ Always a blocker when it touches a page that matters.
 - Structured data that disagrees with the visible page.
 - A URL both blocked in robots.txt and set to noindex. On pages nobody needs in search, such as a cart, call it minor.
 
-Then give three numbers. **Impact** 1 to 5 (5 touches money pages directly). **Reach** 1 to 5 (1 is one page, 3 is a template, 5 is the whole site). **Effort** 1 to 5 (1 is a setting, 3 is a template change, 5 is a rebuild). Priority is impact times reach, divided by effort. Blockers go first whatever the number says.
+Then order them in words. What does it touch (money pages or not), how far does it reach (one page, a template, the whole site), and how much work is it (a setting, a template change, a rebuild)? Blockers go first. After them, a setting that frees a whole template beats a week of work on one page. Give each of the first ten a one line reason for its place.
 
-### Step 9. Score the site
-| Layer | Points | Full marks | Half marks | Zero |
-|---|---|---|---|---|
-| Crawl and index control | 25 | Every money page indexable, no mixed signals, clean sitemap | Faults only on low value URLs | A money page cannot be indexed |
-| On-page and content | 25 | Money pages match the ranking page type and cover what readers expect | Gaps on up to about a third of them | Most are thin, copied or the wrong type |
-| Architecture and structure | 15 | No orphans, money pages within three clicks, one page per search | A few orphans or one clash | Clashes or orphans among money pages |
-| Technical and structured data | 10 | Valid data that matches the page, one host, HTTPS | Gaps in optional fields | False data or insecure pages |
-| Links and authority | 10 | Relevant growing links, natural anchors | Flat or narrow profile | Harmful pattern or none at all |
-| Page experience | 10 | Field data passes on mobile | One metric needs work | Two or more fail |
-| AI answer readiness | 5 | Answers first, content in server HTML | Mixed | Main text appears only with scripts |
+### Step 9. Say how the site stands
+| Layer | Sound | Weak | Failing |
+|---|---|---|---|
+| Crawl and index control | Every money page indexable, no mixed signals, clean sitemap | Faults only on low value URLs | A money page cannot be indexed |
+| On-page and content | Money pages match the ranking page type and cover what readers expect | Gaps on some of them | Most are thin, copied or the wrong type |
+| Architecture and structure | No orphans, money pages a few clicks from home, one page per search | A few orphans or one clash | Clashes or orphans among money pages |
+| Technical and structured data | Valid data that matches the page, one host, HTTPS | Gaps in optional fields | False data or insecure pages |
+| Links and authority | Relevant growing links, natural anchors | Flat or narrow profile | Harmful pattern or none at all |
+| Page experience | Field data passes on mobile | One metric needs work | Several fail |
+| AI answer readiness | Answers first, content in server HTML | Mixed | Main text appears only with scripts |
 
-Leave out any layer you could not check and scale the rest to 100. Say which were left out. A score from fewer than four layers is not given at all.
+Give one line per layer with its reason, and "not checked" where you could not look. Do not turn it into a number. Then name the state of the whole site, because it decides the plan.
 
-| Score | Band | What it means for the plan |
+| State | When | What it means for the plan |
 |---|---|---|
-| 85 to 100 | Healthy | Grow. Go to `seo-strategy` for new pages and links |
-| 70 to 84 | Sound with gaps | Fix the majors, then grow. 70 is the pass line |
-| 50 to 69 | Held back | One month of fixes before new content |
-| Under 50 | Blocked | Fix layers 1 and 2 only, then audit again |
+| Blocked | Money pages cannot be crawled or indexed | Fix layers 1 and 2 only, then audit again |
+| Held back | Faults on money pages or whole templates cap results | Fixes before new content |
+| Sound with gaps | Money pages are fine, majors remain elsewhere | Fix the majors, then grow |
+| Healthy | Only minor findings | Grow. Go to `seo-strategy` for new pages and links |
 
-An open blocker on a money page caps the score at 69, however good the rest is.
+A site with an open blocker on a money page is never called sound. If most layers could not be checked, give the findings and no overall state.
 
 ### Step 10. Write it up and check it again
 Before handing over, reload every URL quoted in a blocker or major finding. If the fault has gone, take it out and say it changed during the audit.
@@ -188,9 +188,9 @@ Before handing over, reload every URL quoted in a blocker or major finding. If t
 |---|---|---|
 | Merge two pages or keep both | Same intent, same reader, three or more shared URLs in the top five | Keep both and point each at its own question |
 | Improve or remove a thin page | It has impressions, links or a job to do for customers | Redirect to the closest page, or 410 when nothing is close |
-| noindex or block a filter | noindex when people do not search for it but links and discovery matter | Block filter, sort and session patterns when crawling them is a real load |
+| noindex or block a filter | noindex, left open to crawling, when people do not search for it but links and discovery matter | Block filter, sort and session patterns when crawling them is a real load. One of the two, never both |
 | Report a low score from a tool | It matches something you saw on the page | Drop it |
-| Call a gap a fault | The reader or the search suffers from it and you can say how | List it as an idea, unscored |
+| Call a gap a fault | The reader or the search suffers from it and you can say how | List it as an idea |
 | Believe the owner over the page | They can show a record | Show both versions and mark the finding "waits for an answer" |
 | Audit pages behind a login | The owner asks and logs in for you | Leave them out and say so |
 | Keep reading a template | The last page showed a new kind of fault | Stop after three alike and call it a template fault |
@@ -210,23 +210,23 @@ For each fix give the place (the setting, template or page), the new value, who 
 Save the report as `seo/audit-<domain>-<date>.md` and the action list as `seo/audit-actions-<date>.csv`.
 
 **The report uses short bullets, not tables.** Each finding appears once, in its layer.
-1. Summary. Type of site, score and band, then the three biggest problems and what fixing them unlocks, in five sentences or fewer.
+1. Summary. Type of site, its state and why, then the biggest problems and what fixing them unlocks, in five sentences or fewer.
 2. Answers needed from the owner, numbered.
 3. Findings by layer. For each one the title and severity, the URL and exact text or value, why it matters in one line, the fix in one line.
 4. What works and should be left alone.
 5. Not checked, one `skipped: <reason>` line per source.
 6. Limits, always the last line.
 
-**The action list is a table,** best priority first.
+**The action list is a table,** most urgent first.
 
-| # | Issue | Evidence | Layer | Severity | Impact | Reach | Effort | Fix | Owner | How to verify |
+| # | Issue | Evidence | Layer | Severity | Reach | Effort | Why here | Fix | Owner | How to verify |
 |---|---|---|---|---|---|---|---|---|---|---|
 
 Group it into week one, month one and later. When the owner wants a short version, give the summary and the top ten rows only, in the form at the end of `references/page-checks.md`.
 
 ## The audit is done when
 - Every money page was read in full, rendered, and has a line in the report or in "what works".
-- Every group in `references/page-checks.md` that fits the site is ticked, or named as not checked with a reason.
+- Groups in `references/page-checks.md` that fit the site and were not checked are named.
 - All seven layers are marked pass, fail or not checked, with a reason for each "not checked".
 - Every finding has a URL, a quote or value, a fix and an owner.
 - No finding is repeated in two layers.
@@ -252,12 +252,12 @@ One finding as it appears in the report.
 
 The top of the action list.
 
-| # | Issue | Evidence | Layer | Severity | Impact | Reach | Effort | Fix | Owner | How to verify |
+| # | Issue | Evidence | Layer | Severity | Reach | Effort | Why here | Fix | Owner | How to verify |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Two categories compete | Both rank 7 to 15 for one query | Architecture | Blocker | 5 | 1 | 1 | 301 the weaker one, update links | Developer | One URL gets all impressions for the query in 28 days |
-| 2 | Sitemap lists dead URLs | 600 of 1,900 return 301 or carry noindex | Crawl and index | Major | 4 | 4 | 1 | Build it from indexable 200 pages only | Developer | Script shows 0 bad sitemap URLs |
-| 3 | Variants are near copies | 310 "crawled, currently not indexed", colours with the same text | On-page | Major | 4 | 3 | 3 | One URL per product, variants as options, canonical from old variant URLs | Developer | The count falls at the next recheck |
-| 4 | Cart blocked and noindex | `Disallow: /cart` plus a noindex tag, so the tag is never read | Crawl and index | Minor | 1 | 1 | 1 | Low risk here. Keep one of the two and never copy the pattern to pages that matter | Developer | Only one signal remains |
+| 1 | Two categories compete | Both rank 7 to 15 for one query | Architecture | Blocker | Two pages | An hour | The main search of the shop | 301 the weaker one, update links | Developer | One URL gets all impressions for the query in 28 days |
+| 2 | Sitemap lists dead URLs | 600 of 1,900 return 301 or carry noindex | Crawl and index | Major | Whole site | One setting | Quick, and clears the reports | Build it from indexable 200 pages only | Developer | Script shows 0 bad sitemap URLs |
+| 3 | Variants are near copies | 310 "crawled, currently not indexed", colours with the same text | On-page | Major | Product template | Days | Many pages, more work | One URL per product, variants as options, canonical from old variant URLs | Developer | The count falls at the next recheck |
+| 4 | Cart blocked and noindex | `Disallow: /cart` plus a noindex tag, so the tag is never read | Crawl and index | Minor | One page | Minutes | Nobody searches for a cart | Low risk here. Keep one of the two and never copy the pattern to pages that matter | Developer | Only one signal remains |
 
 Limits. Layers 5 and 6 were not checked (`skipped: no backlink export`, `skipped: no field data`). The crawl did not render scripts. Crawl from the 2nd, Search Console for the 28 days before it.
 

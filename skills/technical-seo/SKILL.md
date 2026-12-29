@@ -62,7 +62,7 @@ In this order. URL Inspection live test, raw response with headers, rendered HTM
 ## How to use the check list
 `references/checks.md` holds the full list, 109 lines in eleven groups, each with what to look for, the fault and the fix. The steps below say in which order to think. The list makes sure nothing is skipped.
 
-1. Pick the groups for the site type. Mark the others "not needed" with a reason, never leave them blank.
+1. Pick the groups for the site type and say which you left out.
 2. Work one URL per template first. Fetch it once raw and once rendered, then tick every line that this pair can answer. That is quicker than one line at a time across the site.
 3. Read the response yourself. The script and any crawler only point at a suspect URL. Open it before you write the finding.
 4. When a line fails, ask three things. Is it one URL or the template, since when, and which setting makes it.
@@ -118,7 +118,7 @@ Each crawled URL gets exactly one. Indexable with a self canonical, noindex, can
 | hreflang points at a non canonical URL | The pair is dropped | Use canonical URLs in hreflang |
 
 ### Step 6. Decide each parameter and filter
-List every parameter with the number of URLs it makes, then use the table.
+List every parameter with the number of URLs it makes, then use the table. Put one control on an address, either a robots.txt block or a noindex that bots can crawl, never both. A blocked page is never read, so its noindex and its canonical do nothing.
 
 | Parameter | People search for it | Decision |
 |---|---|---|
@@ -219,7 +219,7 @@ Copy and paste rules for Apache, nginx, WordPress and Shopify, with a test for e
 | Major | A template sends mixed signals, chains, soft 404s, main text only after scripts |
 | Minor | Waste or untidiness on pages nobody needs in search |
 
-This skill reports severity and counts, not a score. The site score belongs to `site-audit`.
+This skill reports severity and counts, not a score. The state of the whole site belongs to `site-audit`.
 
 ## Output
 Save as `seo/technical-<domain>-<date>.md`. The report is written in short bullets. The URL level data is a table.
@@ -253,7 +253,7 @@ Undo       how to go back
 
 ## Done means
 - Every large reason in the index report has a cause proven on real URLs, or is marked as correct behaviour.
-- Every line of the groups chosen for this site type is marked pass, fail, not needed or not checked.
+- The groups chosen for this site type were worked through, and lines not checked are named.
 - Every template was compared raw against rendered.
 - Every fail has a copied line or header, a time and a sample size.
 - No URL carries two conflicting signals after the fix.
