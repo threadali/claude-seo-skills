@@ -60,7 +60,7 @@ By need. **What is hot today** comes from news feeds, Hacker News, status pages 
 13. Own data (Search Console queries, site search, support tickets, sales calls).
 14. Keyword tools (volume only, paid, use sparingly and only when approved).
 
-Rule of thumb. Aim for at least 10 sources each in social, community, forum, competitor, news and blog per project, and do not read a source for a project until the project confirms it.
+Start with a handful and add a source only when a kind is missing. A few good ones read well beat a long list.
 
 ## Free routes by source (one line each, recipes in the reference)
 - **DuckDuckGo web and news.** The `ddgs` Python package (`DDGS().text(...)`, `.news(...)`) or the HTML endpoint `https://html.duckduckgo.com/html/?q=...`. It is unofficial, so expect rate limits and layout changes. Use operators such as `site:reddit.com "how do I" <topic>`, `site:news.ycombinator.com`, `intitle:"vs"`, `inurl:forum`, recency filters where supported, and the news tab for the last day or week.
@@ -72,7 +72,7 @@ Rule of thumb. Aim for at least 10 sources each in social, community, forum, com
 - **RSS or Atom.** Any blog or news site. Find the feed with `/feed`, `/rss`, `/atom.xml` or the page's `<link rel="alternate">`.
 - **Wikipedia.** The Wikimedia REST search and 30 day page views (official API paths).
 - **YouTube.** The channel's public feed (`https://www.youtube.com/feeds/videos.xml?channel_id=<id>`), view counts, and comments read through an approved read-only route.
-- **Competitors.** Their sitemap sorted by last modified, their blog feed, and their top posts by views. An item is "proven" only when its views are above 1.5 times that competitor's median.
+- **Competitors.** Their sitemap sorted by last modified, their blog feed, and their top posts by views. An item is "proven" when its views are clearly above that competitor's usual, roughly 1.5 times the median. It proves interest, not that the content is right.
 - **Reddit.** Do not fetch Reddit's pages with a script. Read its robots.txt and terms first. Use an official or approved read-only route, the owner's pasted posts or links, or DuckDuckGo with `site:reddit.com` for titles only. Say which route you used.
 - **X, LinkedIn, Quora, Facebook, TikTok, Instagram.** Read only after the owner has accepted the risk for that platform in writing, one public page per request, and stop at any login wall. Otherwise use the owner's pasted posts.
 - **Review sites.** Public review pages through search results. Sort by low ratings for pains and by 5 star for the jobs people hire the product for.
@@ -96,10 +96,10 @@ For each main topic write four lists of words. Its names, the words of a problem
 | Allowed | API, feed, or robots.txt permits | Login wall, blocked |
 | Adds something | Gives items others do not | Copies of one feed |
 
-Score each from 0 to 2. Seven or more out of ten is a regular source, 4 to 6 is for a trial of two weeks, under 4 is out. A zero on "allowed" is always out.
+A source that is not allowed is always out. Keep one that is alive, has the right people and adds something others do not. When you are torn, try it for two weeks and see whether anything it gave was used.
 
-### Step 3. Ask before the first read
-Show the list of sources with what each would add, and get a yes for this project.
+### Step 3. Say what you will read
+List the sources with what each would add, then start on the ones that are plainly allowed. Wait for a yes only where terms are unclear or a call costs money.
 
 ### Step 4. Read, gently
 One request a second for each host, eight items for each source, twelve requests for each check. Look in the cache first. Read the first page, then stop. For each item note title, link, date, counts, source, query.
@@ -156,7 +156,7 @@ After three failures in a row stop reading it daily, try once a week, and sugges
 
 ## Output
 Tables, with a two line summary on top (what was read, what could not be).
-1. Sources picked, with reason, score and route.
+1. Sources picked, with reason and route.
 2. Run log.
 
 | Source | Kind | Query | Found | Kept | Outcome | Status over the last runs | Route |
@@ -167,13 +167,13 @@ Tables, with a two line summary on top (what was read, what could not be).
 5. Limits.
 
 ## Done means
-- At least three kinds of source were read, or the reason is stated.
+- Several kinds of source were read, or the reason is stated.
 - Every item has a link, a date or "no date", and its source.
 - Every source has an outcome in the log, including the failures.
 - Limits on speed and requests were kept.
 - No login, proxy or personal data was used.
-- Every group in `references/checks.md` that fits the run is ticked, or named as not checked with a reason.
-- The person confirmed the source list.
+- Groups in `references/checks.md` that fit the run and were not checked are named.
+- No source with unclear terms was read without a yes.
 
 ## Example
 A run for a brand that sells website monitoring, with the source health log it must return. Illustrative data.
@@ -194,7 +194,7 @@ Requests 9 of the 12 allowed. One request a second per host. Stored title, link,
 
 Went from working to failing. The Discourse forum now asks for a login. It is marked "can't read" and was not retried. Ask the owner whether a paste of the week's top threads is worth the time.
 
-The eight kept items go to `topic-research` for screening and scoring.
+The eight kept items go to `topic-research` for screening and ranking.
 
 ## Illustration
 Queries for a shop that sells accessories for a made up games console, the Pocketstar Orbit, to show how the word lists in step 1 combine.

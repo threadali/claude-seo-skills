@@ -43,7 +43,7 @@
 - [ ] **B3 One source gives voices, one gives numbers.** Fault. Only voices. Fix. Add autocomplete or Search Console.
 - [ ] **B4 The place has a language and a country.** Fault. US talk for a shop in Spain. Fix. A local place, or mark it "for ideas only".
 - [ ] **B5 Each has a job.** Hot, problem, proven or search. Fault. Nobody knows why it is on the list. Fix. Name it or drop it.
-- [ ] **B6 The score was given.** Five tests in step 2. Fault. Kept from habit. Fix. Score it again each quarter.
+- [ ] **B6 It still earns its place.** Five tests in step 2. Fault. Kept from habit. Fix. Look again each quarter.
 - [ ] **B7 One small place nobody else reads.** Fault. The same five sites as everyone. Fix. A trade forum, a local group with public pages, a supplier's help board.
 
 ## C. The query
@@ -138,7 +138,7 @@
 3. Ask three customers, "Where did you last ask or read about this?"
 4. Look at which sites send visits already, in analytics.
 5. See where the makers and associations in the trade answer questions.
-6. For each place read twenty items, then score it with step 2 of the method.
+6. For each place read twenty items, then judge it with step 2 of the method.
 
 Expect to keep only a few of them.
 

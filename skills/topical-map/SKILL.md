@@ -93,9 +93,9 @@ If more than about a third of the map is in the near ring while core groups are 
 | Retire | No clicks, no links, no use to a customer, no better home. Ask first |
 
 ### Step 5. Split or keep together
-Make two pages when the intent differs, when the reader or buying stage differs, or when one angle alone needs more than about 1,500 words. Keep one page when reader and stage are the same and the whole fits in roughly 2,500 words.
+Make two pages when the intent differs, when the reader or buying stage differs, or when one angle alone is long enough to bury the rest. Keep one page when reader and stage are the same and the whole can be read in one sitting.
 
-Then check the results. If three or more of the top five are the same for two groups, they are one page. If the results are forums, tools or vendors rather than articles, plan that kind of page or leave it out.
+Then check the results. If most of the top five are the same for two groups, they are usually one page. If the results are forums, tools or vendors rather than articles, plan that kind of page or leave it out.
 
 ### Step 6. Choose pillars and give every row one parent
 A pillar passes at least three of these four tests.
@@ -127,20 +127,14 @@ A page with nothing to add waits until it has something.
 - One anchor per target, used everywhere. No target shares another's anchor.
 - Only URLs that exist or are rows on this map.
 
-### Step 9. Score and order
-| Factor | Points | Full marks |
-|---|---|---|
-| Fit with what is sold | 35 | Leads straight to a sale |
-| Position today | 25 | Existing page at 4 to 20 with impressions |
-| Demand | 20 | Top quarter of this map, or a strong signal |
-| Proof in hand | 10 | Ready now |
-| Effort | 10 | Under a day |
-
-Then place rows into phases. The score orders rows inside a phase, never across.
+### Step 9. Put the rows in order
+Place rows into phases first.
 1. **Fixes to existing pages.** Merges, page two pages, thin pages that sell. These normally move first.
 2. **Pillars** closest to what is sold.
 3. **Supporting pages** for pillars that are live and getting impressions.
 4. **The rest,** once most pillars show impressions.
+
+Inside a phase order by judgement and give each of the first ten a reason in words. Fit with what is sold comes first. Then an existing page close to page one, real demand or a strong signal, proof in hand, and little work.
 
 Never publish many supporting pages before the pillar they support. Finish one branch before opening the next. Match the number of rows per month to what the person said they can do well.
 
@@ -148,7 +142,7 @@ Never publish many supporting pages before the pillar they support. Finish one b
 ```
 python scripts/check_map.py topical-map.csv
 ```
-Fix every fault. Then go through the map row by row. The person marks each one yes, later or no.
+Fix every fault. Then show the person the border line, the first ten jobs and what was left out, and ask for a yes on merges and retirements. They do not have to rule on every row.
 
 ## Places a quick pass misses
 - Pages outside the blog folder such as old landing pages, PDF files, help articles and tag pages that rank.
@@ -184,7 +178,7 @@ The map is a table, saved as `seo/topical-map-<date>.csv` with one row per page.
 | demand | Number, `signal: ...` or `not counted` |
 | we_can_add | What, who holds it |
 | links_to, anchor | Ids this row links to. The anchor others use for this row |
-| phase, score, status | 1 to 4, points, yes or later or no |
+| phase, why_here | 1 to 4, the reason for its place |
 
 The summary above it is short bullets. The one line border of the subject. Pages found and their fates in numbers. The first ten jobs in order. **Gaps,** questions with no row yet. **Left out,** with reasons. What needs a yes, mainly merges and retirements. Then the `skipped` lines and limits.
 
@@ -197,7 +191,7 @@ The summary above it is short bullets. The one line border of the subject. Pages
 - Each merge names the survivor and what moves into it.
 - Phase 1 holds fixes, unless the site is new.
 - Missing volume says "not counted".
-- Every line in `references/checks.md` that fits the site is ticked, or named as not checked with a reason.
+- Lines in `references/checks.md` that fit the site and were not checked are named.
 
 Look at the map again every quarter. Move rows by what Search Console shows, and add the queries that new pages attract without answering.
 
@@ -239,7 +233,7 @@ How the border and pillar tests work, using a made up shop that sells second han
 - Two pages can share words and still both be right. Check pages trading places in Search Console before calling a clash.
 
 ## Hand over to
-`content-brief` with one approved row. `content-refresh` with the improve rows. `internal-linking` with `links_to` and `anchor`. `technical-seo` with the list of merges for the redirects. `keyword-research` first if the groups do not exist yet. `seo-strategy` when the plan must cover more than content.
+`content-brief` with one chosen row. `content-refresh` with the improve rows. `internal-linking` with `links_to` and `anchor`. `technical-seo` with the list of merges for the redirects. `keyword-research` first if the groups do not exist yet. `seo-strategy` when the plan must cover more than content.
 
 ## Limits
 Say how many pages were read and how many only listed, where demand came from, and whether results pages were checked live.

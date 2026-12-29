@@ -105,7 +105,7 @@
 - [ ] **J3 The top five were read again.** Fault. Sent as sorted. Fix. Would you bet a day's work on number one?
 - [ ] **J4 No near twins.** Fault. Three rows for one idea. Fix. Join them.
 - [ ] **J5 A mix of shelf lives.** Fault. All hot. Fix. Show at least one that lasts, if the output allows.
-- [ ] **J6 The odd one is marked.** A low score you believe in. Fault. Lost without a word. Fix. One line under the table.
+- [ ] **J6 The odd one is marked.** One the script put low and you believe in. Fault. Lost without a word. Fix. One line under the table.
 - [ ] **J7 Short enough to decide.** Fault. Forty rows for one post a week. Fix. About three times what they can publish, as a starting value.
 
 ## K. The hand over
@@ -189,6 +189,6 @@ Leave alone when you are not sure. Mark "may overlap with row 7" and let `topica
 Ask one question. Would you be content if the people concerned read it today?
 
 ## How to keep a log that teaches you something
-One row for each topic shown, not only for those published. Date, topic, reason, score, angle, the person's answer, where it went, and the result after a fixed time, such as seven days for a post and ninety for an article. Use the same measure each time.
+One row for each topic shown, not only for those published. Date, topic, reason, angle, the person's answer, where it went, and the result after a fixed time, such as seven days for a post and ninety for an article. Use the same measure each time.
 
-Every quarter ask three questions. Which reason (proven, hot, problem) did best? Which main topic never gets a yes? Which high scores failed, and what did they have in common? Change one weight at a time and write down why.
+Every quarter ask three questions. Which reason (proven, hot, problem) did best? Which main topic never gets a yes? Which strong picks failed, and what did they have in common? Change one thing in how you choose at a time.

@@ -63,8 +63,8 @@ Tick these as the map grows, not at the end. A fault found in the seed costs a m
 - [ ] **F2 No blank is read as zero.** Fault. "0" where the tool had no data. Fix. "not counted".
 - [ ] **F3 Season was checked.** Look at 12 months. Fault. A yearly average for a gift or a tax form. Fix. Note the peak month, and plan the page well before it.
 - [ ] **F4 Difficulty was looked at with eyes.** Fault. Only the tool's score. Fix. Fill in the easier or harder table for the first wave.
-- [ ] **F5 Clicks, not only searches.** Fault. A big number for a question answered in the results. Fix. Lower the demand score and say why.
-- [ ] **F6 Fit came before volume.** Fault. The top row could never lead to a sale. Fix. Score again.
+- [ ] **F5 Clicks, not only searches.** Fault. A big number for a question answered in the results. Fix. Count the demand as smaller and say why.
+- [ ] **F6 Fit came before volume.** Fault. The top row could never lead to a sale. Fix. Order again.
 
 ## G. Existing pages and clashes
 - [ ] **G1 Each group was checked against the site.** Fault. "New page" for something that exists. Fix. `site:` search, the sitemap and Search Console.

@@ -17,7 +17,7 @@ Different intent means a different page. Same intent in different words means th
 ## Ground rules
 - **Never invent a number.** Volume, difficulty and cost per click come from a named tool with a date and a country, or the cell says "not counted".
 - **Never invent a result.** If you could not see the results page, intent is marked "assumed" and the group "not confirmed".
-- **Suggestions stay suggestions.** The person confirms the seed, the groups and the priorities before pages are planned.
+- **Suggestions stay suggestions.** Decide the seed, groups and order yourself, say what you assumed, and let the person change them. Ask first only when a different answer would change the whole map.
 - **Free and paid.** Use free sources without asking. Ask before any call that costs money.
 - **Stay polite.** Read results by hand, from an export or through an API with permission. Do not hammer a search engine with a script.
 
@@ -67,7 +67,7 @@ Read the rows yourself. A script can count shared results. It cannot see that "h
 ### Step 1. Fix the seed
 One word or short phrase naming what the site is about, "commercial espresso machine" and not "coffee". Every keyword must trace back to it. Test it with one sentence. "A person who searches this could become our customer because ..." Keywords that fail go on a "later" list, not in the bin.
 
-Write down three to eight sub subjects from what the business sells, such as types, uses, problems, parts, brands and prices.
+Write down the sub subjects from what the business sells, such as types, uses, problems, parts, brands and prices.
 
 ### Step 2. Gather from six sources
 Tag each row with its source. The detailed recipes with modifier lists are in `references/gathering.md`.
@@ -107,7 +107,9 @@ An answer box or AI summary above the results may take clicks. Note it, and keep
 Two keywords share a page only if all three pass.
 1. Same main intent.
 2. Same question being answered. Price and cost pass, price and size fail.
-3. Three or more of the same URLs in the top five results for both.
+3. The results agree. Usually three or more of the same URLs in the top five for both.
+
+Meaning decides and shared URLs are the evidence. Shared words are neither.
 
 When tests 1 and 2 pass and you cannot run test 3, group them and mark "not confirmed". When test 3 passes and test 2 fails, one page is answering both questions today, so plan one page with two sections.
 
@@ -146,17 +148,17 @@ Judge difficulty yourself beside the tool's number.
 ### Step 8. Lay out the journey and find holes
 Give each group a stage. Aware, learning, evaluating, comparing, checking, buying, after purchase. Note where kinds of buyer branch off, such as price driven, technical or safety minded, and cover each branch. An empty stage is either a gap to fill or a choice to write down.
 
-### Step 9. Score priority
-Score each group, not each keyword. 100 points.
+### Step 9. Decide the order
+Judge each group, not each keyword, and write one sentence that says why it sits in its wave.
 
-| Factor | Points | Full | Half | None |
-|---|---|---|---|---|
-| Fit with what is sold | 40 | The search is for the product or its direct problem | One step away | Only the same subject |
-| Chance to win | 25 | Already at 4 to 20, or weak results | Some small sites rank | Only giants with better pages |
-| Demand | 20 | Top quarter of this map, or a strong own signal | Middle | Bottom, no signal |
-| Something to add | 15 | Own data, test, tool or expertise | A clearer page | Nothing new |
+| Ask | Speaks for the first wave | Speaks against |
+|---|---|---|
+| Does it fit what is sold? | The search is for the product or its direct problem | Only the same subject |
+| Can this site win it? | Already at 4 to 20, or weak results | Only giants with better pages |
+| Do enough people want it? | High for this map, or a strong own signal | No demand and no signal |
+| Have we something to add? | Own data, test, tool or expertise | Nothing new |
 
-75 and over is first wave, 50 to 74 second, under 50 later. Fit is scored first, and a group with 10 or less for fit never enters the first wave however large its volume.
+Fit comes first. A group that only shares the subject never enters the first wave, however large its volume. A small group of ready buyers often does.
 
 ### Step 10. Check the map and hand it over
 Save it as CSV and run the gate script, then fix what it prints.
@@ -186,13 +188,13 @@ The map is a table, saved as `seo/keyword-map-<date>.csv`. One row per keyword, 
 | intent, question, stage | From steps 4, 5 and 8 |
 | page_type, existing_url | What to plan, and the page that already serves it |
 | source, checked | Where it came from. "live", "pasted" or "assumed" |
-| priority, notes | Group score and wave |
+| priority, notes | Wave, and the reason for it |
 
 A finished group, as it looks in the file (illustrative, columns shortened).
 
 | keyword | group | volume | intent | question | stage | page_type | existing_url | checked | notes |
 |---|---|---|---|---|---|---|---|---|---|
-| espresso machine descaling | G14 | not counted | informational | How do I descale it | after purchase | guide | none | live, 12 March | 6 guides, 2 videos, 2 shops. Nobody shows a plumbed in machine. Score 65, second wave |
+| espresso machine descaling | G14 | not counted | informational | How do I descale it | after purchase | guide | none | live, 12 March | 6 guides, 2 videos, 2 shops. Nobody shows a plumbed in machine. Second wave, owners already have the machine |
 | how to descale espresso machine | G14 | not counted | informational | How do I descale it | after purchase | guide | none | live, 12 March | 4 of 5 results shared with the row above |
 | espresso machine descaler | G15 | not counted | transactional | Which descaler do I buy | after purchase | category | /care/descalers/ | live, 12 March | 8 shops. 0 shared with G14. Link both ways |
 
@@ -204,7 +206,7 @@ Above the map write a short summary in bullets. The seed, country, date and tool
 | Situation | Do this |
 |---|---|
 | The owner wants a famous head term | Show who ranks and what they have. Plan the narrower group first and keep the head term as the hub's goal |
-| Zero volume, but sales hears it weekly | Keep it. Score demand on the signal and write it beside the row |
+| Zero volume, but sales hears it weekly | Keep it. Judge demand on the signal and write it beside the row |
 | High volume, results are all definitions, the firm sells to experts | Later list. The readers are students |
 | A rival ranks for something off your subject | Leave it. Their map is not yours |
 | Tool and Search Console disagree | Trust your own impressions where you already rank on page one |
@@ -220,17 +222,17 @@ Above the map write a short summary in bullets. The seed, country, date and tool
 - Never paste a new tool export over the file. Add rows with a new date and run the checking script again.
 
 ## The map is done when
-- Groups A to I of the check list are ticked, and lines not checked are named with a reason.
+- Groups A to I of the check list were worked through, and lines not checked are named.
 - Every keyword has an intent, a question and a stage.
 - Every keyword is in exactly one group and no two groups answer the same question with the same intent.
 - Every group has one page type and one target, new or existing.
 - Every stage is covered or marked as left out on purpose.
 - Other brands' names are set aside.
 - No volume lacks a source, and every "assumed" intent is marked.
-- The person confirmed the first wave.
+- The person has seen the first wave and the clashes.
 
 ## Rules that matter
-- Do not split pages by location by default. If the same pages rank for two cities, one page can serve both.
+- Do not split pages by location by default. If the same pages rank for two cities, one page can serve both. Search volume alone is no reason for a city page. It needs something that is really different there.
 - Do not group by look alike wording. "heater guide" and "heater review" are different pages.
 - Do not chase a big number that brings readers who can never buy.
 

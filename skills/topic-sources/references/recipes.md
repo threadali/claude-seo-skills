@@ -17,14 +17,14 @@ Query patterns that surface problems and demand.
 - `intitle:"<topic>" inurl:forum`
 - `"<topic>" "not working" OR error OR slow`
 - `"<topic>" 2026` for what is new this year
-Results are titles, links and snippets, which is enough to cluster and score. If the package is rate-limited, wait, lower the volume, or fall back to the HTML endpoint with one query at a time. It is an unofficial service, so never build a client product on it without a fallback.
+Results are titles, links and snippets, which is enough to group and screen. If the package is rate-limited, wait, lower the volume, or fall back to the HTML endpoint with one query at a time. It is an unofficial service, so never build a client product on it without a fallback.
 
 ## Autocomplete expansion
 For each seed, request seed alone, seed plus each letter a to z, and seed plus why, how, can, is, vs, for, without. De-duplicate, keep question-shaped suggestions as "problem" candidates.
 
 ## Hacker News (Algolia)
 `https://hn.algolia.com/api/v1/search?query=<topic>&tags=story&numericFilters=created_at_i>1760000000&hitsPerPage=10`
-Fields are title, url, points, num_comments, created_at. Discussion pull = (points + 2 x comments) / 200, capped at 1.
+Fields are title, url, points, num_comments, created_at. Many comments for few points often means an argument worth reading.
 
 ## Stack Exchange
 `https://api.stackexchange.com/2.3/search/advanced?order=desc&sort=votes&q=<topic>&site=serverfault&pagesize=10`
