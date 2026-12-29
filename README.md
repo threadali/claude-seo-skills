@@ -18,7 +18,7 @@ Claude SEO skills for Claude Code that take a site from first audit to page one.
 - Technical SEO fixes for crawling, indexing, redirects, hreflang and site migrations
 - Playbooks for local SEO, ecommerce SEO, programmatic SEO and link building
 - A monthly SEO report that explains every rise and drop, and a diagnosis when traffic falls
-- Clear pass marks and a list of the places a quick check misses in every skill
+- Clear verdicts with reasons and a list of the places a quick check misses in every skill
 - Nineteen small Python scripts that check drafts, keyword maps, redirect maps, hreflang, JSON-LD, internal links, images and Search Console exports
 - A worked example inside every skill, so you can see the output before you ask
 - No paid SEO tools needed to start, and nothing published without your yes
@@ -66,7 +66,7 @@ flowchart LR
 | `site-migration` | Move domain, platform or URLs with a redirect map and a launch day list |
 | `international-seo` | Set up hreflang and the right structure for several countries or languages |
 | `image-seo` | Give every image a file name, alt text, format and loading rule that works for search and speed |
-| `eeat-audit` | Score a site for experience, expertise, authority and trust, with the fix for each gap |
+| `eeat-audit` | Judge a site on experience, expertise, authority and trust, with the fix for each gap |
 
 ### SEO strategy, keyword research and content planning skills
 
@@ -76,7 +76,7 @@ flowchart LR
 | `keyword-research` | Map searches by intent so every group gets exactly one page |
 | `competitor-analysis` | Find who really ranks for your searches and the keyword, content and link gaps |
 | `topical-map` | Plan pillar and supporting pages with parents, links and a publish order |
-| `topic-research` | Find and score topics worth writing about now, with a reason for each |
+| `topic-research` | Find and rank topics worth writing about now, with a reason for each |
 | `topic-sources` | Read free sources for ideas without paid APIs or breaking site rules |
 | `programmatic-seo` | Plan pages at scale from a dataset with a quality bar and batch release |
 
@@ -129,7 +129,7 @@ Eighteen of the skills carry a small Python script. Each one needs Python 3 and 
 | `check_nap.py` | `local-seo` | Business listings. Names, addresses and phone numbers that do not match |
 | `anchor_mix.py` | `link-building` | A backlink export. The mix of link texts and the ones used too often |
 | `check_dataset.py` | `programmatic-seo` | A page dataset. Empty cells, duplicates and rows too thin to become a page |
-| `score_topics.py` | `topic-research` | A list of topic ideas. A score, a reason to post now and one plain reason for each drop |
+| `score_topics.py` | `topic-research` | A list of topic ideas. A first order to check by reading, a reason to post now and one plain reason for each drop |
 
 Try one from the repo folder.
 
@@ -176,7 +176,7 @@ Every skill restates your brief, works from your data, and marks anything it cou
 
 ### Can Claude do SEO?
 
-Yes, when it follows a method. Without one it gives general advice. These skills give Claude the steps, the pass marks and the output format an agency uses, so an audit comes back as a ranked findings table and a brief comes back ready for a writer.
+Yes, when it follows a method. Without one it gives general advice. These skills give Claude the steps, the tests and the output format an agency uses, so an audit comes back as a ranked findings table and a brief comes back ready for a writer.
 
 ### What are Claude skills and how do I install them?
 
