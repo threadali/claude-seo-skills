@@ -1,6 +1,6 @@
 # Country and language checks
 
-SKILL.md holds the choices, the tag rules and the score. This file holds the lines to tick on the live versions and in the text, and the techniques behind them. Test each line on every version, not only on the one you can read. A fail carries the address, the version and the exact words.
+SKILL.md holds the choices, the tag rules and how to judge the setup. This file holds the lines to tick on the live versions and in the text, and the techniques behind them. Test each line on every version, not only on the one you can read. A fail carries the address, the version and the exact words.
 
 ## Contents
 - Which groups to run

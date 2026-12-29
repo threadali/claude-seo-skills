@@ -30,7 +30,7 @@
 | Check | Good looks like | Counts as a fault | Fix |
 |---|---|---|---|
 | Name | The words people search | "Collection 3", or a slogan | Rename, keep the URL if it ranks |
-| Intro | One or two useful lines | Over about 60 words before products | Move it below |
+| Intro | One or two useful lines | A block of text before the products | Move it below |
 | Products | Plain links, name, price, rating, stock | Loaded only by script | Render on the server |
 | Order | Best sellers or best rated, in stock first | Sold out items on top | Change the sort |
 | Filters | Match how people choose | Internal attributes, dead values | Remove or rename |

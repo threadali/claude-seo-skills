@@ -94,7 +94,7 @@ A product reachable through several paths needs one canonical URL, used in all i
 Variants without their own page canonicalise to the main product. A shareable address such as `?variant=` still helps the feed.
 
 ### Step 6. Write category pages people can use
-Products first. One or two lines above them that say what is here and how to choose. Then the products as plain links with name, price, rating and stock. Below the grid a short buying guide that follows the filters, links to close categories and three to six real questions. Fault. A wall of text above the grid, or the same paragraph with another category name.
+Products first. One or two lines above them that say what is here and how to choose. Then the products as plain links with name, price, rating and stock. Below the grid a short buying guide that follows the filters, links to close categories and the questions buyers really ask, if there are any. Fault. A wall of text above the grid, or the same paragraph with another category name.
 
 ### Step 7. Write product pages that are not the supplier's text
 Go through the full checklist in `references/product-page.md`. The parts that decide most.
@@ -128,17 +128,19 @@ Breadcrumbs on every page from one main path. Links between related categories. 
 ### Step 11. Walk through it as a buyer, on a phone
 Search the shop for a real product and for a misspelling. Use two filters. Open a product. Note how many screens you scroll before the price and the button, what covers them, and what surprises you in the basket. These findings are for conversion, so keep them in their own section.
 
-## Score the store
-| Part | Points | Full marks |
-|---|---|---|
-| Index control of filters, parameters and variants | 25 | Only wanted URLs indexed |
-| Category pages | 25 | Match searches, useful text, products first |
-| Product pages, best sellers | 20 | Own text, photos, answers |
-| Stock and discontinued rules | 10 | Consistent and tested |
-| Page, markup and feed agree | 10 | Ten of ten |
-| Internal links | 10 | Every product reachable, guides feed categories |
+## Judge the store
+Say how each part stands and why, in a line each.
 
-The pass line is 75. If indexed URLs are more than about three times the number of real pages, or more than a tenth of best sellers are not indexed, fix index control before writing anything.
+| Part | Sound when |
+|---|---|
+| Index control of filters, parameters and variants | Only wanted URLs are indexed |
+| Category pages | They match searches, with useful text and products first |
+| Product pages, best sellers | Own text, photos, answers |
+| Stock and discontinued rules | Consistent and tested |
+| Page, markup and feed agree | No difference in the sample |
+| Internal links | Every product reachable, guides feed categories |
+
+Then name the part that holds the store back most. When far more URLs are indexed than the store has real pages, or best sellers are missing from the index, fix index control before writing anything.
 
 ## Places a quick pass misses
 - Internal search pages open to search engines.
@@ -148,7 +150,7 @@ The pass line is 75. If indexed URLs are more than about three times the number 
 - Specifications inside images, or in tabs that load after a click.
 - Accessories and parts with no description at all.
 - Reviews pulled in by script from another service.
-- Sale pages rebuilt at a new URL every season. Keep one URL.
+- Sale pages rebuilt at a new URL every season. Keep one URL, with no year in it.
 - Currency and language versions made by an app.
 - Copied text the shop supplied to marketplaces, which then outrank it.
 
@@ -175,7 +177,7 @@ The pass line is 75. If indexed URLs are more than about three times the number 
 
 ## Output
 Save as `seo/store-<domain>-<date>.md`. Findings are short bullets with the URL and exact text. These are tables.
-1. Summary in five sentences or fewer, with the score.
+1. Summary in a few sentences, with the part that holds the store back most.
 2. Action list. Issue, evidence (URL count and examples), fix, pages affected, priority, effort, expected effect.
 3. Filter decisions, one row per filter.
 4. Stock rules, one row per situation, with what happens today.
@@ -191,7 +193,7 @@ Save as `seo/store-<domain>-<date>.md`. Findings are short bullets with the URL 
 - Top categories and products were read in full, tabs open.
 - Ten products agree between page, markup and feed, or the differences are listed.
 - The person confirmed the filter table before any rule went live.
-- Every group in `references/checks.md` that fits the store is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the store and were not checked are named.
 
 ## Rules that matter
 - Paginated category pages stay indexable with a self canonical, and every product is reachable through plain links.

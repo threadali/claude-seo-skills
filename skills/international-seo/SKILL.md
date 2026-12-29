@@ -146,7 +146,7 @@ Menu, breadcrumbs and body links stay inside the version. The switcher links acr
 ### Step 9. Roll out in order
 1. One market, 10 to 30 pages that make a full visit possible (home, main products, delivery, contact, policies).
 2. Check indexing, hreflang and first leads after four to eight weeks.
-3. More pages for that market where demand shows.
+3. More pages for that market where demand shows. Translate what that market needs, not everything.
 4. The next market.
 
 ### Step 10. Measure for each market
@@ -163,7 +163,7 @@ Clicks by country against the version that received them. The key number is the 
 ## Judgement calls
 | Situation | Do this |
 |---|---|
-| Two countries, one language, same offer | One version, unless you can fill three of the six local differences in the checks file |
+| Two countries, one language, same offer | One version, unless you can show real differences from the list in the checks file |
 | The owner wants country domains for prestige | Say what each will cost in links and upkeep. Subfolders unless each market has its own team |
 | Some pages exist in one market only | They stay out of the sets. No stand in page |
 | Machine text is already live on thousands of pages | Keep what gets visits and have a native edit it. Ask before the rest is taken out of the index |
@@ -172,17 +172,16 @@ Clicks by country against the version that received them. The key number is the 
 | Prices differ by market and the owner wants that hidden | Do not hide it by locking visitors in. Say on the page which country the price is for |
 | Tags cannot be placed in the head | Use the sitemap, for all pages, and nothing in the head |
 
-## Score the setup
-| Part | Points | Full marks |
-|---|---|---|
-| Own indexable URL for each version, one pattern | 20 | All |
-| hreflang valid, returned, matches canonicals | 25 | All sampled sets |
-| Text localised and approved by a native | 25 | Money pages |
-| Local facts true and complete | 15 | Price, delivery, contact |
-| No forced redirects, working switcher | 10 | Yes |
-| Measured by market | 5 | Yes |
+## Judge the setup
+Say in words how each part stands, with the evidence.
+1. Each version has its own indexable URL, on one pattern.
+2. hreflang is valid, returned and agrees with the canonicals in every sampled set.
+3. The money pages are localised and a native has approved the text.
+4. Price, delivery and contact are true and complete.
+5. Nobody is forced to a version, and the switcher works.
+6. Results are measured by market.
 
-80 is the pass line. A canonical that points across languages, or a forced redirect that hides versions from crawlers, caps the score at 50.
+A canonical that points across languages, or a forced redirect that hides versions from crawlers, comes before everything else, however good the rest is.
 
 ## Places a quick pass misses
 - Page two of lists, filters and out of stock items, where sets often break.
@@ -197,7 +196,7 @@ Clicks by country against the version that received them. The key number is the 
 - Old country domains that still answer 200.
 
 ## Output
-Save as `seo/international-<domain>-<date>.md`, with the version map as `seo/version-map.csv`. The advice is short bullets. The map, findings and scores are tables.
+Save as `seo/international-<domain>-<date>.md`, with the version map as `seo/version-map.csv`. The advice is short bullets. The map and findings are tables.
 1. The structure recommendation with the reason, in three sentences.
 2. Version map. One row for each page group, one column for each market, status (live, draft, missing).
 3. The hreflang set for one page of each template, ready to paste.
@@ -212,7 +211,7 @@ Save as `seo/international-<domain>-<date>.md`, with the version map as `seo/ver
 - Main searches were checked in local results, not translated.
 - A native reader approved the money pages, by name.
 - A visitor and a crawler can reach every version from anywhere.
-- Every group in `references/checks.md` that fits the job is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the job and were not checked are named.
 - Each market has its own numbers and a date to look again.
 
 ## Rules that matter

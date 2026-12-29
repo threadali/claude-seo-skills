@@ -115,7 +115,7 @@ Every location page needs the exact name, address and phone in text, hours, a ma
 **The area page test.** Cover the place name. If the page could be about any town, do not publish it. Real content is jobs done there with photos, local rules, local problems (hard water, old buildings), travel time and named staff.
 
 ### Step 6. Clean the listings
-Order. The map services people use (Google, Apple, Bing), the big general directories of the country, then trade bodies, then town and industry sites that real customers read. Fix wrong details before adding new listings. About twenty to forty good ones are plenty for most small businesses. Hundreds of unread directories add nothing.
+Order. The map services people use (Google, Apple, Bing), the big general directories of the country, then trade bodies, then town and industry sites that real customers read. Fix wrong details before adding new listings. A few dozen good ones are usually plenty for a small business. Hundreds of unread directories add nothing.
 
 ### Step 7. Set up reviews that keep coming
 1. Pick the moment. The job is done and the customer is pleased with it.
@@ -137,21 +137,22 @@ Pace matters more than a burst. A steady few a week looks like a real business b
 Suppliers, trade bodies, sponsored teams, schools, charities, local press, neighbours in related trades. Start with what the business already does and has no link for. Local relevance beats volume. Send larger plans to `link-building`.
 
 ### Step 9. Keep it alive and track it
-Each month. Four posts for offers, events or news, new photos, services checked, holiday hours set, and the baseline measured again from the same points.
+Each month. Posts when there is a real offer, event or news, new photos, services checked, holiday hours set, and the baseline measured again from the same points.
 
-## Score the local presence
-| Part | Points | Full marks |
-|---|---|---|
-| Profile rules, name, category, verified | 20 | All correct |
-| Profile complete | 15 | Every field that applies |
-| Reviews, count and pace against the top three | 20 | Level or ahead, with new ones this month |
-| Replies | 5 | All answered |
-| Same details everywhere | 10 | No wrong phone or address |
-| Location and service pages | 15 | Unique and useful |
-| Local links and mentions | 10 | Several real ones |
-| Structured data and tracking | 5 | Valid, calls counted |
+## Judge the local presence
+Say how each part stands against the top three in the pack, with the evidence.
 
-The pass line is 75. A false name or address caps the score at 40, because the profile may be suspended.
+| Part | Strong when |
+|---|---|
+| Profile rules, name, category, verified | All correct |
+| Profile complete | Every field that applies is filled |
+| Reviews and replies | Level or ahead in count and pace, recent, all answered |
+| Same details everywhere | No wrong phone or address |
+| Location and service pages | Unique and useful |
+| Local links and mentions | Real ones from places customers know |
+| Structured data and tracking | Valid, calls counted |
+
+Then name the one gap that costs the most calls. A false name or address comes before everything else, because the profile may be suspended.
 
 ## Judgement calls
 | Situation | Do this |
@@ -177,7 +178,7 @@ The pass line is 75. A false name or address caps the score at 40, because the p
 
 ## Output
 Save as `seo/local-<business>-<date>.md`. Findings are short bullets. The tables are the action list, the listing check and the plan.
-1. Summary with the score, the case, what is realistic at this address, and the first three jobs.
+1. Summary with the case, the gap that costs most, what is realistic at this address, and the first jobs.
 2. The exact name, address and phone string.
 3. Findings by area, each with evidence and fix.
 4. Action list.
@@ -186,7 +187,7 @@ Save as `seo/local-<business>-<date>.md`. Findings are short bullets. The tables
 |---|---|---|---|---|---|---|---|
 
 5. A 30, 60 and 90 day plan.
-6. Drafts. Review request, five replies, four posts, all marked "for approval".
+6. Drafts. Review request, replies to open reviews, posts where there is news, all marked "for approval".
 7. What to track monthly, what was not checked, limits.
 
 ## Done means
@@ -196,7 +197,7 @@ Save as `seo/local-<business>-<date>.md`. Findings are short bullets. The tables
 - Every page for a place passes the area page test.
 - A named person asks for reviews and a named person replies.
 - The baseline has fixed points and a date to repeat.
-- Every group in `references/checks.md` that fits the business is ticked, or named as not checked with a reason.
+- Groups in `references/checks.md` that fit the business and were not checked are named.
 - The owner heard what the address can and cannot win.
 
 ## Script
